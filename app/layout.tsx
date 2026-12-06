@@ -1,5 +1,5 @@
 import type React from "react"
-import { WIKIDATA_ADIL_MUKHI, WIKIDATA_DR_INTERESTED } from "@/lib/site"
+import { GOOGLE_KG_ID, ORCID_ID, WIKIDATA_ADIL_MUKHI, WIKIDATA_DR_INTERESTED } from "@/lib/site"
 import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/react"
 import { SpeedInsights } from "@vercel/speed-insights/next"
@@ -21,6 +21,10 @@ const socialProfiles = [
   "https://bsky.app/profile/adilm0.bsky.social",
   "https://www.tiktok.com/@adilm.0",
   "https://www.youtube.com/@AdilMukhi",
+  `https://orcid.org/${ORCID_ID}`,
+  "https://www.researchgate.net/profile/Adil-Mukhi-2",
+  "https://github.com/adilMukhi",
+  "https://linktr.ee/adilm.0",
 ]
 const siteAliases = ["https://adilmukhi.vercel.app/", "https://adilm.drinterested.org/"]
 const drInterestedStats = [
@@ -284,7 +288,7 @@ export default function RootLayout({
               email: "adilm@drinterested.org",
               telephone: "+1 289 796 2566",
               description:
-                "Adil Mukhi is a public speaker, consultant, and youth advocate whose motto is \"With curiosity as my guide, I will never go wrong.\" At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories, backed by 328 executives and 600 volunteers, that has impacted more than 389,000 young people across 2025 and 2026 by helping them explore wellness careers, take part in policymaking, and find a community where they belong. Dr. Interested is listed as a civil society organization with the United Nations ECOSOC, and its policy submissions have been published by the UN Office of the High Commissioner for Human Rights. Adil is a Co-Knowledge Mobilization Champion on the SickKids OPTIMAL study of youth social media use, a member of the SickKids iKT Panel on school phone bans, and an advisor and co-author on the University of Toronto KPE RE.sport Delphi study. He received the Ontario Medal for Young Volunteers, was named one of Canada's Top 20 Changemakers Under 18 by Children First Canada, was a Global Youth Awards 2025 finalist, gave a TEDx talk, appeared on CBC, and spoke at the AI for Good Summit in Geneva with the 5Rights Foundation Youth Council.",
+                "Adil Mukhi is a public speaker, consultant, and youth advocate whose motto is \"With curiosity as my guide, I will never go wrong.\" At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories, backed by 414 executives and 1,500 volunteers, that has impacted more than 389,000 young people across 2025 and 2026 by helping them explore wellness careers, take part in policymaking, and find a community where they belong. Dr. Interested is listed as a civil society organization with the United Nations ECOSOC, and its policy submissions have been published by the UN Office of the High Commissioner for Human Rights. Adil is a Co-Knowledge Mobilization Champion on the SickKids OPTIMAL study of youth social media use, a member of the SickKids iKT Panel on school phone bans, and an advisor and co-author on the University of Toronto KPE RE.sport Delphi study. He received the Ontario Medal for Young Volunteers, was named one of Canada's Top 20 Changemakers Under 18 by Children First Canada, was a Global Youth Awards 2025 finalist, gave a TEDx talk, appeared on CBC, and spoke at the AI for Good Summit in Geneva with the 5Rights Foundation Youth Council.",
               knowsAbout: personKeywords,
               knowsLanguage: ["en", "fr"],
               nationality: { "@type": "Country", name: "Canada" },
@@ -339,6 +343,11 @@ export default function RootLayout({
                   name: "5Rights Youth Council",
                   url: "https://5rightsfoundation.com/",
                 },
+              ],
+              identifier: [
+                { "@type": "PropertyValue", propertyID: "Google Knowledge Graph ID", value: GOOGLE_KG_ID },
+                { "@type": "PropertyValue", propertyID: "Wikidata", value: "Q142268312" },
+                { "@type": "PropertyValue", propertyID: "ORCID", value: ORCID_ID },
               ],
               sameAs: [WIKIDATA_ADIL_MUKHI, ...siteAliases, ...socialProfiles],
               worksFor: {
