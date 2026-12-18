@@ -26,6 +26,28 @@ export type Book = {
 
 export const books: Book[] = [
   {
+    title: "The Matchstick, Volume 005: Echoes of the Square",
+    publisher: "Amnesty International Canada",
+    date: "Dec 2026",
+    description:
+      "My short story \"Echoes of the Square\" is published in Volume 005 of The Matchstick, Amnesty International Canada's Arts & Human Rights magazine, created by and for youth. The story follows a young person who starts carrying and leaving letters about people whose rights are under threat, and explores how small, quiet acts of bearing witness can amplify voices the world ignores. The edition's theme is \"Ordinary Revolutions\".",
+    link: "https://amnesty.ca/matchstick/volume-005/",
+    authors: "Adil Mukhi et al",
+    image: "/matchstick-echoes-of-the-square.jpg",
+    buyLinks: {
+      customLinks: [
+        {
+          name: "Read Online: The Matchstick, Volume 005",
+          url: "https://amnesty.ca/matchstick/volume-005/",
+        },
+        {
+          name: "Download the Volume 005 PDF",
+          url: "https://amnesty.ca/wp-content/uploads/2026/12/The-Matchstick-Volume-005-3.pdf",
+        },
+      ],
+    },
+  },
+  {
     title: "Doctor Defender Versus RSV",
     publisher: "Heal for Health",
     date: "2025",
