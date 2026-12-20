@@ -16,7 +16,7 @@ Canonical site: https://adilmukhi.vercel.app
 - [Background](https://adilmukhi.vercel.app/background)
 - [Services: speaking and consulting](https://adilmukhi.vercel.app/services)
 - [Blog](https://adilmukhi.vercel.app/blog)
-- [Spoken Word & Creative](https://adilmukhi.vercel.app/portfolio/spoken-word)
+- [Art, Sports, and Spoken Word](https://adilmukhi.vercel.app/portfolio/art-sports)
 - [Portfolio](https://adilmukhi.vercel.app/portfolio)
 - [Honors and awards](https://adilmukhi.vercel.app/honors)
 - [Media coverage](https://adilmukhi.vercel.app/media)

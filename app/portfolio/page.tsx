@@ -3,7 +3,7 @@ import { portfolioMetadata } from "../page-metadata"
 import Header from "@/components/header"
 import PageLayout from "@/components/page-layout"
 import { Card } from "@/components/ui/card"
-import { FileText, Code, Palette, Microscope, Mic } from "lucide-react"
+import { FileText, Code, Palette, Microscope } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
@@ -12,14 +12,6 @@ export const metadata: Metadata = portfolioMetadata
 
 export default function PortfolioPage() {
   const portfolioCategories = [
-    {
-      title: "Spoken Word & Creative",
-      description: "Poetry, stories, speeches, and music",
-      icon: Mic,
-      image: "/tedx-2025-stage-sign.jpg",
-      href: "/portfolio/spoken-word",
-      color: "from-rose-500 to-amber-500",
-    },
     {
       title: "Writing",
       description: "Published works and articles",

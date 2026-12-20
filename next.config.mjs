@@ -79,6 +79,7 @@ const nextConfig = {
         destination: "/honors/canadian-choice-award-2026-winner-non-profit-organizations-mississauga-canadian-choice-awards",
         permanent: true,
       },
+      { source: "/portfolio/spoken-word", destination: "/portfolio/art-sports#spoken-word", permanent: false },
       { source: "/experiences", destination: "/blog", permanent: true },
       { source: "/experience/sickkids-ikt-panel", destination: "/experience/sickkids-youth-advisor", permanent: true },
       { source: "/experience/sickkids-youth-advisor-studies", destination: "/experience/sickkids-youth-advisor", permanent: true },

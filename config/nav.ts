@@ -47,11 +47,6 @@ export const navConfig: NavConfig = {
       href: "/portfolio",
       items: [
         {
-          title: "Spoken Word & Creative",
-          href: "/portfolio/spoken-word",
-          description: "Poetry, stories, speeches, and music",
-        },
-        {
           title: "Writing",
           href: "/portfolio/writing",
           description: "Published works and articles",

@@ -11,6 +11,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { artProjects, sportsAchievements } from "@/data/portfolio-items"
 import { ArtModal } from "@/components/art-modal"
+import { SpokenWordSection } from "@/components/portfolio/spoken-word-section"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 
 // Declare YouTube Player API type
@@ -284,6 +285,8 @@ export default function ArtSportsPortfolioPageClient() {
                 ))}
               </div>
             </div>
+
+            <SpokenWordSection />
 
             <div className="mt-12 text-center">
               <Button asChild>

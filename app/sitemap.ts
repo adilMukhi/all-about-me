@@ -104,12 +104,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/portfolio/spoken-word`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
       url: `${baseUrl}/portfolio/art-sports`,
       lastModified: currentDate,
       changeFrequency: "monthly",
