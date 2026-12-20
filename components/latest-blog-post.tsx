@@ -3,9 +3,10 @@ import Image from "next/image"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 
 export function LatestBlogPost() {
+  const blogPosts = getPublishedPosts()
   const latestPost =
     blogPosts.length > 0
       ? blogPosts[0]

@@ -58,6 +58,17 @@ const nextConfig = {
       },
     ]
   },
+  async redirects() {
+    return [
+      {
+        source: "/honors/canadian-choice-award-non-profit-organizations-mississauga-winner-canadian-choice-awards",
+        destination: "/honors/canadian-choice-award-2026-winner-non-profit-organizations-mississauga-canadian-choice-awards",
+        permanent: true,
+      },
+      { source: "/experiences", destination: "/blog", permanent: true },
+      { source: "/experiences/:slug", destination: "/blog/:slug", permanent: true },
+    ]
+  },
   async rewrites() {
     return [
       {

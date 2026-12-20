@@ -92,13 +92,13 @@ export const portfolioMetadata: Metadata = {
   },
 }
 
-export const experiencesMetadata: Metadata = {
-  title: "Experiences News & Updates",
+export const blogMetadata: Metadata = {
+  title: "Blog",
   description:
-    "Read news-style updates and featured experiences from Adil Mukhi across youth advocacy, healthcare research, community leadership, and public speaking.",
+    "Read stories and updates from Adil Mukhi across youth advocacy, healthcare research, community leadership, and public speaking.",
   keywords: [
     "Adil Mukhi news",
-    "Adil Mukhi experiences",
+    "Adil Mukhi blog",
     "news updates",
     "youth advocacy",
     "research experience",
@@ -107,33 +107,33 @@ export const experiencesMetadata: Metadata = {
     "SickKids",
     "Children First Canada",
     "Dr. Interested",
-    "portfolio experiences",
+    "youth leadership blog",
     "leadership stories",
   ],
   alternates: {
-    canonical: `${siteUrl}/experiences`,
+    canonical: `${siteUrl}/blog`,
   },
   openGraph: {
     type: "website",
-    title: "Experiences News & Updates | Adil Mukhi",
+    title: "Blog | Adil Mukhi",
     description:
-      "News-style stories and updates from youth advocacy, research, community leadership, and public speaking.",
-    url: `${siteUrl}/experiences`,
+      "Stories and updates from youth advocacy, research, community leadership, and public speaking.",
+    url: `${siteUrl}/blog`,
     siteName: "Adil Mukhi",
     images: [
       {
         url: `${siteUrl}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Adil Mukhi's Experiences",
+        alt: "Adil Mukhi's Blog",
       },
     ],
   },
   twitter: {
     ...defaultTwitter,
-    title: "Experiences News & Updates | Adil Mukhi",
+    title: "Blog | Adil Mukhi",
     description:
-      "News-style stories and updates from youth advocacy, research, community leadership, and public speaking.",
+      "Stories and updates from youth advocacy, research, community leadership, and public speaking.",
   },
 }
 

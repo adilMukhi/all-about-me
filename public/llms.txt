@@ -1,0 +1,35 @@
+# Adil Mukhi
+
+> Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. He is the Executive Director and Founder of Dr. Interested and the Managing Director and Founder of Future Interested. He is a 2026 recipient of the Ontario Medal for Young Volunteers.
+
+Canonical site: https://adilmukhi.vercel.app
+
+## Key facts
+- Founded Dr. Interested at 13. In 2026 it had 2,200 members across 129 countries and territories, 328 executives in 16 countries, 600 volunteers and 6,800 volunteer hours, and reached 229,000+ youth.
+- Across 2025 and 2026: 389,000+ youth impacted, 45+ events, 414 unique executives, 1,500 volunteers.
+- Spoken word poet, TEDx speaker (TEDxMcFarren Boulevard Youth), keynote speaker and youth advisor to SickKids, Children First Canada and the 5Rights Youth Council.
+- Over 3,000 volunteer hours logged.
+- Contact: adilm@drinterested.org
+
+## Main pages
+- [Home](https://adilmukhi.vercel.app/)
+- [Background](https://adilmukhi.vercel.app/background)
+- [Services: speaking and consulting](https://adilmukhi.vercel.app/services)
+- [Blog](https://adilmukhi.vercel.app/blog)
+- [Spoken Word & Creative](https://adilmukhi.vercel.app/portfolio/spoken-word)
+- [Portfolio](https://adilmukhi.vercel.app/portfolio)
+- [Honors and awards](https://adilmukhi.vercel.app/honors)
+- [Media coverage](https://adilmukhi.vercel.app/media)
+- [Watch and listen](https://adilmukhi.vercel.app/watch)
+- [Education](https://adilmukhi.vercel.app/education)
+- [Experience](https://adilmukhi.vercel.app/experience)
+
+## Feeds
+- [Blog RSS](https://adilmukhi.vercel.app/blog/rss.xml)
+- [Blog JSON Feed](https://adilmukhi.vercel.app/blog/feed.json)
+- [Sitemap](https://adilmukhi.vercel.app/sitemap.xml)
+
+## Identifiers
+- [Wikidata: Adil Mukhi](https://www.wikidata.org/wiki/Q142268312)
+- [Wikidata: Dr. Interested](https://www.wikidata.org/wiki/Q142268592)
+- [ORCID](https://orcid.org/0009-0007-2147-3164)

@@ -1,4 +1,4 @@
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 import { certificates } from "@/data/certificates"
 import { educationData } from "@/data/education"
 import { honorsAwards } from "@/data/honors-awards"
@@ -180,8 +180,8 @@ function generateRssFeed() {
   })
 
   // 2. Blog Posts with Images
-  blogPosts.forEach((post) => {
-    const postDate = safeUTC(post.date)
+  getPublishedPosts().forEach((post) => {
+    const postDate = safeUTC(post.isoDate)
     const description = stripHtml(post.content)
     const excerpt = (post.excerpt || description.substring(0, 500)) + (post.excerpt ? "" : "...")
     const mimeType = getMimeTypeFromPath(post.image || "")
@@ -190,8 +190,8 @@ function generateRssFeed() {
     rssItems += `
     <item>
       <title>${escapeXml(post.title)}</title>
-      <link>${baseUrl}/experiences/${post.slug}</link>
-      <guid isPermaLink="true">${baseUrl}/experiences/${post.slug}</guid>
+      <link>${baseUrl}/blog/${post.slug}</link>
+      <guid isPermaLink="true">${baseUrl}/blog/${post.slug}</guid>
       <pubDate>${postDate}</pubDate>
       <description>${escapeXml(excerpt)}</description>
       <content:encoded><![CDATA[${post.content.split("]]>").join("]]&gt;")}]]></content:encoded>

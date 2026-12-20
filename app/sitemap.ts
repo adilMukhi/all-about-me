@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next"
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 import { certificates } from "@/data/certificates"
 import { educationData } from "@/data/education"
 import { honorsAwards } from "@/data/honors-awards"
@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/experiences`,
+      url: `${baseUrl}/blog`,
       lastModified: currentDate,
       changeFrequency: "weekly",
       priority: 0.9,
@@ -102,6 +102,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: currentDate,
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/portfolio/spoken-word`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: `${baseUrl}/portfolio/art-sports`,
@@ -207,16 +213,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ? path
       : `${baseUrl}${encodeURI(path).replace(/\(/g, "%28").replace(/\)/g, "%29")}`
 
-  // Blog posts (experiences) with proper date handling + image references
-  const blogRoutes: MetadataRoute.Sitemap = blogPosts
+  // Blog posts with proper date handling + image references
+  const blogRoutes: MetadataRoute.Sitemap = getPublishedPosts()
     .filter((post) => post.slug && post.date)
     .map((post) => {
       const images = Array.from(
         new Set([post.image, ...(post.images ?? [])].filter(Boolean).map((p) => encodeImg(p as string))),
       )
       return {
-        url: `${baseUrl}/experiences/${post.slug}`,
-        lastModified: new Date(post.date),
+        url: `${baseUrl}/blog/${post.slug}`,
+        lastModified: new Date(post.updated),
         changeFrequency: "monthly" as const,
         priority: 0.7,
         ...(images.length ? { images } : {}),

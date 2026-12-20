@@ -4,17 +4,22 @@ import { useEffect, useState, useCallback } from "react"
 import Header from "@/components/header"
 import PageLayout from "@/components/page-layout"
 import { Button } from "@/components/ui/button"
-import { ArrowLeft, ChevronLeft, ChevronRight, Calendar, ExternalLink } from "lucide-react"
+import { ArrowLeft, ChevronLeft, ChevronRight, Calendar, Clock, ExternalLink } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import type { BlogPost } from "@/data/blog-posts"
+import { AuthorBox } from "@/components/blog/author-box"
+import { ShareBlock } from "@/components/blog/share-block"
 
 interface BlogPostClientProps {
   post: BlogPost | undefined
   slug: string
+  url: string
+  related: { slug: string; title: string; date: string; image: string }[]
+  showDraftBanner: boolean
 }
 
-export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
+export default function BlogPostClient({ post, slug, url, related, showDraftBanner }: BlogPostClientProps) {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [isPaused, setIsPaused] = useState(false)
 
@@ -46,7 +51,7 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
         <main className="min-h-screen container py-16">
           <h1>Post not found</h1>
           <Button asChild className="mt-4">
-            <Link href="/experiences">Back to Experiences</Link>
+            <Link href="/blog">Back to Blog</Link>
           </Button>
         </main>
         <PageLayout />
@@ -62,13 +67,18 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
           <div className="container max-w-4xl mx-auto px-4">
             <div className="flex items-center gap-2 mb-8">
               <Button variant="ghost" size="sm" asChild>
-                <Link href="/experiences">
+                <Link href="/blog">
                   <ArrowLeft className="mr-2 h-4 w-4" />
-                  Back to Experiences
+                  Back to Blog
                 </Link>
               </Button>
             </div>
 
+            {showDraftBanner && (
+              <p role="note" className="mb-6 rounded-lg border border-amber-500 bg-amber-50 p-3 text-sm text-amber-900">
+                Draft for Adil to edit. Visible on preview builds only; it is not published, indexed, or in any feed.
+              </p>
+            )}
             <div className="bg-gradient-to-r from-blue-50 to-transparent p-8 rounded-lg mb-12">
               <h1
                 className="text-4xl font-bold tracking-tighter mb-4 sm:text-5xl"
@@ -82,6 +92,11 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
                   {post.subtitle} • {post.date}
                 </span>
               </div>
+              <p className="mb-6 flex items-center text-sm text-muted-foreground">
+                <Clock className="mr-2 h-4 w-4" aria-hidden="true" />
+                {post.readingMinutes} min read
+                {post.tags.length > 0 && <span className="ml-3">{post.tags.map((t) => `#${t}`).join(" ")}</span>}
+              </p>
 
               {post.images && post.images.length > 0 && (
                 <div className="mb-12 relative">
@@ -178,11 +193,33 @@ export default function BlogPostClient({ post, slug }: BlogPostClientProps) {
               </div>
             )}
 
+            <ShareBlock url={url} title={post.title} />
+            <AuthorBox />
+
+            {related.length > 0 && (
+              <section aria-labelledby="related-heading" className="mt-12">
+                <h2 id="related-heading" className="mb-4 text-2xl font-bold">More posts</h2>
+                <ul className="grid gap-4 sm:grid-cols-3">
+                  {related.map((r) => (
+                    <li key={r.slug} className="overflow-hidden rounded-lg border">
+                      <Link href={`/blog/${r.slug}`} className="block">
+                        <div className="relative h-28"><Image src={r.image} alt="" fill sizes="33vw" className="object-cover" /></div>
+                        <div className="p-3">
+                          <p className="text-sm font-semibold leading-snug">{r.title}</p>
+                          <p className="mt-1 text-xs text-muted-foreground">{r.date}</p>
+                        </div>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
             <div className="mt-12 flex justify-center">
               <Button asChild size="lg" className="rounded-full px-8">
-                <Link href="/experiences">
+                <Link href="/blog">
                   <ArrowLeft className="mr-2 h-5 w-5" />
-                  Back to All Experiences
+                  Back to All Posts
                 </Link>
               </Button>
             </div>

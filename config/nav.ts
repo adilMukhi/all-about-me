@@ -1,7 +1,7 @@
 import type { NavConfig } from "@/types/nav"
-import { blogPosts } from "@/data/blog-posts"
+import blogIndex from "@/data/blog-index.generated.json"
 
-const blogPostItems = blogPosts.slice(0, 4).map((post) => ({
+const blogPostItems = blogIndex.slice(0, 4).map((post) => ({
   title: post.title,
   slug: post.slug,
 }))
@@ -47,6 +47,11 @@ export const navConfig: NavConfig = {
       href: "/portfolio",
       items: [
         {
+          title: "Spoken Word & Creative",
+          href: "/portfolio/spoken-word",
+          description: "Poetry, stories, speeches, and music",
+        },
+        {
           title: "Writing",
           href: "/portfolio/writing",
           description: "Published works and articles",
@@ -69,11 +74,11 @@ export const navConfig: NavConfig = {
       ],
     },
     {
-      title: "Experiences",
-      href: "/experiences",
+      title: "Blog",
+      href: "/blog",
       items: blogPostItems.map((post) => ({
         title: post.title,
-        href: `/experiences/${post.slug}`,
+        href: `/blog/${post.slug}`,
         description: "Personal story and reflection",
       })),
     },

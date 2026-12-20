@@ -1,4 +1,4 @@
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 import { headshots, inAction } from "@/data/headshots"
 import { heroVideos, homePhotos } from "@/data/home-photos"
 import { certificates } from "@/data/certificates"
@@ -217,7 +217,7 @@ export function GET() {
     makeEntry(`${baseUrl}/portfolio/art-sports`, artAndSportsImages),
   ].filter((entry): entry is UrlEntry => Boolean(entry))
 
-  const blogEntries = blogPosts
+  const blogEntries = getPublishedPosts()
     .filter((post) => post.slug)
     .map((post) => {
       const images = [
@@ -227,7 +227,7 @@ export function GET() {
         ),
       ]
 
-      return makeEntry(`${baseUrl}/experiences/${post.slug}`, images)
+      return makeEntry(`${baseUrl}/blog/${post.slug}`, images)
     })
     .filter((entry): entry is UrlEntry => Boolean(entry))
 

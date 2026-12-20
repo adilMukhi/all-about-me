@@ -1,10 +1,19 @@
 import type { MetadataRoute } from "next"
 
+type Rule = NonNullable<Exclude<MetadataRoute.Robots["rules"], unknown[]>>
+
+/** The journal is unlisted, so every crawler group disallows it (a named group would otherwise ignore the "*" group). */
+const blockJournal = (rules: Rule[]): Rule[] =>
+  rules.map((rule) => {
+    const existing = rule.disallow ? (Array.isArray(rule.disallow) ? rule.disallow : [rule.disallow]) : []
+    return { ...rule, disallow: [...existing, "/journal"] }
+  })
+
 export default function robots(): MetadataRoute.Robots {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
 
   return {
-    rules: [
+    rules: blockJournal([
       // ChatGPT and OpenAI crawlers
       {
         userAgent: ["ChatGPT-User", "GPTBot", "GPT-Actions", "OAI-SearchBot"],
@@ -140,11 +149,12 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/private/", "/admin/", "/api/", "/s/"],
       },
-    ],
-    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/sitemap-images.xml`],
+    ]),
+    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/sitemap-images.xml`, `${siteUrl}/news-sitemap.xml`],
     host: siteUrl,
     other: {
       "RSS-Feed": `${siteUrl}/rss.xml`,
+      "Blog-Feed": `${siteUrl}/blog/rss.xml`,
     },
   }
 }
