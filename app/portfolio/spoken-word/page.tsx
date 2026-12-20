@@ -191,14 +191,13 @@ export default function SpokenWordPage() {
                 </div>
               </Reveal>
               <Reveal delay={0.1}>
-                {/* PLACEHOLDER: add public/spoken-word/walk-so-kids-can-talk-page.jpg (cropped handwritten page) when Adil supplies it */}
-                <div
-                  role="img"
-                  aria-label="Photo of the handwritten poem page to be added"
-                  className="flex aspect-[3/4] items-center justify-center rounded-xl border-2 border-dashed p-6 text-center text-sm text-muted-foreground"
-                >
-                  Photo of the handwritten page to be added
-                </div>
+                <Image
+                  src="/walk-so-kids-can-talk-poem.jpg"
+                  alt="The handwritten page of the poem Walk So Kids Can Talk, with arrows marking the pauses"
+                  width={1600}
+                  height={1899}
+                  className="h-auto w-full rounded-xl border shadow-sm"
+                />
               </Reveal>
             </div>
 
@@ -219,6 +218,9 @@ export default function SpokenWordPage() {
                       )}
                     </h3>
                     <p className="text-muted-foreground">{s.detail}</p>
+                    {s.title.startsWith("Story Slam") && (
+                      <Image src="/story-slam-2025-library-stage.jpg" alt="Adil Mukhi on stage at the Mississauga Library Story Slam" width={300} height={451} className="mt-4 rounded-lg" />
+                    )}
                     {s.title === "TEDx" && (
                       <Image src="/tedx-2025-stage-sign.jpg" alt="Adil Mukhi beside the TEDx sign" width={300} height={400} className="mt-4 rounded-lg" />
                     )}
