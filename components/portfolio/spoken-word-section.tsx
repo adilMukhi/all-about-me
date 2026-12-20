@@ -101,7 +101,7 @@ export function SpokenWordSection() {
               </h3>
               <p className="text-muted-foreground">{s.detail}</p>
               {s.title.startsWith("Story Slam") && (
-                <Image src="/story-slam-2025-library-stage.jpg" alt="Adil Mukhi on stage at the Mississauga Library Story Slam" width={300} height={451} className="mt-4 rounded-lg" />
+                <Image src="/story-slam-2025-library-stage.png" alt="Adil Mukhi on stage at the Mississauga Library Story Slam" width={300} height={451} className="mt-4 rounded-lg" />
               )}
               {s.title === "TEDx" && (
                 <Image src="/tedx-2025-stage-sign.jpg" alt="Adil Mukhi beside the TEDx sign" width={300} height={400} className="mt-4 rounded-lg" />
