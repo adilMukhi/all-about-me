@@ -4,7 +4,7 @@ subtitle: "An honourable mention for Beneath the Concrete Sky"
 date: '2026-02-01'
 updated: '2026-02-01'
 eventDate: '2026-02-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/righting-history.png"
 excerpt: "Migration, climate and hope are the three things this story is about, and why it felt urgent to write."
 tags: ["writing", "climate"]
 type: reflection

@@ -4,7 +4,7 @@ subtitle: "Why I started Dr. Interested"
 date: '2026-11-13'
 updated: '2026-11-13'
 eventDate: '2026-11-13'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/adil-mukhi-dr-interested-founder.JPG"
 excerpt: "In Grade 9 the pandemic took away our career learning years, and kids without doctor parents had nobody to ask."
 tags: ["dr-interested", "origin"]
 type: reflection

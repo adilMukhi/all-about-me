@@ -58,7 +58,7 @@ export function EngagementCards({ items, lead, label }: { items: Engagement[]; l
       </ul>
       {rest.length > 0 && (
         <>
-          <ul id={panelId} className="mt-4 grid gap-4 sm:grid-cols-2" aria-label={`More ${label.toLowerCase()}`} hidden={!open}>
+          <ul id={panelId} className={`mt-4 gap-4 sm:grid-cols-2 ${open ? "grid" : "hidden"}`} aria-label={`More ${label.toLowerCase()}`} hidden={!open}>
             {rest.map((item) => (
               <Card key={item.title} item={item} />
             ))}
@@ -70,7 +70,7 @@ export function EngagementCards({ items, lead, label }: { items: Engagement[]; l
             onClick={() => setOpen((v) => !v)}
             className="mt-4 rounded-full border px-4 py-2 text-sm font-medium hover:bg-muted"
           >
-            {open ? "Show fewer" : `See all (${items.length})`}
+            {open ? "Show fewer" : `Show ${rest.length} more`}
           </button>
         </>
       )}

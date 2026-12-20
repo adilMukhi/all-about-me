@@ -4,7 +4,7 @@ subtitle: "Canadian Biology Olympiad silver and the top 0.4% in the National Bio
 date: '2026-06-05'
 updated: '2026-06-05'
 eventDate: '2026-06-05'
-image: "/blog/draft-image-placeholder.svg"
+image: "/certificates/cbo-silver.png"
 excerpt: "Bronze last year, silver this year, and two national biology competitions back to back."
 tags: ["awards", "science"]
 type: reflection

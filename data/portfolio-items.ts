@@ -668,7 +668,7 @@ export const researchProjects: ResearchProject[] = [
     title: "Youth Accessibility in Health Volunteering (Manuscript)",
     description:
       "Fourth author on the YCRH manuscript on youth accessibility in health volunteering. Submitted to Children & Society in September 2026 and currently under review.",
-    image: "",
+    image: "/ycrh.jpg",
     tags: ["Public Health", "Youth Engagement", "Health Equity"],
     institution: "Young Canadians Roundtable on Health",
     year: "2026",

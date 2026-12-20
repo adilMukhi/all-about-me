@@ -4,7 +4,7 @@ subtitle: "Leading the summer camp for a second year"
 date: '2026-07-01'
 updated: '2026-07-01'
 eventDate: '2026-07-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/dbnc.jpg"
 excerpt: "I returned as the Camp Director for a second year."
 tags: ["leadership", "community"]
 type: reflection

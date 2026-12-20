@@ -4,7 +4,7 @@ subtitle: "My talk at the Youth Speaker Challenge, Humber College"
 date: '2026-10-25'
 updated: '2026-10-25'
 eventDate: '2026-10-25'
-image: "/blog/draft-image-placeholder.svg"
+image: "/HSHRF.png"
 excerpt: "I spoke for 30 minutes at Humber College. People asked for an online version of my printed worksheets."
 tags: ["speaking"]
 type: reflection

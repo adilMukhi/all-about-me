@@ -11,7 +11,7 @@ import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { mediaItems } from "@/data/media-items"
-import { getMediaBySlug, getMediaPath, metaDescription, seoTitle } from "@/lib/seo-paths"
+import { getMediaBySlug, getMediaPath, getMediaSlug, standaloneMediaItems, metaDescription, seoTitle } from "@/lib/seo-paths"
 import { mediaIndexMetadata } from "@/app/page-metadata"
 import { videos, getVideoPath } from "@/data/videos"
 
@@ -22,7 +22,7 @@ const findMatchingVideo = (link: string) =>
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
 
 export function generateStaticParams() {
-  return mediaItems.map((item) => ({ slug: getMediaPath(item).split("/").pop() as string }))
+  return standaloneMediaItems.map((item) => ({ slug: getMediaSlug(item) }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {

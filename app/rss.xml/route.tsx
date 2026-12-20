@@ -22,6 +22,7 @@ import {
   getEducationPath,
   getHonorPath,
   getMediaPath,
+  standaloneMediaItems,
   getVolunteerPath,
   getWorkExperiencePath,
 } from "@/lib/seo-paths"
@@ -368,7 +369,7 @@ function generateRssFeed() {
   })
 
   // 6. Media Features
-  mediaItems.forEach((media) => {
+  standaloneMediaItems.forEach((media) => {
   const mediaDate = safeUTC(media.date)
 
     rssItems += `

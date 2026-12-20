@@ -4,7 +4,7 @@ subtitle: "A year in review"
 date: '2026-12-20'
 updated: '2026-12-20'
 eventDate: '2026-12-20'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/drinterested-2026/volunteer-awards.jpg"
 excerpt: "The night before MedX, I was making goodie bags at 2 AM. Here is the year in review, and a thank you."
 tags: ["year-in-review"]
 type: reflection

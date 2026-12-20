@@ -4,7 +4,7 @@ subtitle: "Finalist at the Global Youth Awards"
 date: '2025-11-08'
 updated: '2025-11-08'
 eventDate: '2025-11-08'
-image: "/blog/draft-image-placeholder.svg"
+image: "/GYA-finalists.png"
 excerpt: "I am not a morning person, but I was up at an unnatural hour to watch the Global Youth Awards ceremony in London."
 tags: ["awards", "dr-interested"]
 type: reflection

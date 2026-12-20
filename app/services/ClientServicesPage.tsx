@@ -30,23 +30,6 @@ const InstagramEmbedScript = () => {
   return null
 }
 
-const TikTokEmbedScript = () => {
-  useEffect(() => {
-    const script = document.createElement("script")
-    script.src = "https://www.tiktok.com/embed.js"
-    script.async = true
-    document.body.appendChild(script)
-
-    return () => {
-      if (document.body.contains(script)) {
-        document.body.removeChild(script)
-      }
-    }
-  }, [])
-
-  return null
-}
-
 const SpeakingEngagementsHero = () => (
   <section className="py-16 bg-gradient-to-b from-primary/10 to-background">
     <div className="container">
@@ -1274,16 +1257,16 @@ const zeyQuote = {
 
 // Speaking and consulting engagements. The first cards show up front, the rest sit behind "See all".
 const speakingEngagements: Engagement[] = [
-  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/tedx-2025-stage-sign.webp", imageAlt: "Adil Mukhi beside the TEDx sign" },
+  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/tedx-2025-stage-sign.jpg", imageAlt: "Adil Mukhi beside the TEDx sign" },
   { title: "Keynote Speaker, MockTank and Cyber Valkyries Cybersecurity Summit", detail: "September 7, 2025", quote: zeyQuote },
   { title: "Youth Speaker by video, AI for Good Summit, Geneva", detail: "2026 \u00b7 5Rights Foundation Youth Council (delivered by video)", image: "/5rights-youth-council-2026.png", imageAlt: "5Rights Youth Council" },
   { title: "Student Panelist, AI Panel for Ontario\u2019s Public Education Leaders (PCODE)", detail: "October 30, 2026 \u00b7 Peel District School Board (about 250 board leaders in the room)" },
   { title: "Workshop Facilitator, Partners In Health Canada student chapters", detail: "July 27, 2026 \u00b7 Online \u00b7 Paid engagement", image: "/spihc-toronto-logo.png", imageAlt: "Partners In Health Canada Toronto chapter logo" },
   { title: "Workshop Facilitator, From Ideas to Action", detail: "August 1, 2026 \u00b7 SPC Peel Thrive program, Sheridan Davis \u00b7 Paid engagement" },
   { title: "Closing Remarks, Toronto Stands Up for Aid: Renewing Canada\u2019s Leadership", detail: "September 26, 2026 \u00b7 Results Canada", image: "/results.jpg", imageAlt: "Results Canada" },
-  { title: "Keynote Speaker, Culture and Psychology Conference", detail: "October 2025 \u00b7 Dr. Interested" },
-  { title: "Opening Remarks, Emerging AI Technologies Workshop", detail: "June 27, 2026 \u00b7 Aga Khan Education Board for Canada" },
-  { title: "Opening Remarks, Fireside Chat on AI", detail: "November 29, 2025 \u00b7 Aga Khan Education Board for Canada" },
+  { title: "Keynote Speaker, Culture and Psychology Conference", detail: "October 2025 \u00b7 Dr. Interested", image: "/pictures/drinterested-2026/culture-psychology-conference-group.jpg", imageAlt: "Adil Mukhi with the Culture and Psychology Conference group" },
+  { title: "Opening Remarks, Emerging AI Technologies Workshop", detail: "June 27, 2026 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Emerging AI Technologies Workshop" },
+  { title: "Opening Remarks, Fireside Chat on AI", detail: "November 29, 2025 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Fireside Chat on AI" },
   { title: "Featured Interview, CBC Radio, on youth mental health and Bill C\u201134", detail: "2026" },
   { title: "Speaker, Global Youth Summit", detail: "April 18, 2026 \u00b7 The World Is Your Bowl of Noodles" },
   { title: "Closing Speaker, LOFT TAY Research Day", detail: "February 18, 2027", upcoming: true },
@@ -1303,13 +1286,13 @@ const consultingEngagements: Engagement[] = [
     },
   },
   { title: "Co-Knowledge Mobilization Champion, OPTIMAL (CIHR Healthy Youth Team Grant)", detail: "May 2026 to present \u00b7 SickKids", image: "/sickkids.jpg", imageAlt: "SickKids" },
-  { title: "Advisory Panel Member, Ontario School Phone Ban Study", detail: "2026 to present \u00b7 SickKids iKT Panel" },
+  { title: "Advisory Panel Member, Ontario School Phone Ban Study", detail: "2026 to present \u00b7 SickKids iKT Panel", image: "/sickkids.jpg", imageAlt: "SickKids logo" },
   { title: "Advisor and Co-Author, RE.sport Delphi study", detail: "University of Toronto KPE \u00b7 plus the Future of Sport Commission recommendations", image: "/uoftkpe_logo.jpg", imageAlt: "University of Toronto KPE" },
   { title: "Youth Advisor, Raising Canada Report 2024 and 2026, and Facilitator, Young Canadians\u2019 Parliament", detail: "Children First Canada", image: "/raising-canada-report-cover.jpg", imageAlt: "Raising Canada Report cover" },
-  { title: "Youth Advisory Committee Member", detail: "April 2026 to present \u00b7 Aga Khan Foundation Canada" },
+  { title: "Youth Advisory Committee Member", detail: "April 2026 to present \u00b7 Aga Khan Foundation Canada", image: "/akfc-yac-2026.png", imageAlt: "Aga Khan Foundation Canada Youth Advisory Committee" },
   { title: "Children\u2019s Privacy Code Consultation", detail: "July 2025 \u00b7 Office of the Privacy Commissioner of Canada" },
   { title: "Youth Tech Consultation", detail: "August 2025 \u00b7 UNICEF" },
-  { title: "Dr. Interested\u2019s mental health submission published by the UN OHCHR", detail: "2026" },
+  { title: "Dr. Interested\u2019s mental health submission published by the UN OHCHR", detail: "2026", image: "/ohchr-youth-mental-health-submission.jpg", imageAlt: "UN OHCHR youth mental health submission" },
 ]
 
 const PastEngagements = () => (
@@ -1340,7 +1323,7 @@ const WatchMeSpeak = () => (
           <div className="w-full aspect-[9/16] max-w-[315px] overflow-hidden rounded-lg">
             <iframe
               className="w-full h-full rounded-lg"
-              src="https://www.youtube.com/embed/PvS46xFqAtc"
+              src="https://www.youtube.com/embed/PvS46xFqAtc?autoplay=1&mute=1&loop=1&playlist=PvS46xFqAtc&playsinline=1&rel=0"
               title="YouTube video player"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -1394,29 +1377,14 @@ const WatchMeSpeak = () => (
         {/* TikTok */}
         <div className="flex flex-col items-center">
           <div className="w-full aspect-[9/16] max-w-[315px] overflow-hidden rounded-lg">
-            <blockquote
-              className="tiktok-embed"
-              cite="https://www.tiktok.com/@adilm.0/video/7564888481281920263"
-              data-video-id="7564888481281920263"
-              style={{
-                maxWidth: "315px",
-                minWidth: "315px",
-                margin: "0 auto",
-                height: "100%",
-                overflow: "hidden",
-              }}
-            >
-              <section>
-                <a
-                  target="_blank"
-                  title="@adilm.0"
-                  href="https://www.tiktok.com/@adilm.0?refer=embed"
-                  rel="noopener noreferrer"
-                >
-                  @adilm.0
-                </a>
-              </section>
-            </blockquote>
+            {/* TikTok's own player supports muted autoplay, which the blockquote embed does not */}
+            <iframe
+              className="w-full h-full rounded-lg"
+              src="https://www.tiktok.com/player/v1/7564888481281920263?autoplay=1&muted=1&loop=1&music_info=1&description=1&rel=0"
+              title="Adil Mukhi on TikTok"
+              allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+              allowFullScreen
+            ></iframe>
           </div>
         </div>
       </div>
@@ -1428,7 +1396,6 @@ export default function ClientServicesPage() {
   return (
     <main className="min-h-screen bg-background page-transition">
       <InstagramEmbedScript />
-      <TikTokEmbedScript />
       <Header />
       <ServicesStructuredData />
       <AnimatedSection>

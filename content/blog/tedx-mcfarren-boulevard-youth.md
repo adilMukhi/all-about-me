@@ -4,7 +4,7 @@ subtitle: "My TEDx talk, Stress, Memory, and Why You Can't Find Your Keys"
 date: '2025-06-12'
 updated: '2025-06-12'
 eventDate: '2025-06-12'
-image: "/tedx-2025-stage-sign.webp"
+image: "/tedx-2025-stage-sign.jpg"
 excerpt: "The minute before I walked on stage, I thought about my Grade 7 self."
 tags: ["speaking", "tedx"]
 type: reflection

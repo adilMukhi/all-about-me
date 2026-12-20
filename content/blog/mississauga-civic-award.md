@@ -4,7 +4,7 @@ subtitle: "The City of Mississauga Civic Award, with the Dr. Interested team"
 date: '2026-07-13'
 updated: '2026-07-13'
 eventDate: '2026-07-13'
-image: "/blog/draft-image-placeholder.svg"
+image: "/mississauga-civic-award-2026.jpg"
 excerpt: "I stood in front of the Mayor and Council with some of the very first Dr. Interested volunteers to receive the City of Mississauga Civic Award."
 tags: ["awards", "dr-interested"]
 type: reflection

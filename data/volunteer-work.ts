@@ -53,16 +53,6 @@ export const volunteerWork: VolunteerWork[] = [
     ],
   },
   {
-    role: "Auditory Research Volunteer",
-    organization: "The Hospital for Sick Children",
-    period: "Sep 2023 – Present",
-    description:
-      "Support auditory research for the cochlear implant program. Assist with data collection, research tasks, and collaboration in a clinical research environment.",
-    image: "/sickkids.jpg",
-    skills: ["Medical Research", "Research Assistance", "Data Collection", "Analytical Thinking", "Collaboration"],
-    link: "https://lab.research.sickkids.ca/harrison/",
-  },
-  {
     role: "School Clubs and Student Leadership",
     organization: "Glenforest Secondary School",
     period: "2023 to 2027",
@@ -72,9 +62,9 @@ export const volunteerWork: VolunteerWork[] = [
     link: "",
     stats: [
       "Peer Helper: tutored and mentored about 40 students in Math and English over 110 hours",
-      "Newcomers Club: leading events with over 50 participants and a team of 7",
+      "Newcomers Club: leading events with over 50 participants and a team of 7, from a 38 person pumpkin carving night to sharing Kids Help Phone resources with 50+ newcomer students",
       "Athletic Council award: Exemplary Contribution to Athletics",
-      "STEM Club: photographed the STEM Symposium (Jan 2025) and ushered speakers for the WOW STEM program (May 2025)",
+      "STEM Club: photographed the STEM Symposium (Jan 2025), ushered speakers for the WOW STEM program (May 2025), and as VP helped host 5 Grade 8 classes at the STEMposium",
     ],
     schoolRoles: [
       { club: "HOSA chapter", role: "Member and Competitor", period: "2023 to 2025", grades: [9, 10], gradeLabel: "HOSA Member and Competitor" },

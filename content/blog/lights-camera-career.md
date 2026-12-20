@@ -4,7 +4,7 @@ subtitle: "Second place at Lights, Camera, Career"
 date: '2026-12-15'
 updated: '2026-12-15'
 eventDate: '2026-12-15'
-image: "/blog/draft-image-placeholder.svg"
+image: "/dbnc.jpg"
 excerpt: "Results night at Lights, Camera, Career: every video played, and the top three were saved for last."
 tags: ["awards", "creative"]
 type: reflection

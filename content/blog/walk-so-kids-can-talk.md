@@ -4,7 +4,7 @@ subtitle: "Opening the Walk So Kids Can Talk with a spoken word poem"
 date: '2026-05-03'
 updated: '2026-05-03'
 eventDate: '2026-05-03'
-image: "/blog/draft-image-placeholder.svg"
+image: "/walk-so-kids-can-talk-poem.jpg"
 excerpt: "I opened the Walk So Kids Can Talk with a poem and carried the flag for more than 1,300 walkers."
 tags: ["spoken-word", "mental-health"]
 type: reflection

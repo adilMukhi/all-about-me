@@ -4,7 +4,7 @@ subtitle: "Why Can't They Play? with RE.sport and MLSE LaunchPad"
 date: '2026-05-01'
 updated: '2026-05-01'
 eventDate: '2026-05-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/uoftkpe_logo.jpg"
 excerpt: "We were asked to describe sport in one word."
 tags: ["events", "sport"]
 type: reflection

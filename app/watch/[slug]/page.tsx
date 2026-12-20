@@ -8,7 +8,7 @@ import PageLayout from "@/components/page-layout"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
-import { metaDescription, seoTitle } from "@/lib/seo-paths"
+import { getMediaForVideo, metaDescription, seoTitle } from "@/lib/seo-paths"
 import { videos, getVideoBySlug, getVideoPath, getVideoThumbnail, getVideoEmbedUrl } from "@/data/videos"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
@@ -192,6 +192,11 @@ export default async function WatchDetailPage({ params }: { params: Promise<{ sl
               <h2 className="text-xl font-semibold mb-3">About this {video.category.toLowerCase()}</h2>
               <p className="text-muted-foreground leading-8">{video.description}</p>
               {video.notes ? <p className="mt-4 text-muted-foreground leading-8">{video.notes}</p> : null}
+              {!video.notes && getMediaForVideo(video)?.quote ? (
+                <blockquote className="mt-4 border-l-4 border-primary/40 pl-4 italic text-muted-foreground leading-8">
+                  {getMediaForVideo(video)?.quote}
+                </blockquote>
+              ) : null}
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <Button asChild>
                   <a href={video.watchUrl} target="_blank" rel="noopener noreferrer">

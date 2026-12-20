@@ -4,7 +4,7 @@ subtitle: "Top 50 Youth in Canada"
 date: '2025-01-01'
 updated: '2025-01-01'
 eventDate: '2025-01-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/adilmukhitop50u18.jpg"
 excerpt: "What stood out was not the award. It was being surrounded by people leading change in their own communities."
 tags: ["awards", "advocacy"]
 type: reflection

@@ -4,7 +4,7 @@ subtitle: "My Toronto Climate Week Feeling Creative feature"
 date: '2026-03-01'
 updated: '2026-03-01'
 eventDate: '2026-03-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/drinterested-2026/code-blue-planet-toronto-climate-week.jpg"
 excerpt: "The branching pipeline in my piece, The Veins of Progress, is what I want you to look at first."
 tags: ["creative", "climate"]
 type: reflection

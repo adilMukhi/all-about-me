@@ -4,7 +4,7 @@ subtitle: "Hearing loss, my implant and Dress Loud Day"
 date: '2026-05-13'
 updated: '2026-05-13'
 eventDate: '2026-05-13'
-image: "/blog/draft-image-placeholder.svg"
+image: "/voice-logo-2023-large.png"
 excerpt: "I started losing my hearing in Grade 4, and nobody could tell me why."
 tags: ["health", "advocacy", "hearing"]
 type: reflection

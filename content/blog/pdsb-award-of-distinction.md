@@ -4,7 +4,7 @@ subtitle: "The PDSB Award of Distinction, presented during Education Week"
 date: '2026-05-08'
 updated: '2026-05-08'
 eventDate: '2026-05-08'
-image: "/blog/draft-image-placeholder.svg"
+image: "/certificates/award of distintion (1).png"
 excerpt: "One line in the Director of Education's letter stayed with me after I received the Peel District School Board Award of Distinction."
 tags: ["awards", "school"]
 type: reflection

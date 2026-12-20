@@ -4,7 +4,7 @@ subtitle: "What the 2026 Impact Report says"
 date: '2026-11-14'
 updated: '2026-11-14'
 eventDate: '2026-11-14'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/drinterested-2026/team-group-photo.jpg"
 excerpt: "Dr. Interested is two years old. Here are the numbers from the 2026 Annual Impact Report."
 tags: ["dr-interested", "impact"]
 type: reflection

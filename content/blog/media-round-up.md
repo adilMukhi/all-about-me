@@ -4,7 +4,7 @@ subtitle: "A short round up of my media coverage"
 date: '2026-12-01'
 updated: '2026-12-01'
 eventDate: '2026-12-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/adil-mukhi-queens-park-tv-interview.jpg"
 excerpt: "I was studying for IB mocks when I got a Google Alert."
 tags: ["media"]
 type: reflection

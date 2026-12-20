@@ -220,7 +220,7 @@ export default function SpokenWordPage() {
                     </h3>
                     <p className="text-muted-foreground">{s.detail}</p>
                     {s.title === "TEDx" && (
-                      <Image src="/tedx-2025-stage-sign.webp" alt="Adil Mukhi beside the TEDx sign" width={300} height={400} className="mt-4 rounded-lg" />
+                      <Image src="/tedx-2025-stage-sign.jpg" alt="Adil Mukhi beside the TEDx sign" width={300} height={400} className="mt-4 rounded-lg" />
                     )}
                   </div>
                 </Stagger>

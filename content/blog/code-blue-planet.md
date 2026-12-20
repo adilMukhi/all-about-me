@@ -4,7 +4,7 @@ subtitle: "Code Blue Planet, a climate health conference for Toronto Climate Wee
 date: '2026-06-07'
 updated: '2026-06-07'
 eventDate: '2026-06-07'
-image: "/blog/draft-image-placeholder.svg"
+image: "/code-blue-planet-closing-remarks.jpg"
 excerpt: "Between IB exams and Ontario exams, we ran a climate health conference."
 tags: ["events", "climate"]
 type: reflection

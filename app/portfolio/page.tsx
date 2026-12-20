@@ -16,7 +16,7 @@ export default function PortfolioPage() {
       title: "Spoken Word & Creative",
       description: "Poetry, stories, speeches, and music",
       icon: Mic,
-      image: "/tedx-2025-stage-sign.webp",
+      image: "/tedx-2025-stage-sign.jpg",
       href: "/portfolio/spoken-word",
       color: "from-rose-500 to-amber-500",
     },

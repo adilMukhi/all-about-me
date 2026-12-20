@@ -4,7 +4,7 @@ subtitle: "Waking up to my words on National Child Day"
 date: '2025-11-20'
 updated: '2025-11-20'
 eventDate: '2025-11-20'
-image: "/blog/draft-image-placeholder.svg"
+image: "/un-youth-mental-health-report.jpg"
 excerpt: "I woke up to my words quoted by the UN on National Child Day."
 tags: ["media", "advocacy"]
 type: reflection
