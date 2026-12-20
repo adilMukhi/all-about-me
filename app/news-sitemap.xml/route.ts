@@ -1,6 +1,6 @@
 import { getPublishedPosts, BLOG_SITE_URL as siteUrl } from "@/lib/blog"
 
-const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;")
 
 /** Google News sitemap: only posts from the last two days. Sign-up in Publisher Center is separate. */
 export function GET() {
@@ -10,7 +10,7 @@ export function GET() {
     .map(
       (p) => `
   <url>
-    <loc>${siteUrl}/blog/${p.slug}</loc>
+    <loc>${esc(`${siteUrl}/blog/${encodeURIComponent(p.slug)}`)}</loc>
     <news:news>
       <news:publication>
         <news:name>Adil Mukhi</news:name>

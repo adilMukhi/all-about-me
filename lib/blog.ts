@@ -29,6 +29,7 @@ const wordCount = (html: string) =>
 
 function readPost(file: string): BlogPost | null {
   const slug = file.replace(/\.mdx?$/, "")
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return null
   const raw = fs.readFileSync(path.join(BLOG_DIR, file), "utf8")
   const { data, content } = matter(raw)
   const isoDate = toIso(data.date)

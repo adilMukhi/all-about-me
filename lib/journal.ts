@@ -17,6 +17,7 @@ export function getLetters(): JournalLetter[] {
     .map((f) => {
       const { data, content } = matter(fs.readFileSync(path.join(DIR, f), "utf8"))
       if (data.draft === true) return null
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(f.replace(/\.mdx?$/, ""))) return null
       const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date ?? "")
       return {
         slug: f.replace(/\.mdx?$/, ""),

@@ -51,7 +51,7 @@ export function BlogIndex({ posts, tags }: { posts: BlogCardPost[]; tags: string
         {shown.map((post) => (
           <Card key={post.slug} className="group h-full overflow-hidden transition-shadow hover:shadow-lg">
             <div className="relative h-56 overflow-hidden">
-              <Link href={`/blog/${post.slug}`} className="block h-full" aria-label={`Read ${post.title}`}>
+              <Link href={`/blog/${encodeURIComponent(post.slug)}`} className="block h-full" aria-label={`Read ${post.title}`}>
                 <Image src={post.image || "/placeholder.svg"} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
               </Link>
               {post.draft && (
@@ -64,7 +64,7 @@ export function BlogIndex({ posts, tags }: { posts: BlogCardPost[]; tags: string
                 <span className="flex items-center"><Clock className="mr-1 h-3 w-3" aria-hidden="true" />{post.readingMinutes} min read</span>
               </div>
               <CardTitle as="h2" style={{ fontFamily: "'Bubblegum Sans', var(--font-fredoka), Fredoka, 'Trebuchet MS', system-ui, sans-serif" }}>
-                <Link href={`/blog/${post.slug}`} className="hover:text-primary">{post.title}</Link>
+                <Link href={`/blog/${encodeURIComponent(post.slug)}`} className="hover:text-primary">{post.title}</Link>
               </CardTitle>
               <CardDescription className="text-base">{post.subtitle}</CardDescription>
             </CardHeader>
@@ -75,7 +75,7 @@ export function BlogIndex({ posts, tags }: { posts: BlogCardPost[]; tags: string
                   <span key={t} className="rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">{t}</span>
                 ))}
               </div>
-              <Link href={`/blog/${post.slug}`} aria-label={`Read more: ${post.title}`} className="inline-flex items-center font-medium text-primary">
+              <Link href={`/blog/${encodeURIComponent(post.slug)}`} aria-label={`Read more: ${post.title}`} className="inline-flex items-center font-medium text-primary">
                 Read more <ArrowRight className="ml-1 h-4 w-4" aria-hidden="true" />
               </Link>
             </CardContent>

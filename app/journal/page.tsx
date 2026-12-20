@@ -24,7 +24,7 @@ export default function JournalPage() {
             <ul className="space-y-6">
               {letters.map((l) => (
                 <li key={l.slug}>
-                  <Link href={`/journal/${l.slug}`} className="text-xl font-semibold text-primary underline underline-offset-2">
+                  <Link href={`/journal/${encodeURIComponent(l.slug)}`} className="text-xl font-semibold text-primary underline underline-offset-2">
                     {l.title}
                   </Link>
                   <p className="text-sm text-muted-foreground">{l.date}</p>
