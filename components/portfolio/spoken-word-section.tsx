@@ -103,8 +103,14 @@ export function SpokenWordSection() {
               {s.title.startsWith("Story Slam") && (
                 <Image src="/story-slam-2025-library-stage.png" alt="Adil Mukhi on stage at the Mississauga Library Story Slam" width={300} height={451} className="mt-4 rounded-lg" />
               )}
+              {s.title.startsWith("Youth Speaker Challenge") && (
+                <Image src="/HSHRF.png" alt="Harry Singha Foundation logo" width={300} height={300} className="mt-4 rounded-lg object-contain" />
+              )}
+              {s.title.startsWith("Lights, Camera, Career") && (
+                <Image src="/dbnc.jpg" alt="Dixie Bloor Neighbourhood Centre" width={300} height={300} className="mt-4 rounded-lg object-contain" />
+              )}
               {s.title === "TEDx" && (
-                <Image src="/tedx-2025-stage-sign.jpg" alt="Adil Mukhi beside the TEDx sign" width={300} height={400} className="mt-4 rounded-lg" />
+                <Image src="/pictures/adil-mukhi-tedx-speaking-2.jpeg" alt="Adil Mukhi speaking on the TEDx stage" width={300} height={660} className="mt-4 rounded-lg" />
               )}
             </div>
           </Stagger>

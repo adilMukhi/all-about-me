@@ -4,7 +4,7 @@ subtitle: "On CBC Radio about youth mental health and Bill C-34"
 date: '2026-09-20'
 updated: '2026-09-20'
 eventDate: '2026-09-20'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/adil-mukhi-outdoor-phone-call.jpg"
 excerpt: "I spoke on CBC Radio about youth mental health and Bill C-34."
 tags: ["media", "mental-health"]
 type: reflection

@@ -641,7 +641,7 @@ export const researchProjects: ResearchProject[] = [
     title: "Which Teacher is the Easiest to Hear at Glenforest SS: An Analysis of Cochlear Implant and Normal Hearing Clarity using the Fourier Series",
     description:
       "My IB Math SL Internal Assessment. It compares how clearly teachers' voices come through for a cochlear implant and for normal hearing, using the Fourier series. It connects my own hearing story with the auditory research I volunteered on at SickKids.",
-    image: "",
+    image: "/pictures/adil-mukhi-cafe-laptop.jpg",
     tags: ["Mathematics", "Hearing", "Fourier Series"],
     institution: "Glenforest Secondary School",
     year: "2026",

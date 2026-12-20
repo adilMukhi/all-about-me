@@ -4,7 +4,7 @@ subtitle: "Facilitating From Ideas to Action at Sheridan Davis"
 date: '2026-08-01'
 updated: '2026-08-01'
 eventDate: '2026-08-01'
-image: "/blog/draft-image-placeholder.svg"
+image: "/pictures/adil-mukhi-atrium.jpg"
 excerpt: "I turned around in wing B looking for room C217, handouts already printed."
 tags: ["speaking", "workshops"]
 type: reflection

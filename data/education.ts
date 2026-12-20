@@ -58,7 +58,7 @@ export const educationData: Education[] = [
     description:
       "In progress: IB DP 2. Global education framework focusing on research, communication, and global understanding skills.",
     link: "https://www.ibo.org/benefits/",
-    image: "",
+    image: "/gfss-logo.jpg",
     slug: "ib-diploma",
     longDescription:
       "In progress: IB DP 2. International Baccalaureate program emphasizing critical thinking, research skills, and global perspective. Comprehensive curriculum preparing students for university-level work.",

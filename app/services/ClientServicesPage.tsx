@@ -1257,19 +1257,19 @@ const zeyQuote = {
 
 // Speaking and consulting engagements. The first cards show up front, the rest sit behind "See all".
 const speakingEngagements: Engagement[] = [
-  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/tedx-2025-stage-sign.jpg", imageAlt: "Adil Mukhi beside the TEDx sign" },
+  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/pictures/adil-mukhi-tedx-speaking-2.jpeg", imageAlt: "Adil Mukhi speaking on the TEDx stage" },
   { title: "Keynote Speaker, MockTank and Cyber Valkyries Cybersecurity Summit", detail: "September 7, 2025", quote: zeyQuote },
   { title: "Youth Speaker by video, AI for Good Summit, Geneva", detail: "2026 \u00b7 5Rights Foundation Youth Council (delivered by video)", image: "/5rights-youth-council-2026.png", imageAlt: "5Rights Youth Council" },
   { title: "Student Panelist, AI Panel for Ontario\u2019s Public Education Leaders (PCODE)", detail: "October 30, 2026 \u00b7 Peel District School Board (about 250 board leaders in the room)" },
   { title: "Workshop Facilitator, Partners In Health Canada student chapters", detail: "July 27, 2026 \u00b7 Online \u00b7 Paid engagement", image: "/spihc-toronto-logo.png", imageAlt: "Partners In Health Canada Toronto chapter logo" },
-  { title: "Workshop Facilitator, From Ideas to Action", detail: "August 1, 2026 \u00b7 SPC Peel Thrive program, Sheridan Davis \u00b7 Paid engagement" },
+  { title: "Workshop Facilitator, From Ideas to Action", detail: "August 1, 2026 \u00b7 SPC Peel Thrive program, Sheridan Davis \u00b7 Paid engagement", image: "/pictures/adil-mukhi-atrium.jpg", imageAlt: "Adil Mukhi" },
   { title: "Closing Remarks, Toronto Stands Up for Aid: Renewing Canada\u2019s Leadership", detail: "September 26, 2026 \u00b7 Results Canada", image: "/results.jpg", imageAlt: "Results Canada" },
   { title: "Keynote Speaker, Culture and Psychology Conference", detail: "October 2025 \u00b7 Dr. Interested", image: "/pictures/drinterested-2026/culture-psychology-conference-group.jpg", imageAlt: "Adil Mukhi with the Culture and Psychology Conference group" },
   { title: "Opening Remarks, Emerging AI Technologies Workshop", detail: "June 27, 2026 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Emerging AI Technologies Workshop" },
   { title: "Opening Remarks, Fireside Chat on AI", detail: "November 29, 2025 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Fireside Chat on AI" },
-  { title: "Featured Interview, CBC Radio, on youth mental health and Bill C\u201134", detail: "2026" },
-  { title: "Speaker, Global Youth Summit", detail: "April 18, 2026 \u00b7 The World Is Your Bowl of Noodles" },
-  { title: "Closing Speaker, LOFT TAY Research Day", detail: "February 18, 2027", upcoming: true },
+  { title: "Featured Interview, CBC Radio, on youth mental health and Bill C\u201134", detail: "2026", image: "/pictures/adil-mukhi-outdoor-phone-call.jpg", imageAlt: "Adil Mukhi on a call" },
+  { title: "Speaker, Global Youth Summit", detail: "April 18, 2026 \u00b7 The World Is Your Bowl of Noodles", image: "/pictures/adil-mukhi-dr-interested-studio-light.jpg", imageAlt: "Adil Mukhi" },
+  { title: "Closing Speaker, LOFT TAY Research Day", detail: "February 18, 2027", image: "/pictures/adil-mukhi-portrait-closeup.jpg", imageAlt: "Adil Mukhi", upcoming: true },
 ]
 
 const consultingEngagements: Engagement[] = [
