@@ -45,8 +45,8 @@ export default function BlogPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
-      <main className="min-h-screen bg-background page-transition">
-        <section className="py-16 bg-gradient-to-b from-primary/10 to-background">
+      <main className="min-h-screen bg-[#faf8f3] page-transition dark:bg-background">
+        <section className="py-16 bg-gradient-to-b from-primary/10 to-[#faf8f3] dark:to-background">
           <div className="container">
             <SEOBreadcrumbs items={[{ label: "Blog", href: "/blog", active: true }]} />
             <h1

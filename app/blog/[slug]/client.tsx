@@ -62,7 +62,7 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-background">
+      <main className="min-h-screen bg-[#faf8f3] dark:bg-background">
         <article className="py-16">
           <div className="container max-w-4xl mx-auto px-4">
             <div className="flex items-center gap-2 mb-8">

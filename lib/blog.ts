@@ -97,8 +97,19 @@ export function getRelatedPosts(post: BlogPost, count = 3): BlogPost[] {
     .map(({ other }) => other)
 }
 
+export const BLOG_TAGS = ["awards", "speaking", "advocacy", "dr-interested", "how-to"] as const
+
+export const BLOG_TAG_LABELS: Record<string, string> = {
+  awards: "Awards",
+  speaking: "Speaking",
+  advocacy: "Advocacy",
+  "dr-interested": "Dr. Interested",
+  "how-to": "How-to",
+}
+
 export function getAllTags(): string[] {
-  return Array.from(new Set(getVisiblePosts().flatMap((post) => post.tags))).sort()
+  const used = new Set(getVisiblePosts().flatMap((post) => post.tags))
+  return BLOG_TAGS.filter((tag) => used.has(tag))
 }
 
 export const BLOG_SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
