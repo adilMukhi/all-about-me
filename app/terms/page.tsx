@@ -50,6 +50,10 @@ export default function TermsOfUsePage() {
         You may view, quote, and link to the site with attribution. You may not republish substantial portions, present
         the material as your own, or use it to imply endorsement, without permission.
       </p>
+      <p>
+        Photographs of Adil Mukhi may be used for free for non-commercial purposes if you credit &quot;Photo: Adil Mukhi&quot; and the
+        credit links to https://adilmukhi.vercel.app. Commercial use requires a paid license; contact adilm@drinterested.org.
+      </p>
 
       <h2>2. Acceptable use</h2>
       <ul>

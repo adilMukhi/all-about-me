@@ -161,7 +161,6 @@ export const metadata: Metadata = {
     description:
       "Adil Mukhi is a public speaker, consultant, and youth advocate. At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories that has impacted more than 389,000 young people.",
     siteName: "Adil Mukhi",
-    authors: ["Adil Mukhi"],
     images: [
       {
         url: "/og-image.png",
@@ -284,7 +283,7 @@ export default function RootLayout({
               mainEntityOfPage: siteUrl,
               image: [
                 ["/pictures/adil-mukhi-formal-headshot.jpg", "Formal headshot of Adil Mukhi"],
-                ["/pictures/adil-mukhi-queens-park-flags-portrait.jpg", "Adil Mukhi at Queen's Park, 2026"],
+                ["/pictures/adil-mukhi-ontario-medal-portrait.jpg", "Adil Mukhi with the Ontario Medal for Young Volunteers, Queen's Park, 2026"],
                 ["/ontario-medal-young-volunteers-2026.jpg", "Adil Mukhi receiving the Ontario Medal for Young Volunteers at Queen's Park"],
                 ["/pictures/adil-mukhi-tedx-speaking-1.png", "Adil Mukhi speaking at TEDx"],
                 ["/pictures/adil-mukhi-portrait-closeup.jpg", "Portrait of Adil Mukhi"],
@@ -293,9 +292,9 @@ export default function RootLayout({
                 url: `${siteUrl}${encodeURI(path)}`,
                 contentUrl: `${siteUrl}${encodeURI(path)}`,
                 caption,
-                creditText: "Adil Mukhi",
+                creditText: "Photo: Adil Mukhi",
                 creator: { "@type": "Person", name: "Adil Mukhi" },
-                copyrightNotice: "© Adil Mukhi",
+                copyrightNotice: "© Adil Mukhi. Free to use for non-commercial purposes with credit to Adil Mukhi linking to https://adilmukhi.vercel.app. Commercial use requires a paid license: adilm@drinterested.org.",
                 license: `${siteUrl}/terms`,
                 acquireLicensePage: `${siteUrl}/media-inquiries`,
               })),

@@ -9,6 +9,8 @@ import SocialLinks from "@/components/social-links"
 import Image from "next/image"
 import { EngagementCards, type Engagement } from "@/components/services/engagement-cards"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
+import { RateCard } from "@/components/services/rate-card"
+import { priceSpecs } from "@/data/service-rates"
 import { CAL_BOOKING_URL, CONTACT_EMAIL, WIKIDATA_ADIL_MUKHI, WIKIDATA_DR_INTERESTED, WORK_PHONE_DISPLAY, WORK_PHONE_TEL } from "@/lib/site"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
@@ -139,53 +141,8 @@ const SpeakingEngagementsHero = () => (
               </div>
             </div>
 
-            <div id="booking" className="mt-8 p-6 bg-gradient-to-r from-primary/5 to-primary/10 rounded-lg border border-primary/30">
-              <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
-                <h4 className="text-lg font-semibold text-primary">Approximate Rates</h4>
-                <Button asChild size="lg" className="px-12 py-3 text-lg font-semibold">
-                  <a href={CAL_BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                    Get your tailored rate
-                  </a>
-                </Button>
-              </div>
-              <p className="text-sm text-muted-foreground mb-4 italic">
-                The rates below are approximate. All rates are <strong>tailored</strong> based on your specific needs, event scope, and preparation requirements. To discuss your project and receive an official quote, book a meeting below.
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <h5 className="text-base font-semibold text-primary mb-3">Public Speaking</h5>
-                  <div className="space-y-3 text-sm text-muted-foreground">
-                    <div>
-                      <p className="font-medium text-foreground">For-Profit Companies</p>
-                      <ul className="ml-3 space-y-1 mt-1">
-                        <li>• <strong>In-Person:</strong> $400/hour <span className="text-xs">(+ travel, accommodation, meals if needed)</span></li>
-                        <li>• <strong>Online:</strong> $200/hour</li>
-                      </ul>
-                    </div>
-                    <div>
-                      <p className="font-medium text-foreground">Non-Profit & Social Good</p>
-                      <ul className="ml-3 space-y-1 mt-1">
-                        <li>• <strong>In-Person:</strong> $200/hour <span className="text-xs">(+ travel, accommodation, meals if needed)</span></li>
-                        <li>• <strong>Online:</strong> $100/hour</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-
-                <div>
-                  <h5 className="text-base font-semibold text-primary mb-3">Consulting Services</h5>
-                  <div className="space-y-3 text-sm text-muted-foreground">
-                    <div>
-                      <ul className="space-y-2">
-                        <li>• <strong>In-Person:</strong> $150/hour</li>
-                        <li>• <strong>Online:</strong> $75/hour</li>
-                      </ul>
-                    </div>
-                    <p className="text-xs italic mt-4">Minimum engagement varies by project scope</p>
-                  </div>
-                </div>
-              </div>
+            <div className="mt-8">
+              <RateCard bookingUrl={CAL_BOOKING_URL} />
             </div>
           </div>
           </div>
@@ -548,42 +505,7 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-keynote-speaking`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "400",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person keynote speaking rate for for-profit companies, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "Online",
-                description: "Approximate online keynote speaking rate for for-profit companies.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person keynote speaking rate for nonprofits and social good organizations, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "100",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "Online",
-                description: "Approximate online keynote speaking rate for nonprofits and social good organizations.",
-              },
-            ],
+            priceSpecification: priceSpecs("keynote"),
             url: `${siteUrl}/services#booking`,
           },
           {
@@ -592,42 +514,7 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-interactive-workshops`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "400",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person interactive workshop rate for for-profit companies, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "Online",
-                description: "Approximate online interactive workshop rate for for-profit companies.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person interactive workshop rate for nonprofits and social good organizations, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "100",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "Online",
-                description: "Approximate online interactive workshop rate for nonprofits and social good organizations.",
-              },
-            ],
+            priceSpecification: priceSpecs("workshop"),
             url: `${siteUrl}/services#booking`,
           },
           {
@@ -636,43 +523,7 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-panel-discussions`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "400",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person panel speaking or moderation rate for for-profit companies, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "Online",
-                description: "Approximate online panel speaking or moderation rate for for-profit companies.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person panel speaking or moderation rate for nonprofits and social good organizations, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "100",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "Online",
-                description:
-                  "Approximate online panel speaking or moderation rate for nonprofits and social good organizations.",
-              },
-            ],
+            priceSpecification: priceSpecs("panel"),
             url: `${siteUrl}/services#booking`,
           },
           {
@@ -681,43 +532,7 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-event-facilitation-mc`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "400",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person event facilitation and MC rate for for-profit companies, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "Online",
-                description: "Approximate online event facilitation and MC rate for for-profit companies.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person event facilitation and MC rate for nonprofits and social good organizations, plus travel, accommodation, and meals if needed.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "100",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "Online",
-                description:
-                  "Approximate online event facilitation and MC rate for nonprofits and social good organizations.",
-              },
-            ],
+            priceSpecification: priceSpecs("mc"),
             url: `${siteUrl}/services#booking`,
           },
           {
@@ -726,26 +541,6 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-interviews`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "200",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "For-Profit Company",
-                priceType: "Online",
-                description:
-                  "Approximate online interview, podcast guest, or media appearance rate for for-profit organizations.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "100",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Nonprofit Organization",
-                priceType: "Online",
-                description:
-                  "Approximate online interview, podcast guest, or media appearance rate for nonprofits and social good organizations.",
-              },
-            ],
             url: `${siteUrl}/services#booking`,
           },
           {
@@ -754,26 +549,7 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-consulting`,
             },
-            priceSpecification: [
-              {
-                "@type": "PriceSpecification",
-                price: "150",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Organization",
-                priceType: "InPerson",
-                description:
-                  "Approximate in-person consulting rate for youth advocacy, engagement, policy review, research collaboration, and curriculum input.",
-              },
-              {
-                "@type": "PriceSpecification",
-                price: "75",
-                priceCurrency: "CAD",
-                eligibleCustomerType: "Organization",
-                priceType: "Online",
-                description:
-                  "Approximate online consulting rate for youth advocacy, engagement, policy review, research collaboration, and curriculum input.",
-              },
-            ],
+            priceSpecification: priceSpecs("consulting"),
             url: `${siteUrl}/services#booking`,
           },
         ],
@@ -1098,31 +874,31 @@ const ServicesStructuredData = () => {
             name: "Are Adil’s speaking and consulting services paid?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Yes. All speaking and consulting services are offered as paid engagements. Rates are tailored based on event scope, format, audience, and preparation requirements, with approximate hourly rates provided for for-profit and nonprofit organizations.",
+              text: "Yes. All speaking and consulting services are offered as paid engagements. Rates are tailored based on event scope, format, audience, and preparation requirements, with published base hourly rates for for-profit and nonprofit organizations. Every engagement starts with a free 15 minute call.",
             },
           },
           {
             "@type": "Question",
-            name: "What are the approximate speaking rates for for-profit organizations?",
+            name: "What are the base speaking rates for for-profit organizations?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "For for-profit organizations, approximate rates are $400/hour for in-person speaking (plus travel, accommodation, and meals if needed) and $200/hour for online speaking.",
+              text: "For for-profit organizations, base rates are $400 CAD per hour in person (plus travel, accommodation, and meals if needed) and $200 CAD per hour online. This applies to keynotes, workshops, panels, and event facilitation or MC work. Quotes start at these rates.",
             },
           },
           {
             "@type": "Question",
-            name: "What are the approximate speaking rates for nonprofits and social good organizations?",
+            name: "What are the base speaking rates for nonprofits and social good organizations?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "For nonprofits and social good organizations, approximate rates are $200/hour for in-person speaking (plus travel, accommodation, and meals if needed) and $100/hour for online speaking.",
+              text: "For nonprofits and social good organizations, base rates are $200 CAD per hour in person (plus travel, accommodation, and meals if needed) and $100 CAD per hour online. This applies to keynotes, workshops, panels, and event facilitation or MC work. Quotes start at these rates.",
             },
           },
           {
             "@type": "Question",
-            name: "What are the approximate consulting rates?",
+            name: "What are the base consulting rates?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Consulting services are approximately $150/hour for in-person engagements and $75/hour for online engagements. Minimum engagement varies by project scope.",
+              text: "Consulting is $150 CAD per hour in person and $75 CAD per hour online, for every organization type. Preparation time and multi session projects are quoted per project.",
             },
           },
           {

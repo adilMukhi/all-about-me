@@ -10,7 +10,7 @@ import { Download } from "lucide-react"
 import { headshots, inAction, type Shot } from "@/data/headshots"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
-const LAST_UPDATED = "September 5, 2026"
+const LAST_UPDATED = "December 21, 2026"
 
 export const metadata: Metadata = {
   title: "Headshots & Images of Adil Mukhi",
@@ -58,9 +58,9 @@ const structuredData = {
     contentUrl: `${siteUrl}${encodeURI(shot.src)}`,
     name: shot.alt,
     caption: shot.caption,
-    creditText: "Adil Mukhi",
+    creditText: "Photo: Adil Mukhi",
     creator: { "@type": "Person", name: "Adil Mukhi" },
-    copyrightNotice: "© Adil Mukhi",
+    copyrightNotice: "© Adil Mukhi. Free to use for non-commercial purposes with credit to Adil Mukhi linking to https://adilmukhi.vercel.app. Commercial use requires a paid license: adilm@drinterested.org.",
     license: `${siteUrl}/terms`,
     acquireLicensePage: `${siteUrl}/media-inquiries`,
     about: { "@id": `${siteUrl}/#person` },
@@ -127,8 +127,9 @@ export default function HeadshotsPage() {
             </h1>
             <p className="mt-4 max-w-3xl text-[15px] leading-7 text-muted-foreground">
               Photos of Adil Mukhi cleared for use in publications, event programs, and online coverage. Click{" "}
-              <strong>Download</strong> to save the full-size file. Please credit as{" "}
-              <em>Courtesy of Adil Mukhi</em> unless a specific photographer credit is provided on request. Do not crop or
+              <strong>Download</strong> to save the full-size file. All images are copyright Adil Mukhi. You may use them for free for non-commercial purposes (news coverage, event programs, education, personal and nonprofit use) as long as you credit{" "}
+              <em>Photo: Adil Mukhi</em> and the credit links to{" "}
+              <a href="https://adilmukhi.vercel.app" className="text-primary underline underline-offset-2">adilmukhi.vercel.app</a>. Commercial use (advertising, paid products or merchandise) needs a paid license; email to arrange it. A specific photographer credit may apply where noted. Do not crop or
               edit in a way that misrepresents the subject or context. Need a higher-resolution file or a different crop?{" "}
               <a href="mailto:adilm@drinterested.org" className="text-primary underline underline-offset-2">
                 adilm@drinterested.org

@@ -426,10 +426,13 @@ export const artSportsPortfolioMetadata: Metadata = {
 }
 
 export const servicesMetadata: Metadata = {
-  title: "Services - Public Speaking, Spoken Word & Research Advising",
+  title: "Hire Adil Mukhi: Public Speaker, Consultant & Youth Advocate",
   description:
-    "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
+    "Hire Adil Mukhi, public speaker, consultant and youth advocate. Base rates from $200 per hour online and $400 in person (CAD) for keynotes, workshops, panels and MC work, consulting from $75. Every project starts with a free 15 minute call.",
   keywords: [
+    "how to hire Adil Mukhi",
+    "Adil Mukhi speaking fees",
+    "public speaker, consultant and youth advocate",
     "public speaker Mississauga",
     "youth speaker GTA",
     "TEDx speaker Mississauga",
@@ -457,7 +460,7 @@ export const servicesMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Services - Speaking & Consulting",
     description:
-      "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
+      "Hire Adil Mukhi, public speaker, consultant and youth advocate. Base rates from $200 per hour online and $400 in person (CAD) for keynotes, workshops, panels and MC work, consulting from $75. Every project starts with a free 15 minute call.",
     url: `${siteUrl}/services`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Speaking & Consulting Services" },
@@ -467,7 +470,7 @@ export const servicesMetadata: Metadata = {
     ...defaultTwitter,
     title: "Mississauga Public Speaker Hire | Adil Mukhi",
     description:
-      "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
+      "Hire Adil Mukhi, public speaker, consultant and youth advocate. Base rates from $200 per hour online and $400 in person (CAD) for keynotes, workshops, panels and MC work, consulting from $75. Every project starts with a free 15 minute call.",
   },
 }
 
