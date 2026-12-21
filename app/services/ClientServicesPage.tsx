@@ -541,7 +541,6 @@ const ServicesStructuredData = () => {
             itemOffered: {
               "@id": `${siteUrl}/services#service-interviews`,
             },
-            priceSpecification: priceSpecs("interviews"),
             url: `${siteUrl}/services#booking`,
           },
           {

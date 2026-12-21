@@ -2,7 +2,7 @@
 // The visible rate card on /services and the schema.org price data both read from here,
 // so the numbers can never drift apart. Change a rate here and both update.
 
-export type RateKey = "keynote" | "workshop" | "panel" | "mc" | "interviews" | "consulting"
+export type RateKey = "keynote" | "workshop" | "panel" | "mc" | "consulting"
 
 export type RateRow = {
   key: RateKey
@@ -53,14 +53,6 @@ export const rateRows: RateRow[] = [
     forProfit: { inPerson: 400, online: 200 },
     nonprofit: { inPerson: 200, online: 100 },
     schemaNoun: "event facilitation and MC",
-  },
-  {
-    key: "interviews",
-    label: "Interviews and podcasts",
-    detail: "Media appearances and podcast guest spots (online)",
-    forProfit: { inPerson: null, online: 200 },
-    nonprofit: { inPerson: null, online: 100 },
-    schemaNoun: "interview, podcast guest, or media appearance",
   },
   {
     key: "consulting",
