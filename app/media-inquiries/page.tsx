@@ -16,7 +16,7 @@ const LAST_UPDATED = "September 5, 2026"
 export const metadata: Metadata = {
   title: "Media Inquiries",
   description:
-    "Media kit for Adil Mukhi, Mississauga youth speaker, spoken word poet and research advisor: bio, press photos, interview topics and how to reach him.",
+    "Media kit for Adil Mukhi, public speaker, consultant and youth advocate: bio, press photos, interview topics and how to reach him.",
   alternates: { canonical: `${siteUrl}/media-inquiries` },
   openGraph: {
     type: "website",

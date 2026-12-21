@@ -128,7 +128,7 @@ const SpeakingEngagementsHero = () => (
               </div>
             </div>
 
-            <div className="mt-8 p-6 bg-white/50 rounded-lg border border-primary/20">
+            <div className="mt-8 p-6 bg-white/50 rounded-lg border border-primary/20" data-nosnippet>
               <h4 className="text-lg font-semibold text-primary mb-3">Paid Services</h4>
               <div className="space-y-2 text-muted-foreground">
                 <p>
