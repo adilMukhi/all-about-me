@@ -60,7 +60,7 @@ const structuredData = {
     caption: shot.caption,
     creditText: "Photo: Adil Mukhi",
     creator: { "@type": "Person", name: "Adil Mukhi" },
-    copyrightNotice: "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.com).",
+    copyrightNotice: "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.vercel.app).",
     license: `${siteUrl}/terms`,
     acquireLicensePage: `${siteUrl}/media-inquiries`,
     about: { "@id": `${siteUrl}/#person` },
@@ -128,7 +128,7 @@ export default function HeadshotsPage() {
             <p className="mt-4 max-w-3xl text-[15px] leading-7 text-muted-foreground">
               Photos of Adil Mukhi cleared for use in publications, event programs, and online coverage. Click{" "}
               <strong>Download</strong> to save the full-size file. All images are copyright Adil Mukhi. Attribution is required: please credit every use as{" "}
-              <em>Photo: Adil Mukhi</em> (or <em>Courtesy of Adil Mukhi</em>) and link to adilmukhi.com unless a specific photographer credit is provided on request. Do not crop or
+              <em>Photo: Adil Mukhi</em> (or <em>Courtesy of Adil Mukhi</em>) and link to adilmukhi.vercel.app unless a specific photographer credit is provided on request. Do not crop or
               edit in a way that misrepresents the subject or context. Need a higher-resolution file or a different crop?{" "}
               <a href="mailto:adilm@drinterested.org" className="text-primary underline underline-offset-2">
                 adilm@drinterested.org

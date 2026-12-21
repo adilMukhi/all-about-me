@@ -295,7 +295,7 @@ export default function RootLayout({
                 caption,
                 creditText: "Photo: Adil Mukhi",
                 creator: { "@type": "Person", name: "Adil Mukhi" },
-                copyrightNotice: "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.com).",
+                copyrightNotice: "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.vercel.app).",
                 license: `${siteUrl}/terms`,
                 acquireLicensePage: `${siteUrl}/media-inquiries`,
               })),

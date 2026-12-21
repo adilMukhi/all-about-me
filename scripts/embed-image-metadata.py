@@ -12,9 +12,9 @@ from PIL import Image, PngImagePlugin
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
-SITE = "https://www.adilmukhi.com"
+SITE = "https://adilmukhi.vercel.app"
 OWNER = "Adil Mukhi"
-COPY = "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.com) whenever this image is used."
+COPY = "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.vercel.app) whenever this image is used."
 CREDIT = "Photo: Adil Mukhi"
 TERMS = f"{SITE}/terms"
 CONTACT = "adilm@drinterested.org"
