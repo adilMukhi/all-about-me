@@ -69,7 +69,7 @@ const SpeakingEngagementsHero = () => (
           youth advisor and consultant for workshops, panels, and strategy sessions, Adil works with schools,
           nonprofits, community groups, and organizations worldwide.
         </p>
-        <div className="grid md:grid-cols-[minmax(0,1fr)_200px] lg:grid-cols-[minmax(0,1fr)_240px] gap-8 items-start">
+        <div className="grid md:grid-cols-2 gap-8 items-start">
           <div className="text-left">
           <div className="bg-primary/5 p-8 rounded-lg mb-8">
             <h3 className="text-2xl font-semibold text-primary mb-6 text-center">What I Offer</h3>
