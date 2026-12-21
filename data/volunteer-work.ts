@@ -42,12 +42,12 @@ export const volunteerWork: VolunteerWork[] = [
     progression: [
       {
         role: "General Volunteer",
-        period: "2020 – 2023",
+        period: "2022 – 2023",
         description: "Supported events and community initiatives after training, contributing whenever needed.",
       },
       {
         role: "Junior Volunteer",
-        period: "2016 – 2019",
+        period: "2016 – 2021",
         description: "Trained in various volunteer roles under mentorship to develop service, communication, and inclusivity skills.",
       },
     ],
@@ -68,7 +68,7 @@ export const volunteerWork: VolunteerWork[] = [
     ],
     schoolRoles: [
       { club: "HOSA chapter", role: "Member and Competitor", period: "2023 to 2025", grades: [9, 10], gradeLabel: "HOSA Member and Competitor" },
-      { club: "HOSA chapter", role: "Competitor, Epidemiology (every year, 2026 to 27 included)", period: "2023 to Present", grades: [11, 12], gradeLabel: "HOSA Competitor" },
+      { club: "HOSA chapter", role: "Competitor, Epidemiology (2025 to 26 and 2026 to 27)", period: "2025 to Present", grades: [11, 12], gradeLabel: "HOSA Competitor" },
       { club: "HOSA chapter", role: "Vice President", period: "2025 to 2026", grades: [11], gradeLabel: "HOSA Vice President" },
       { club: "HOSA chapter", role: "President", period: "2026 to Present", grades: [12], gradeLabel: "HOSA President" },
       { club: "STEM Fellowship chapter", role: "Vice President", period: "2024 to 2026", grades: [10, 11], gradeLabel: "STEM Fellowship Vice President" },

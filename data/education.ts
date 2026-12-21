@@ -136,13 +136,13 @@ export const educationData: Education[] = [
   {
     degree: "Young Canadians Parliament Certificate",
     institution: "Children's First Canada",
-    period: "Jun 2025",
-    description: "Certificate of completion for Young Canadians Parliament 2025 Sessions.",
+    period: "Mar 2025",
+    description: "Certificate of graduation from the Young Canadians' Parliament 2024 to 2025 sessions.",
     link: "#",
     image: "/young-canadians-paralament.png",
     slug: "young-canadians-parliament",
     longDescription:
-      "Intensive program focused on Sustainable Development Goals implementation and social impact initiatives.",
+      "Children First Canada's youth parliament program on civic engagement, policy and parliamentary procedure.",
   },
   {
     degree: "PharmPath Experiential Day",
@@ -190,7 +190,7 @@ export const educationData: Education[] = [
   {
     degree: "Leaders in Training (LiT)",
     institution: "Dixie Bloor Neighbourhood Centre",
-    period: "Apr 2024 to May 2024",
+    period: "Apr 2024 to Jun 2024",
     description: "Learned effective skills to help me be a camp counselor.",
     link: "#",
     image: "/dbnc.jpg",
@@ -201,7 +201,7 @@ export const educationData: Education[] = [
   {
     degree: "Autism Awareness Event",
     institution: "Words for the World",
-    period: "Apr 2024",
+    period: "Apr 2023",
     description: "Learnt about autism and how to support neurodivergent community.",
     link: "#",
     image: "/wftw-autism.png",

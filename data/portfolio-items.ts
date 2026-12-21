@@ -649,7 +649,7 @@ export const researchProjects: ResearchProject[] = [
   {
     title: "Re.Sport Delphi Study",
     description:
-      "Advisor and co-author on the University of Toronto KPE Re.Sport Delphi study, which informed the Future of Sport Commission recommendations.",
+      "Advisor and co-author on the University of Toronto KPE Re.Sport Delphi study. Through the same Youth Collective, I also signed the recommendations submitted to the Future of Sport in Canada Commission.",
     image: "/uoftkpe_logo.jpg",
     tags: ["Sport", "Youth Engagement", "Delphi Method"],
     institution: "University of Toronto KPE",
@@ -841,7 +841,7 @@ export const researchProjects: ResearchProject[] = [
     image: "/portfolio/research/targeted.jpg",
     tags: ["Nanotechnology", "Pharmacology", "Medical Research"],
     institution: "CosmicUs",
-    year: "2023",
+    year: "2024",
     doiLinks: [
       {
         doiNumber: "10.5281/zenodo.16990498",

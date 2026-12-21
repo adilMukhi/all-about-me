@@ -443,7 +443,7 @@ export default function DrInterestedClient() {
               events: "45",
               impacted: "389000",
               volunteers: "1500",
-              funding: "60000 CAD",
+              combinedRevenue2025And2026: "60000 CAD",
             },
           }),
         }}

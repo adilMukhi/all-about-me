@@ -60,7 +60,7 @@ export const honorsAwards: Award[] = [
     title: "Chem 13 News Competition, distinction",
     issuer: "University of Waterloo",
     year: "2026",
-    description: "Distinction in the Chem 13 News Competition. Earned a distinction in the Canadian Chemistry Contest (CCC) in 2025.",
+    description: "Distinction in the Chem 13 News Competition.",
     image: "/certificates/chem13-distinction.png",
     skills: ["Chemistry", "Exam Excellence"],
     link: "",
@@ -130,9 +130,9 @@ export const honorsAwards: Award[] = [
   {
     title: "City of Mississauga Civic Awards",
     issuer: "City of Mississauga",
-    year: "Jun 2025 and Jul 2026",
+    year: "Nov 2025 and Jul 2026",
     description:
-      "Two-time recipient of a City of Mississauga Civic Award. In June 2025, received the Civic Award of Recognition for Youth Community and Civic Engagement. On July 7, 2026, received a second Civic Award alongside six other Dr. Interested members, recognizing youth community and civic engagement.",
+      "Two-time recipient of a City of Mississauga Civic Award. In November 2025, received the Civic Award of Recognition for Youth Community and Civic Engagement. On July 7, 2026, received a second Civic Award alongside six other Dr. Interested members, recognizing youth community and civic engagement.",
     image: [
       "/Mississauga.jpg",
       "/mississauga-civic-award-2026.jpg",
@@ -263,11 +263,11 @@ export const honorsAwards: Award[] = [
     link: "https://journalismsociety.org/medical-journalism-olympiad",
   },
   {
-    title: "Published Author – Polar Expressions Youth Poetry Anthologies",
+    title: "Published Author – Polar Expressions Youth Anthologies",
     issuer: "Polar Expressions Publishing",
     year: "May 2025",
     description:
-      "Selected for publication in two national youth poetry anthologies: Born of Embers (ISBN: 978-1-990243-38-7) and Echoes of the Deep (ISBN: 978-1-990243-42-4). Both books are archived in the Library and Archives Canada, recognizing excellence in youth literary expression across Canada.",
+      "Selected for publication in two national youth anthologies: the poetry anthology Born of Embers (ISBN: 978-1-990243-38-7) and the story collection Echoes of the Deep (ISBN: 978-1-990243-42-4). Both books are archived in the Library and Archives Canada, recognizing excellence in youth literary expression across Canada.",
     image: "/polar_expressions.png",
     skills: ["Creative Writing", "Poetry", "Literary Expression", "Youth Advocacy", "Publication"],
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7326016820383993856/",

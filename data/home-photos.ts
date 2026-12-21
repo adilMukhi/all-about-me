@@ -113,12 +113,6 @@ const everydayPhotos: HomePhoto[] = [
     focus: "50% 25%",
   },
   {
-    src: "/pictures/adil-mukhi-queens-park-piano.jpg",
-    alt: "Adil Mukhi playing a grand piano at Queen's Park",
-    caption: "At the piano",
-    focus: "30% 40%",
-  },
-  {
     src: "/pictures/adil-mukhi-queens-park-reception.jpg",
     alt: "Adil Mukhi talking with guests at the Ontario Medal reception at Queen's Park",
     caption: "Ontario Medal reception",

@@ -45,12 +45,6 @@ After the ceremony, OMNI News interviewed me about why Dr. Interested exists. I 
 
 ![Adil Mukhi being interviewed on camera in a hallway at Queen's Park](/pictures/adil-mukhi-queens-park-tv-interview.jpg)
 
-## A quiet moment at the piano
-
-Between the photos and the conversations, I found a moment at the grand piano in the room. I have studied piano through the Royal Conservatory of Music for years, and sitting at a piano in that room felt like a small reminder that the person receiving the medal is still the same kid who practises scales.
-
-![Adil Mukhi seated at the grand piano at Queen's Park](/pictures/adil-mukhi-queens-park-piano.jpg)
-
 ## What I'd tell any young volunteer
 
 If you are a student who volunteers, or wants to, here is what the road to this medal taught me.

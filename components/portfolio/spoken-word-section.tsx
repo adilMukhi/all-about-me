@@ -19,27 +19,20 @@ const stage = [
 ]
 
 const writing = [
-  "Published poet in the Polar Expressions Youth Poetry Anthologies",
+  "Published poet in the Polar Expressions youth anthologies",
   "1st place, Global Youth Scholars essay",
   "1st place, Branch Remembrance Day essay literary contest (November 2025)",
   "3rd place, Biopage Storytelling",
   "3rd place, Dites-le en vid\u00E9o (Canadian Parents for French)",
-  "Honourable mention, GLOCAL Civic Essay Contest",
   "Honourable mention, Righting History Literary Contest",
   "Honourable mention, Journalism Olympiad",
 ]
 
 const art = [
   "Human Nature Projects, \u201CThrough the Eyes of the Earth\u201D art competition",
-  "Toronto Climate Week newsletter, \u201CFeeling Creative?\u201D feature",
+  "Toronto Climate Week newsletter feature (February 2026)",
+  "Feeling Creative feature on my environmental art (February 2026)",
   "See Different belonging sticker contest, honourable mention",
-]
-
-const music = [
-  "Royal Conservatory of Music piano, level 8 repertoire",
-  "Royal Conservatory of Music piano, level 5",
-  "Royal Conservatory of Music theory, level 8",
-  "Royal Conservatory of Music violin, level 2",
 ]
 
 const List = ({ items }: { items: string[] }) => (
@@ -110,7 +103,7 @@ export function SpokenWordSection() {
         ))}
       </div>
 
-      <div className="grid gap-10 md:grid-cols-3">
+      <div className="grid gap-10 md:grid-cols-2">
         <Reveal>
           <h3 className="mb-4 text-2xl font-bold">Writing</h3>
           <List items={writing} />
@@ -119,10 +112,6 @@ export function SpokenWordSection() {
           <h3 className="mb-4 text-2xl font-bold">Environmental art</h3>
           <List items={art} />
           <Image src="/SeeDifferentHonorableMention.png" alt="See Different belonging sticker contest honourable mention" width={320} height={320} className="mt-4 rounded-lg" />
-        </Reveal>
-        <Reveal delay={0.2}>
-          <h3 className="mb-4 text-2xl font-bold">Music</h3>
-          <List items={music} />
         </Reveal>
       </div>
     </section>

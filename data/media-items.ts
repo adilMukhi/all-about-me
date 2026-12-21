@@ -38,7 +38,7 @@ export const mediaItems: MediaItem[] = [
   {
     title: "How to help your teen with post-summer social media withdrawal",
     publication: "CBC",
-    date: "September 3, 2025",
+    date: "September 4, 2026",
     link: "https://www.cbc.ca/radio/social-media-withdrawal-9.7324642",
     quote:
       "At 16, Adil Mukhi knows how hard it is to quit social media. Last year, the Mississauga, Ont., high schooler decided to cut out social media for a month, part of the No Social Media November challenge. Around him, everyone seemed to be glued to their devices. \"They're sitting right beside each other and they're playing the same game or they're scrolling on their phones,\" he said. \"They could have been talking or spending that time actually building their friendship.\"",
@@ -47,7 +47,7 @@ export const mediaItems: MediaItem[] = [
   {
     title: "Mississauga teen starts global organization helping students explore healthcare careers",
     publication: "inSauga",
-    date: "August 14, 2025",
+    date: "August 12, 2026",
     link: "https://www.insauga.com/mississauga-teen-starts-global-organization-helping-students-explore-healthcare-careers/",
     quote:
       "The organization, Dr. Interested, now reaches 106 countries and has impacted over 160,000 people, said its founder ... Adil Mukhi. ... Mukhi started Dr. Interested when he was 13 years old and in Grade 9. When he was in Grade 7 and 8, Adil felt career education was limited due to pandemic lockdowns. ... This weekend, Dr. Interested is holding its inaugural [MedExplore] Conference on Aug. 16 at the University of Toronto Mississauga.",
@@ -163,7 +163,7 @@ export const mediaItems: MediaItem[] = [
   {
     title: "Youth Skills Day: celebrating our rising stars in advocacy",
     publication: "Results Canada",
-    date: "December 7, 2024",
+    date: "July 12, 2024",
     link: "https://resultscanada.ca/youth-skills-day-celebrating-our-rising-stars-in-advocacy/",
     quote:
       "Their passion for change, whether it's for youth participation in global summits, life-saving immunization, or access to education in humanitarian crises settings, informs their advocacy. Paired with the advocacy tools they acquire through their volunteer training, they become powerful advocates changing the world for the better!",
@@ -172,7 +172,7 @@ export const mediaItems: MediaItem[] = [
   {
     title: "This World #YouthSkillsDay, advocate like Adil 🙌",
     publication: "Results Canada",
-    date: "July 27, 2024",
+    date: "July 15, 2025",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7351056093902528512/",
     quote:
       "Adil is one of hundreds of incredible volunteers advocating with us to generate the political will to end extreme poverty 🌍 Through advocacy, he is growing his storytelling skills and speaking up about global issues, in the media and beyond 🌟",
