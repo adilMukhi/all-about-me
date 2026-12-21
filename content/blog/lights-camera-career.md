@@ -15,4 +15,4 @@ Results night began with every video playing, and the top three saved for last. 
 
 The room was glued to the screen. We enjoyed everyone's creativity, and everyone's patience was tested.
 
-Dixie Bloor Neighbourhood Centre and Career Crate ran the contest. My news report style pitch video on a city councillor career took second place and $250. It ended on a line I still like: the city is your sandbox.
+Dixie Bloor Neighbourhood Centre and Career Crate ran the contest. My news report style pitch video on a city councillor career took second place. It ended on a line I still like: the city is your sandbox.
