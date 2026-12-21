@@ -254,7 +254,9 @@ ${entry.images
     (image) => `    <image:image>
       <image:loc>${escapeXml(image.loc)}</image:loc>
       <image:title>${escapeXml(image.title)}</image:title>
-      <image:caption>${escapeXml(image.caption)}</image:caption>
+      <image:caption>${escapeXml(image.caption)}</image:caption>${
+        image.loc.includes("/pictures/") ? `\n      <image:license>${baseUrl}/terms</image:license>` : ""
+      }
     </image:image>`,
   )
   .join("\n")}

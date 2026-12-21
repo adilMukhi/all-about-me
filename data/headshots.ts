@@ -20,6 +20,12 @@ export const headshots: Shot[] = [
     orientation: "portrait",
   },
   {
+    src: "/pictures/adil-mukhi-white-background-headshot.jpg",
+    alt: "Headshot of Adil Mukhi in a grey suit and tie against a plain white background",
+    caption: "Plain white background headshot, suited to directories, speaker pages and print programs",
+    orientation: "landscape",
+  },
+  {
     src: "/pictures/adil-mukhi-tedx-speaking-1.png",
     alt: "Adil Mukhi speaking at TEDx",
     caption: "TEDx talk",
@@ -153,5 +159,35 @@ export const inAction: Shot[] = [
     alt: "Adil Mukhi playing tennis",
     caption: "Tennis — Play-to-Heal",
     orientation: "portrait",
+  },
+  {
+    src: "/pictures/adil-mukhi-graduation-portrait.jpg",
+    alt: "Adil Mukhi in a black graduation cap and gown with a blue and white sash, holding a rolled diploma",
+    caption: "Graduation portrait in cap and gown",
+    orientation: "landscape",
+  },
+  {
+    src: "/pictures/adil-mukhi-peel-board-podium.jpg",
+    alt: "Adil Mukhi speaking at a wooden podium with a microphone in a Peel District School Board boardroom",
+    caption: "Speaking at a Peel District School Board boardroom podium",
+    orientation: "portrait",
+  },
+  {
+    src: "/pictures/adil-mukhi-dbnc-podcast-interview.jpg",
+    alt: "Adil Mukhi being interviewed on a podcast set in front of a Dixie Bloor Neighbourhood Centre backdrop",
+    caption: "Podcast interview at the Dixie Bloor Neighbourhood Centre",
+    orientation: "landscape",
+  },
+  {
+    src: "/pictures/adil-mukhi-awards-stage.jpg",
+    alt: "Adil Mukhi standing on an awards stage with a red balloon backdrop and teleprompters",
+    caption: "On stage at an awards ceremony",
+    orientation: "portrait",
+  },
+  {
+    src: "/pictures/adil-mukhi-results-canada-video.jpg",
+    alt: "Adil Mukhi standing on camera with a lavalier microphone in front of a Results Canada graphic titled Mandate for Global Equity",
+    caption: "On camera in front of a Results Canada graphic",
+    orientation: "landscape",
   },
 ]

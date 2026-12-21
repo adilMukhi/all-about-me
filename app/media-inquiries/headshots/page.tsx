@@ -10,7 +10,7 @@ import { Download } from "lucide-react"
 import { headshots, inAction, type Shot } from "@/data/headshots"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
-const LAST_UPDATED = "September 5, 2026"
+const LAST_UPDATED = "December 21, 2026"
 
 export const metadata: Metadata = {
   title: "Headshots & Images of Adil Mukhi",
@@ -58,9 +58,9 @@ const structuredData = {
     contentUrl: `${siteUrl}${encodeURI(shot.src)}`,
     name: shot.alt,
     caption: shot.caption,
-    creditText: "Adil Mukhi",
+    creditText: "Photo: Adil Mukhi",
     creator: { "@type": "Person", name: "Adil Mukhi" },
-    copyrightNotice: "© Adil Mukhi",
+    copyrightNotice: "© Adil Mukhi. Attribution required: credit Adil Mukhi (adilmukhi.com).",
     license: `${siteUrl}/terms`,
     acquireLicensePage: `${siteUrl}/media-inquiries`,
     about: { "@id": `${siteUrl}/#person` },
@@ -127,8 +127,8 @@ export default function HeadshotsPage() {
             </h1>
             <p className="mt-4 max-w-3xl text-[15px] leading-7 text-muted-foreground">
               Photos of Adil Mukhi cleared for use in publications, event programs, and online coverage. Click{" "}
-              <strong>Download</strong> to save the full-size file. Please credit as{" "}
-              <em>Courtesy of Adil Mukhi</em> unless a specific photographer credit is provided on request. Do not crop or
+              <strong>Download</strong> to save the full-size file. All images are copyright Adil Mukhi. Attribution is required: please credit every use as{" "}
+              <em>Photo: Adil Mukhi</em> (or <em>Courtesy of Adil Mukhi</em>) and link to adilmukhi.com unless a specific photographer credit is provided on request. Do not crop or
               edit in a way that misrepresents the subject or context. Need a higher-resolution file or a different crop?{" "}
               <a href="mailto:adilm@drinterested.org" className="text-primary underline underline-offset-2">
                 adilm@drinterested.org
