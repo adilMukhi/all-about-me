@@ -299,7 +299,7 @@ export default function RootLayout({
                 license: `${siteUrl}/terms`,
                 acquireLicensePage: `${siteUrl}/media-inquiries`,
               })),
-              jobTitle: ["Public Speaker", "Spoken Word Poet", "Youth Research Advisor", "Youth Advocate"],
+              jobTitle: "Public Speaker, Consultant & Youth Advocate",
               email: "adilm@drinterested.org",
               telephone: "+1 289 796 2566",
               description:
