@@ -15,7 +15,7 @@ const socialLinks = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="container py-8">
+    <section id="contact" className="container py-8" data-nosnippet>
       <h2
         className="mb-6 text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl normal-case"
         style={{ fontFamily: "'Sour Gummy', var(--font-fredoka), Fredoka, 'Trebuchet MS', system-ui, sans-serif" }}
