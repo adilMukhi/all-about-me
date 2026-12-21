@@ -69,4 +69,4 @@ If you are a student who freezes up when you speak, or who has already had your 
 
 The minute before walking on will probably always be a little scary. But now, when I think about my Grade 7 self, I am not embarrassed. I am grateful. He is the reason I know what it feels like to start from nothing, and he is why I will keep walking on anyway.
 
-If you want to hear about a keynote I gave a few months later, read [Reading the Organizer's Comment Afterward](/blog/cyber-valkyries-keynote). And for the time I held a room for 30 minutes, read [Holding the Room for 30 Minutes](/blog/youth-speaker-challenge-humber).
+If you want to hear about a keynote I gave a few months later, read [Reading the Organizer's Comment Afterward](/blog/cyber-valkyries-keynote).

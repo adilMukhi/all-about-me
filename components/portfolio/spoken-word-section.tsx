@@ -8,10 +8,6 @@ const stage = [
     detail: "Mississauga Library. I looked out at the young people in the audience and hoped at least one of them walked away loving storytelling the way I have grown to.",
   },
   {
-    title: "Youth Speaker Challenge 2026",
-    detail: "Harry Singha Foundation, Youth Doing Great Project. A 30 minute talk at Humber College on October 25, 2026.",
-  },
-  {
     title: "Lights, Camera, Career, 2nd place",
     detail: "Dixie Bloor Neighbourhood Centre and Career Crate. A news report style pitch video on a city councillor career, ending on \u201Cthe city is your sandbox\u201D.",
   },

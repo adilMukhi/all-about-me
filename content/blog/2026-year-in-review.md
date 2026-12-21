@@ -47,7 +47,7 @@ This year had a lot of headlines. But almost every one of them sat on top of a n
 
 **September.** The story of the month I cut social media, and the two weeks it actually lasted, ended up in [a CBC story on Bill C-34](/blog/cbc-radio-bill-c34) and youth mental health. Honesty about a broken streak turned out to be more useful than a perfect one.
 
-**October.** The busiest stretch of my year. I took the subway to the Fairmont Royal York as one of [Canada's Top 20 Under 18](/blog/future-is-now-top-20). I [signed the Lieutenant Governor's guest book](/blog/ontario-medal) when I received the Ontario Medal for Young Volunteers. I gave a [30 minute talk at Humber College](/blog/youth-speaker-challenge-humber), and sat on [an AI panel](/blog/pcode-ai-panel) in front of about 250 school board leaders.
+**October.** The busiest stretch of my year. I took the subway to the Fairmont Royal York as one of [Canada's Top 20 Under 18](/blog/future-is-now-top-20). I [signed the Lieutenant Governor's guest book](/blog/ontario-medal) when I received the Ontario Medal for Young Volunteers. I also sat on [an AI panel](/blog/pcode-ai-panel) in front of about 250 school board leaders.
 
 ![Adil Mukhi at the podium of The Future Is Now Awards](/top-20-under-18-2026.jpg)
 

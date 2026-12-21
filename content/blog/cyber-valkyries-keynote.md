@@ -57,4 +57,4 @@ Whether you're speaking at a summit, a school assembly or a club meeting, here's
 
 Since that summit, I've spoken at many more events, in person and online. Each time, I come back to that idea of being a brother in the room: someone who isn't above the audience, just a few steps ahead, holding the door open.
 
-If you run an event and want a youth speaker on privacy, advocacy or getting started, you can [book me here](/services). And if you want to see what happened when I swapped a screen for a lecture hall full of printed worksheets, read about [my 30 minute talk at Humber College](/blog/youth-speaker-challenge-humber).
+If you run an event and want a youth speaker on privacy, advocacy or getting started, you can [book me here](/services).
