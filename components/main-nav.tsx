@@ -12,7 +12,7 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu"
-import { blogPosts } from "@/data/blog-posts"
+import blogIndex from "@/data/blog-index.generated.json"
 
 interface MainNavProps {
   items?: MainNavItem[]
@@ -48,7 +48,7 @@ export function MainNav({ items }: MainNavProps) {
 
           return (
             <NavigationMenuItem key={item.title}>
-              {item.title === "Experiences" && item.items ? (
+              {item.title === "Blog" && item.items ? (
                 <>
                   {/* The page link and the menu button are siblings, so neither control sits inside the other */}
                   <div className="flex items-center">
@@ -71,13 +71,13 @@ export function MainNav({ items }: MainNavProps) {
                     <div className="fixed left-1/2 transform -translate-x-1/2 w-[600px] p-4 bg-white rounded-lg shadow-lg">
                       <div className="grid grid-cols-2 gap-4">
                         {/* Show only the latest 4 blog posts */}
-                        {blogPosts.slice(0, 4).map((post) => (
+                        {blogIndex.slice(0, 4).map((post) => (
                           <Link
                             key={post.slug}
-                            href={`/experiences/${post.slug}`}
+                            href={`/blog/${post.slug}`}
                             className={cn(
                               "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-blue-50 hover:text-blue-700",
-                              pathname === `/experiences/${post.slug}` && "bg-blue-50 text-blue-700",
+                              pathname === `/blog/${post.slug}` && "bg-blue-50 text-blue-700",
                             )}
                           >
                             <div className="text-sm font-medium leading-none">{post.title}</div>

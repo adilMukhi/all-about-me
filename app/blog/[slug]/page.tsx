@@ -1,10 +1,10 @@
 import type { Metadata } from "next"
-import { blogPosts } from "@/data/blog-posts"
+import { getPostBySlug, getVisiblePosts, getRelatedPosts, postImages, draftsVisible } from "@/lib/blog"
 import BlogPostClient from "./client"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { metaDescription, seoTitle } from "@/lib/seo-paths"
 import { notFound } from "next/navigation"
-import { WIKIDATA_ADIL_MUKHI } from "@/lib/site"
+import { WIKIDATA_ADIL_MUKHI, ORCID_ID } from "@/lib/site"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
 
@@ -18,34 +18,17 @@ const socialProfiles = [
   "https://www.youtube.com/@AdilMukhi",
 ]
 
-const toIsoDate = (dateString: string) => {
-  const parsedDate = new Date(dateString)
-  return Number.isNaN(parsedDate.getTime()) ? undefined : parsedDate.toISOString()
-}
-
-/** Absolute, URL-encoded image URL (blog filenames contain spaces and parentheses). */
-const imageUrl = (path: string) => {
-  if (/^https?:\/\//i.test(path)) return path
-  return `${siteUrl}${encodeURI(path).replace(/\(/g, "%28").replace(/\)/g, "%29")}`
-}
-
-/** All images for a post, absolute + encoded, deduplicated, main image first. */
-const postImages = (post: (typeof blogPosts)[number]) => {
-  const all = [post.image, ...(post.images ?? [])].filter(Boolean) as string[]
-  return Array.from(new Set(all.map(imageUrl)))
-}
-
 /** Google News caps headlines at 110 characters. */
 const clampHeadline = (value: string) => (value.length <= 110 ? value : `${value.slice(0, 107).trimEnd()}…`)
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
-  const post = blogPosts.find((p) => p.slug === slug)
+  const post = getPostBySlug(slug)
 
   if (!post) {
     return {
-      title: "Experience Not Found",
-      description: "The requested experience could not be found.",
+      title: "Post Not Found",
+      description: "The requested post could not be found.",
       robots: { index: false, follow: true },
     }
   }
@@ -56,19 +39,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: seoTitle(post.title),
     description,
-    keywords: [post.title, post.subtitle, "Adil Mukhi", "Experiences", "youth advocacy", "research", "leadership"].filter(
+    keywords: [post.title, post.subtitle, "Adil Mukhi", "Blog", "youth advocacy", "research", "leadership"].filter(
       Boolean,
     ) as string[],
     authors: [{ name: "Adil Mukhi", url: siteUrl }],
     category: "news",
     alternates: {
-      canonical: `${siteUrl}/experiences/${post.slug}`,
+      canonical: `${siteUrl}/blog/${post.slug}`,
     },
     openGraph: {
       title: post.title,
       description,
       type: "article",
-      url: `${siteUrl}/experiences/${post.slug}`,
+      url: `${siteUrl}/blog/${post.slug}`,
       siteName: "Adil Mukhi",
       images: (images.length ? images : [`${siteUrl}/og-image.png`]).map((url) => ({
         url,
@@ -76,10 +59,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         height: 630,
         alt: post.title,
       })),
-      publishedTime: toIsoDate(post.date),
-      modifiedTime: toIsoDate(post.date),
+      publishedTime: post.isoDate,
+      modifiedTime: post.updated,
       authors: ["Adil Mukhi"],
-      section: "Experiences",
+      section: post.tags[0] ?? "Blog",
     },
     twitter: {
       card: "summary_large_image",
@@ -89,33 +72,37 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       site: "@adilm_0",
       images: images.length ? images : [`${siteUrl}/og-image.png`],
     },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-    },
+    robots: post.draft
+      ? { index: false, follow: false }
+      : {
+          index: true,
+          follow: true,
+          googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+        },
   }
 }
 
 export function generateStaticParams() {
-  return blogPosts.filter((post) => post.slug).map((post) => ({ slug: post.slug }))
+  return getVisiblePosts().map((post) => ({ slug: post.slug }))
 }
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const post = blogPosts.find((p) => p.slug === slug)
+  const post = getPostBySlug(slug)
 
   if (!post) {
     notFound()
   }
 
-  const url = `${siteUrl}/experiences/${slug}`
+  const url = `${siteUrl}/blog/${slug}`
   const images = postImages(post)
-  const published = toIsoDate(post.date)
+  const published = post.isoDate
 
+  const type = ["BlogPosting", "NewsArticle"]
+  const wordCount = post.content.replace(/<[^>]*>/g, " ").split(/\s+/).filter(Boolean).length
   const articleStructuredData = {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    "@type": type,
     "@id": `${url}#article`,
     headline: clampHeadline(post.title),
     alternativeHeadline: post.subtitle,
@@ -126,17 +113,19 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       contentUrl,
     })),
     datePublished: published,
-    dateModified: published,
-    articleSection: "Experiences",
+    dateModified: post.updated,
+    wordCount,
+    timeRequired: `PT${post.readingMinutes}M`,
+    articleSection: post.tags[0] ?? "Blog",
     inLanguage: "en-CA",
     isAccessibleForFree: true,
-    keywords: [post.title, post.subtitle, "Adil Mukhi", "news", "experiences"].filter(Boolean),
+    keywords: [post.title, post.subtitle, "Adil Mukhi", ...post.tags].filter(Boolean),
     author: {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: "Adil Mukhi",
       url: siteUrl,
-      sameAs: [WIKIDATA_ADIL_MUKHI, ...socialProfiles],
+      sameAs: [WIKIDATA_ADIL_MUKHI, `https://orcid.org/${ORCID_ID}`, ...socialProfiles],
     },
     publisher: {
       "@type": "Organization",
@@ -155,9 +144,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     url,
     isPartOf: {
       "@type": "Blog",
-      "@id": `${siteUrl}/experiences#blog`,
-      name: "Adil Mukhi Experiences",
-      url: `${siteUrl}/experiences`,
+      "@id": `${siteUrl}/blog#blog`,
+      name: "Adil Mukhi Blog",
+      url: `${siteUrl}/blog`,
     },
   }
 
@@ -171,12 +160,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       <SEOBreadcrumbs
         items={[
-          { label: "Experiences", href: "/experiences" },
-          { label: post.title, href: `/experiences/${slug}`, active: true },
+          { label: "Blog", href: "/blog" },
+          { label: post.title, href: `/blog/${slug}`, active: true },
         ]}
       />
 
-      <BlogPostClient post={post} slug={slug} />
+      <BlogPostClient post={post} slug={slug} url={url} related={getRelatedPosts(post, 3).map((r) => ({ slug: r.slug, title: r.title, date: r.date, image: r.image }))} showDraftBanner={draftsVisible() && post.draft} />
     </>
   )
 }

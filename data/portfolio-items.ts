@@ -638,10 +638,37 @@ export const researchProjects: ResearchProject[] = [
     ],
   },
   {
+    title: "Which Teacher is the Easiest to Hear at Glenforest SS: An Analysis of Cochlear Implant and Normal Hearing Clarity using the Fourier Series",
+    description:
+      "My IB Math SL Internal Assessment. It compares how clearly teachers' voices come through for a cochlear implant and for normal hearing, using the Fourier series. It connects my own hearing story with the auditory research I volunteered on at SickKids.",
+    image: "/pictures/adil-mukhi-cafe-laptop.jpg",
+    tags: ["Mathematics", "Hearing", "Fourier Series"],
+    institution: "Glenforest Secondary School",
+    year: "2026",
+  },
+  {
+    title: "Re.Sport Delphi Study",
+    description:
+      "Advisor and co-author on the University of Toronto KPE Re.Sport Delphi study, which informed the Future of Sport Commission recommendations.",
+    image: "/uoftkpe_logo.jpg",
+    tags: ["Sport", "Youth Engagement", "Delphi Method"],
+    institution: "University of Toronto KPE",
+    year: "2026",
+  },
+  {
+    title: "OPTIMAL Study (SickKids)",
+    description:
+      "Co-applicant on OPTIMAL. I helped shape the study questions and facilitated focus groups with youth. Separately, I advise the iKT Panel on the Ontario school phone ban study.",
+    image: "/sickkids.jpg",
+    tags: ["Youth Mental Health", "Knowledge Mobilization", "Social Media"],
+    institution: "The Hospital for Sick Children",
+    year: "2026",
+  },
+  {
     title: "Youth Accessibility in Health Volunteering (Manuscript)",
     description:
-      "Fourth author on a manuscript examining youth accessibility in health volunteering. Submitted to Children & Society in September 2026 and currently under review.",
-    image: "",
+      "Fourth author on the YCRH manuscript on youth accessibility in health volunteering. Submitted to Children & Society in September 2026 and currently under review.",
+    image: "/ycrh.jpg",
     tags: ["Public Health", "Youth Engagement", "Health Equity"],
     institution: "Young Canadians Roundtable on Health",
     year: "2026",

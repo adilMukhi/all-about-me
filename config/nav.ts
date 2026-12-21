@@ -1,7 +1,7 @@
 import type { NavConfig } from "@/types/nav"
-import { blogPosts } from "@/data/blog-posts"
+import blogIndex from "@/data/blog-index.generated.json"
 
-const blogPostItems = blogPosts.slice(0, 4).map((post) => ({
+const blogPostItems = blogIndex.slice(0, 4).map((post) => ({
   title: post.title,
   slug: post.slug,
 }))
@@ -57,9 +57,9 @@ export const navConfig: NavConfig = {
           description: "Software development projects",
         },
         {
-          title: "Art & Sports",
+          title: "Creative & Sports",
           href: "/portfolio/art-sports",
-          description: "Creative works and athletic achievements",
+          description: "Sports, spoken word and artwork",
         },
         {
           title: "Research",
@@ -68,14 +68,19 @@ export const navConfig: NavConfig = {
         },
       ],
     },
-    {
-      title: "Experiences",
-      href: "/experiences",
-      items: blogPostItems.map((post) => ({
-        title: post.title,
-        href: `/experiences/${post.slug}`,
-        description: "Personal story and reflection",
-      })),
-    },
+    // The Blog link shows only once at least one post is published
+    ...(blogPostItems.length > 0
+      ? [
+        {
+          title: "Blog",
+          href: "/blog",
+          items: blogPostItems.map((post) => ({
+            title: post.title,
+            href: `/blog/${post.slug}`,
+            description: "Personal story and reflection",
+          })),
+        }
+        ]
+      : []),
   ],
 }

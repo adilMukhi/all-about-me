@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next"
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 import { certificates } from "@/data/certificates"
 import { educationData } from "@/data/education"
 import { honorsAwards } from "@/data/honors-awards"
 import { mediaItems } from "@/data/media-items"
 import { portfolioItems } from "@/data/portfolio-items"
 import { workExperiences } from "@/data/work-experience"
-import { getCertificatePath, getEducationPath, getHonorPath, getMediaPath, getWorkExperiencePath, getVolunteerPath } from "@/lib/seo-paths"
+import { getCertificatePath, getEducationPath, getHonorPath, getMediaPath, standaloneMediaItems, getWorkExperiencePath, getVolunteerPath } from "@/lib/seo-paths"
 import { volunteerWork } from "@/data/volunteer-work"
 import { testimonials, getTestimonialPath } from "@/data/testimonials"
 import { videos, getVideoPath, getVideoThumbnail } from "@/data/videos"
@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/experiences`,
+      url: `${baseUrl}/blog`,
       lastModified: currentDate,
       changeFrequency: "weekly",
       priority: 0.9,
@@ -207,16 +207,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ? path
       : `${baseUrl}${encodeURI(path).replace(/\(/g, "%28").replace(/\)/g, "%29")}`
 
-  // Blog posts (experiences) with proper date handling + image references
-  const blogRoutes: MetadataRoute.Sitemap = blogPosts
+  // Blog posts with proper date handling + image references
+  const blogRoutes: MetadataRoute.Sitemap = getPublishedPosts()
     .filter((post) => post.slug && post.date)
     .map((post) => {
       const images = Array.from(
         new Set([post.image, ...(post.images ?? [])].filter(Boolean).map((p) => encodeImg(p as string))),
       )
       return {
-        url: `${baseUrl}/experiences/${post.slug}`,
-        lastModified: new Date(post.date),
+        url: `${baseUrl}/blog/${post.slug}`,
+        lastModified: new Date(post.updated),
         changeFrequency: "monthly" as const,
         priority: 0.7,
         ...(images.length ? { images } : {}),
@@ -273,7 +273,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const mediaRoutes: MetadataRoute.Sitemap = mediaItems.map((item) => ({
+  const mediaRoutes: MetadataRoute.Sitemap = standaloneMediaItems.map((item) => ({
     url: `${baseUrl}${getMediaPath(item)}`,
     lastModified: currentDate,
     changeFrequency: "monthly",

@@ -58,6 +58,35 @@ const nextConfig = {
       },
     ]
   },
+  async redirects() {
+    return [
+      // Media page merged into its watch page
+      { source: "/media/ontario-honours-achievements-of-20-exceptional-young-people-omni-news-punjabi", destination: "/watch/omni-news-punjabi-ontario-honours-20-exceptional-young-people", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/elevate-e48-how-curiosity-is-shaping-canadas-next-generation-of-changemakers-dixie-bloor-neighbourhood-centre", destination: "/watch/elevate-e48-how-curiosity-is-shaping-canadas-next-generation-of-changemakers", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/why-adil-mukhi-is-canadas-rising-youth-advocate-the-tedx-youth-leader-and-founder-inspiring-change-the-world-is-your-bowl-of-noodles", destination: "/watch/why-adil-mukhi-is-canadas-rising-youth-advocate-tedx-youth-leader", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/season-4-ep-4-follow-your-youth-passion-ft-adil-mukhi-lians-corner-podcast", destination: "/watch/lians-corner-follow-your-youth-passion-ft-adil-mukhi", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/professor-kev-is-joined-by-adil-mukhi-from-dr-interested-the-professor-kev-show", destination: "/watch/professor-kev-show-adil-mukhi-from-dr-interested", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/recombinant-therapies-for-athletes-wadil-mukhi-founder-of-dr-interested-beyond-the-helix-podcast", destination: "/watch/beyond-the-helix-recombinant-therapies-for-athletes", permanent: true },
+      // Media page merged into its watch page
+      { source: "/media/spotlights-for-health-youth-leadership-in-action-adil-mukhi-on-health-advocacy-impact-72-dragons-health", destination: "/watch/spotlights-for-health-youth-leadership-in-action", permanent: true },
+      {
+        source: "/honors/canadian-choice-award-non-profit-organizations-mississauga-winner-canadian-choice-awards",
+        destination: "/honors/canadian-choice-award-2026-winner-non-profit-organizations-mississauga-canadian-choice-awards",
+        permanent: true,
+      },
+      { source: "/portfolio/spoken-word", destination: "/portfolio/art-sports#spoken-word", permanent: false },
+      { source: "/experiences", destination: "/blog", permanent: true },
+      { source: "/experience/sickkids-ikt-panel", destination: "/experience/sickkids-youth-advisor", permanent: true },
+      { source: "/experience/sickkids-youth-advisor-studies", destination: "/experience/sickkids-youth-advisor", permanent: true },
+      { source: "/volunteer/auditory-research-volunteer-the-hospital-for-sick-children", destination: "/experience/sickkids-youth-advisor", permanent: true },
+      { source: "/experiences/:slug", destination: "/blog/:slug", permanent: true },
+    ]
+  },
   async rewrites() {
     return [
       {

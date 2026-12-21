@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "prebuild": "node scripts/generate-blog-index.mjs",
     "build": "next build",
+    "predev": "node scripts/generate-blog-index.mjs",
     "dev": "next dev",
     "lint": "eslint .",
     "start": "next start"
@@ -46,8 +48,10 @@
     "date-fns": "^3.6.0",
     "embla-carousel-react": "latest",
     "framer-motion": "latest",
+    "gray-matter": "4.0.3",
     "input-otp": "latest",
     "lucide-react": "^0.454.0",
+    "marked": "15.0.12",
     "next": "16.4.4",
     "next-themes": "latest",
     "react": "19.2.1",

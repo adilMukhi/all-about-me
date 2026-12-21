@@ -9,6 +9,7 @@ import AnimatedSection from "@/components/animated-section"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import Link from "next/link"
 import Image from "next/image"
+import { Counter } from "@/components/motion/counter"
 import { ChevronLeft, Globe, Users, Trophy, Zap } from "lucide-react"
 
 export default function DrInterestedClient() {
@@ -19,10 +20,10 @@ export default function DrInterestedClient() {
   }, [])
 
   const stats = [
-    { label: "Youth impacted", value: "389,000+", icon: Zap },
-    { label: "Countries & territories", value: "129", icon: Globe },
-    { label: "Members", value: "2,200+", icon: Trophy },
-    { label: "Executives", value: "414", icon: Users },
+    { label: "Youth impacted, 2025 and 2026", value: 389000, suffix: "+", icon: Zap },
+    { label: "Countries & territories", value: 129, suffix: "", icon: Globe },
+    { label: "Members", value: 2200, suffix: "", icon: Trophy },
+    { label: "Unique executives, 2025 and 2026", value: 414, suffix: "", icon: Users },
   ]
 
   // Verbatim from Dr. Interested's 2026 Annual Impact Report: member survey responses and the Thank You letter
@@ -174,7 +175,7 @@ export default function DrInterestedClient() {
                       style={{ transitionDelay: `${index * 100}ms` }}
                     >
                       <Icon className="h-6 w-6 text-primary mb-2" />
-                      <p className="text-2xl font-bold text-primary">{stat.value}</p>
+                      <p className="text-2xl font-bold text-primary"><Counter value={stat.value} suffix={stat.suffix} /></p>
                       <p className="text-sm text-muted-foreground">{stat.label}</p>
                     </div>
                   )
@@ -254,7 +255,7 @@ export default function DrInterestedClient() {
                   passions and build lasting professional relationships.
                 </p>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>• 2,200+ members across 129 countries and territories</li>
+                  <li>• 2,200 members across 129 countries and territories</li>
                   <li>• 45+ events since 2025</li>
                   <li>• 11 million+ reached across our platforms</li>
                 </ul>

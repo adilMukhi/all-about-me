@@ -3,19 +3,13 @@ import Image from "next/image"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
-import { blogPosts } from "@/data/blog-posts"
+import { getPublishedPosts } from "@/lib/blog"
 
 export function LatestBlogPost() {
-  const latestPost =
-    blogPosts.length > 0
-      ? blogPosts[0]
-      : {
-          title: "My Journey in Medical Research",
-          subtitle: "Exploring the intersection of technology and healthcare",
-          date: "March 8, 2025",
-          image: "/blog/medical-research.jpg",
-          slug: "journey-in-medical-research",
-        }
+  const blogPosts = getPublishedPosts()
+  // Nothing to show until a post is published
+  if (blogPosts.length === 0) return null
+  const latestPost = blogPosts[0]
 
   return (
     <section className="container py-8">
@@ -49,16 +43,16 @@ export function LatestBlogPost() {
               </p>
             </div>
             <p className="mb-6 line-clamp-2">
-              Honoured to be named one of the Top 50 youth in Canada at The Future Is Now Awards, an inspiring night celebrating youth leadership and national impact.
+              {latestPost.excerpt}
             </p>
             <div className="flex gap-4">
               <Button asChild>
-                <Link href={`/experiences/${latestPost.slug}`} aria-label={`Read the full story: ${latestPost.title}`}>
+                <Link href={`/blog/${latestPost.slug}`} aria-label={`Read the full story: ${latestPost.title}`}>
                   Read the full story
                 </Link>
               </Button>
               <Button variant="outline" asChild>
-                <Link href="/experiences" className="flex items-center">
+                <Link href="/blog" className="flex items-center">
                   View All Posts
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>

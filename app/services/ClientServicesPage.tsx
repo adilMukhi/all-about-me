@@ -7,6 +7,7 @@ import { Plus, Minus } from "lucide-react"
 import { useState, useEffect } from "react"
 import SocialLinks from "@/components/social-links"
 import Image from "next/image"
+import { EngagementCards, type Engagement } from "@/components/services/engagement-cards"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { CAL_BOOKING_URL, CONTACT_EMAIL, WIKIDATA_ADIL_MUKHI, WIKIDATA_DR_INTERESTED, WORK_PHONE_DISPLAY, WORK_PHONE_TEL } from "@/lib/site"
 
@@ -987,6 +988,34 @@ const ServicesStructuredData = () => {
       },
       {
         "@type": "Service",
+        "@id": `${siteUrl}/services#service-spoken-word`,
+        name: "Spoken Word Performance",
+        serviceType: ["Spoken Word Poet", "Spoken Word Performer", "Event Opener"],
+        provider: { "@id": `${siteUrl}/#person` },
+        areaServed: [
+          { "@type": "City", name: "Mississauga" },
+          { "@type": "City", name: "Toronto" },
+          { "@type": "AdministrativeArea", name: "Greater Toronto Area" },
+          { "@type": "Place", name: "Worldwide (Virtual)" },
+        ],
+        description:
+          "Original spoken word poems to open walks, galas, conferences and school events in Mississauga and the GTA, written around the event's cause. Story Slam first place at the Mississauga Library.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${siteUrl}/services#service-research-advising`,
+        name: "Youth Research Advising",
+        serviceType: ["Youth Research Advisor", "Youth Engagement in Research", "Knowledge Mobilization"],
+        provider: { "@id": `${siteUrl}/#person` },
+        areaServed: [
+          { "@type": "Country", name: "Canada" },
+          { "@type": "Place", name: "Worldwide (Virtual)" },
+        ],
+        description:
+          "Youth advisor on health research: co-designing studies, reviewing grant applications and terms of reference, and knowledge mobilization, with experience on SickKids studies and CIHR grants.",
+      },
+      {
+        "@type": "Service",
         "@id": `${siteUrl}/services#service-consulting`,
         name: "Youth Advocacy & Consulting",
         serviceType: [
@@ -1265,113 +1294,64 @@ const ServicesAccordion = () => {
   )
 }
 
-// The ten speaking and ten consulting engagements Adil highlights, in his order
-const speakingEngagements = [
-  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 26, 2025 · TEDxMcFarren Boulevard Youth (audience of about 800)" },
-  { title: "Youth Delegate and Speaker, AI for Good Summit, Geneva", detail: "June 2026 · 5Rights Foundation Youth Council" },
-  { title: "Student Panelist, AI Panel for Ontario\u2019s Public Education Leaders (PCODE)", detail: "October 30, 2026 · Peel District School Board (about 250 board leaders in the room)" },
-  { title: "Keynote Speaker, MockTank and CyberValkyrie Cybersecurity Summit", detail: "September 7, 2025" },
-  { title: "Keynote Speaker, Culture and Psychology Conference", detail: "October 2025 · Dr. Interested" },
-  { title: "Opening Remarks, Emerging AI Technologies Workshop", detail: "June 27, 2026 · Aga Khan Education Board for Canada" },
-  { title: "Opening Remarks, Fireside Chat on AI", detail: "November 29, 2025 · Aga Khan Education Board for Canada" },
-  { title: "Closing Remarks, Toronto Stands Up for Aid: Renewing Canada\u2019s Leadership", detail: "September 26, 2026 · Results Canada" },
-  { title: "Featured Interview, CBC Radio, on youth mental health and Bill C\u201134", detail: "June 2026" },
-  { title: "Speaker, Global Youth Summit", detail: "April 18, 2026 · The World Is Your Bowl of Noodles" },
+const zeyQuote = {
+  text: "Adil was truly an inspiring presence. His words of advice were like that of a brother's, sweet and heartfelt. We felt seen and heard by listening to his story and got an idea of how to pave our own way.",
+  name: "Zeynep Kaya",
+  role: "Cyber Valkyries / Keynote Coordinator",
+}
+
+// Speaking and consulting engagements. The first cards show up front, the rest sit behind "See all".
+const speakingEngagements: Engagement[] = [
+  { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/pictures/adil-mukhi-tedx-speaking-2.jpeg", imageAlt: "Adil Mukhi speaking on the TEDx stage" },
+  { title: "Keynote Speaker, MockTank and Cyber Valkyries Cybersecurity Summit", detail: "September 7, 2025", quote: zeyQuote },
+  { title: "Youth Speaker by video, AI for Good Summit, Geneva", detail: "2026 \u00b7 5Rights Foundation Youth Council (delivered by video)", image: "/5rights-youth-council-2026.png", imageAlt: "5Rights Youth Council" },
+  { title: "Student Panelist, AI Panel for Ontario\u2019s Public Education Leaders (PCODE)", detail: "October 30, 2026 \u00b7 Peel District School Board (about 250 board leaders in the room)", image: "/pcode-ai-panel-adil-speaking.png", imageAlt: "Adil Mukhi speaking on the PCODE AI panel" },
+  { title: "Workshop Facilitator, Partners In Health Canada student chapters", detail: "July 27, 2026 \u00b7 Online \u00b7 Paid engagement", image: "/spihc-toronto-logo.png", imageAlt: "Partners In Health Canada Toronto chapter logo" },
+  { title: "Workshop Facilitator, From Ideas to Action", detail: "August 1, 2026 \u00b7 SPC Peel Thrive program, Sheridan Davis \u00b7 Paid engagement", image: "/pictures/adil-mukhi-atrium.jpg", imageAlt: "Adil Mukhi" },
+  { title: "Closing Remarks, Toronto Stands Up for Aid: Renewing Canada\u2019s Leadership", detail: "September 26, 2026 \u00b7 Results Canada", image: "/results.jpg", imageAlt: "Results Canada" },
+  { title: "Keynote Speaker, Culture and Psychology Conference", detail: "October 2025 \u00b7 Dr. Interested", image: "/pictures/drinterested-2026/culture-psychology-conference-group.jpg", imageAlt: "Adil Mukhi with the Culture and Psychology Conference group" },
+  { title: "Opening Remarks, Emerging AI Technologies Workshop", detail: "June 27, 2026 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Emerging AI Technologies Workshop" },
+  { title: "Opening Remarks, Fireside Chat on AI", detail: "November 29, 2025 \u00b7 Aga Khan Education Board for Canada", image: "/pictures/AiWorkshop.png", imageAlt: "Fireside Chat on AI" },
+  { title: "Featured Interview, CBC Radio, on youth mental health and Bill C\u201134", detail: "2026", image: "/pictures/adil-mukhi-outdoor-phone-call.jpg", imageAlt: "Adil Mukhi on a call" },
+  { title: "Speaker, Global Youth Summit", detail: "April 18, 2026 \u00b7 The World Is Your Bowl of Noodles", image: "/pictures/adil-mukhi-dr-interested-studio-light.jpg", imageAlt: "Adil Mukhi" },
+  { title: "Closing Speaker, LOFT TAY Research Day", detail: "February 18, 2027", image: "/pictures/adil-mukhi-portrait-closeup.jpg", imageAlt: "Adil Mukhi", upcoming: true },
 ]
 
-const consultingEngagements = [
-  { title: "Co-Chair, 5Rights Youth Council", detail: "May 2026 to present · UN affiliated, elected one of two spokespersons" },
-  { title: "Co-Knowledge Mobilization Champion, OPTIMAL (CIHR Healthy Youth Team Grant)", detail: "May 2026 to present · SickKids" },
-  { title: "Advisory Panel Member, Ontario School Phone Ban Study", detail: "2026 to present · SickKids iKT Panel" },
-  { title: "Youth Advisor, Raising Canada Report 2024 and 2026, and Facilitator, Young Canadians\u2019 Parliament", detail: "Children First Canada" },
-  { title: "Youth Advisory Committee Member", detail: "April 2026 to present · Aga Khan Foundation Canada" },
-  { title: "Children\u2019s Privacy Code Consultation", detail: "July 2025 · Office of the Privacy Commissioner of Canada" },
-  { title: "Reviewer, AI Lessons and Curriculum Modules", detail: "September 2025 · TakingITGlobal" },
-  { title: "Youth Tech Consultation", detail: "August 2025 · UNICEF" },
-  { title: "Dr. Interested\u2019s mental health submission published by the UN OHCHR", detail: "2026" },
-  { title: "Advisor and Co-Author, RE.sport Delphi study publication, plus the Future of Sport Commission recommendations", detail: "University of Toronto KPE" },
+const consultingEngagements: Engagement[] = [
+  { title: "Co-Chair, 5Rights Youth Council", detail: "May 2026 to present \u00b7 UN affiliated, elected one of two spokespersons", image: "/5rights-youth-council-2026.png", imageAlt: "5Rights Youth Council" },
+  {
+    title: "Reviewer, AI Lessons and Curriculum Modules",
+    detail: "September 2025 \u00b7 TakingITGlobal",
+    image: "/MichaelFurdyk.jpg",
+    imageAlt: "Michael Furdyk",
+    quote: {
+      text: "We appreciate [Adil's] insights in your review of our new Artificial Intelligence lessons and curriculum modules, helping us tailor them to students across middle and high school.",
+      name: "Michael Furdyk",
+      role: "Co-founder & Director of Innovation, TakingITGlobal",
+    },
+  },
+  { title: "Co-Knowledge Mobilization Champion, OPTIMAL (CIHR Healthy Youth Team Grant)", detail: "May 2026 to present \u00b7 SickKids", image: "/sickkids.jpg", imageAlt: "SickKids" },
+  { title: "Advisory Panel Member, Ontario School Phone Ban Study", detail: "2026 to present \u00b7 SickKids iKT Panel", image: "/sickkids.jpg", imageAlt: "SickKids logo" },
+  { title: "Advisor and Co-Author, RE.sport Delphi study", detail: "University of Toronto KPE \u00b7 plus the Future of Sport Commission recommendations", image: "/uoftkpe_logo.jpg", imageAlt: "University of Toronto KPE" },
+  { title: "Youth Advisor, Raising Canada Report 2024 and 2026, and Facilitator, Young Canadians\u2019 Parliament", detail: "Children First Canada", image: "/raising-canada-report-cover.jpg", imageAlt: "Raising Canada Report cover" },
+  { title: "Youth Advisory Committee Member", detail: "April 2026 to present \u00b7 Aga Khan Foundation Canada", image: "/akfc-yac-2026.png", imageAlt: "Aga Khan Foundation Canada Youth Advisory Committee" },
+  { title: "Children\u2019s Privacy Code Consultation", detail: "July 2025 \u00b7 Office of the Privacy Commissioner of Canada" },
+  { title: "Youth Tech Consultation", detail: "August 2025 \u00b7 UNICEF" },
+  { title: "Dr. Interested\u2019s mental health submission published by the UN OHCHR", detail: "2026", image: "/ohchr-youth-mental-health-submission.jpg", imageAlt: "UN OHCHR youth mental health submission" },
 ]
-
-const EngagementList = ({ items }: { items: { title: string; detail: string }[] }) => (
-  <ol className="space-y-4">
-    {items.map((item, index) => (
-      <li key={item.title} className="flex items-start gap-3">
-        <span
-          className="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground"
-          aria-hidden="true"
-        >
-          {index + 1}
-        </span>
-        <div>
-          <p className="font-medium">{item.title}</p>
-          <p className="text-sm text-muted-foreground">{item.detail}</p>
-        </div>
-      </li>
-    ))}
-  </ol>
-)
 
 const PastEngagements = () => (
   <section className="py-16 bg-gradient-to-b from-background to-primary/5">
-    <div className="container max-w-6xl ml-auto pr-8">
+    <div className="container max-w-6xl">
       <h2 className="text-3xl font-bold text-primary mb-8">Past Engagements</h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-        {/* Speaking Section */}
+      <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
         <div>
           <h3 className="text-2xl font-semibold text-primary mb-6">Speaking</h3>
-
-          <div className="bg-primary/10 border-l-4 border-primary p-6 rounded-lg mb-6">
-            <div className="flex items-start gap-4 mb-4">
-              <Image
-                src="/ZeynepKaya.jpg"
-                alt="Zeynep Kaya"
-                width={60}
-                height={60}
-                className="rounded-full object-cover flex-shrink-0"
-              />
-              <div>
-                <p className="text-muted-foreground italic">
-                  "Adil was truly an inspiring presence. His words of advice were like that of a brother's, sweet and
-                  heartfelt. We felt seen and heard by listening to his story and got an idea of how to pave our own
-                  way."
-                </p>
-              </div>
-            </div>
-            <div className="text-sm">
-              <p className="font-semibold text-primary">Zeynep Kaya</p>
-              <p className="text-muted-foreground">Cyber Valkyries / Keynote Coordinator</p>
-            </div>
-          </div>
-          <EngagementList items={speakingEngagements} />
+          <EngagementCards items={speakingEngagements} lead={7} label="Speaking engagements" />
         </div>
-
-        {/* Consulting Section */}
         <div>
           <h3 className="text-2xl font-semibold text-primary mb-6">Consulting as a Youth Advocate</h3>
-
-          <div className="bg-primary/10 border-l-4 border-primary p-6 rounded-lg mb-6">
-            <div className="flex items-start gap-4 mb-4">
-              <Image
-                src="/MichaelFurdyk.jpg"
-                alt="Michael Furdyk"
-                width={60}
-                height={60}
-                className="rounded-full object-cover flex-shrink-0"
-              />
-              <div>
-                <p className="text-muted-foreground italic">
-                  "We appreciate [Adil's] insights in your review of our new Artificial Intelligence lessons and
-                  curriculum modules, helping us tailor them to students across middle and high school."
-                </p>
-              </div>
-            </div>
-            <div className="text-sm">
-              <p className="font-semibold text-primary">Michael Furdyk</p>
-              <p className="text-muted-foreground">Co-founder & Director of Innovation, TakingITGlobal</p>
-            </div>
-          </div>
-
-          <EngagementList items={consultingEngagements} />
+          <EngagementCards items={consultingEngagements} lead={6} label="Consulting engagements" />
         </div>
       </div>
     </div>
@@ -1388,7 +1368,7 @@ const WatchMeSpeak = () => (
           <div className="w-full aspect-[9/16] max-w-[315px] overflow-hidden rounded-lg">
             <iframe
               className="w-full h-full rounded-lg"
-              src="https://www.youtube.com/embed/PvS46xFqAtc"
+              src="https://www.youtube.com/embed/PvS46xFqAtc?autoplay=1&mute=1&loop=1&playlist=PvS46xFqAtc&playsinline=1&rel=0"
               title="YouTube video player"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

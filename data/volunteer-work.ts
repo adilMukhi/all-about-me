@@ -53,16 +53,6 @@ export const volunteerWork: VolunteerWork[] = [
     ],
   },
   {
-    role: "Auditory Research Volunteer",
-    organization: "The Hospital for Sick Children",
-    period: "Sep 2023 – Present",
-    description:
-      "Support auditory research for the cochlear implant program. Assist with data collection, research tasks, and collaboration in a clinical research environment.",
-    image: "/sickkids.jpg",
-    skills: ["Medical Research", "Research Assistance", "Data Collection", "Analytical Thinking", "Collaboration"],
-    link: "https://lab.research.sickkids.ca/harrison/",
-  },
-  {
     role: "School Clubs and Student Leadership",
     organization: "Glenforest Secondary School",
     period: "2023 to 2027",
@@ -72,12 +62,13 @@ export const volunteerWork: VolunteerWork[] = [
     link: "",
     stats: [
       "Peer Helper: tutored and mentored about 40 students in Math and English over 110 hours",
-      "Newcomers Club: leading events with over 50 participants and a team of 7",
+      "Newcomers Club: leading events with over 50 participants and a team of 7, from a 38 person pumpkin carving night to sharing Kids Help Phone resources with 50+ newcomer students",
       "Athletic Council award: Exemplary Contribution to Athletics",
-      "STEM Club: photographed the STEM Symposium (Jan 2025) and ushered speakers for the WOW STEM program (May 2025)",
+      "STEM Club: photographed the STEM Symposium (Jan 2025), ushered speakers for the WOW STEM program (May 2025), and as VP helped host 5 Grade 8 classes at the STEMposium",
     ],
     schoolRoles: [
       { club: "HOSA chapter", role: "Member and Competitor", period: "2023 to 2025", grades: [9, 10], gradeLabel: "HOSA Member and Competitor" },
+      { club: "HOSA chapter", role: "Competitor, Epidemiology (every year, 2026 to 27 included)", period: "2023 to Present", grades: [11, 12], gradeLabel: "HOSA Competitor" },
       { club: "HOSA chapter", role: "Vice President", period: "2025 to 2026", grades: [11], gradeLabel: "HOSA Vice President" },
       { club: "HOSA chapter", role: "President", period: "2026 to Present", grades: [12], gradeLabel: "HOSA President" },
       { club: "STEM Fellowship chapter", role: "Vice President", period: "2024 to 2026", grades: [10, 11], gradeLabel: "STEM Fellowship Vice President" },
@@ -89,10 +80,11 @@ export const volunteerWork: VolunteerWork[] = [
       { club: "Newcomers Club", role: "Events Coordinator", period: "2024 to 2025", grades: [10], gradeLabel: "Newcomers Club Events Coordinator" },
       { club: "Newcomers Club", role: "President", period: "2025 to Present", grades: [11, 12], gradeLabel: "Newcomers Club President" },
       { club: "IBSL (International Baccalaureate Student League)", role: "Junior Executive", period: "2023 to 2024", grades: [9], gradeLabel: "IBSL (International Baccalaureate Student League) Junior Executive" },
-      { club: "Peer Helpers", role: "Peer Helper and Tutor", period: "2023 to 2026", grades: [9, 10, 11], gradeLabel: "Peer Helper and Tutor" },
+      { club: "Peer Helpers", role: "Peer Helper and Tutor", period: "2023 to Present", grades: [9, 10, 11, 12], gradeLabel: "Peer Helper and Tutor" },
       { club: "Athletic Council", role: "Member", period: "2023 to 2026", grades: [9, 10, 11], gradeLabel: "Athletic Council Member" },
       { club: "Varsity Tennis", role: "Varsity Team Member, Grades 9 to 11", period: "2023 to 2026", grades: [9, 10, 11], gradeLabel: "Varsity Tennis" },
       { club: "Student Super Council", role: "Member", period: "2023 to 2027", grades: [9, 10, 11, 12], gradeLabel: "Super Council Member" },
+      { club: "UNICEF Club and U-Report", role: "Member and U-Reporter (four years)", period: "2023 to Present", grades: [9, 10, 11, 12], gradeLabel: "UNICEF Club Member and U-Reporter" },
       { club: "Grow With Google, Peel District School Board", role: "Ambassador", period: "2026 to Present", grades: [12], gradeLabel: "Grow With Google Ambassador" },
     ],
     sideRoles: [
@@ -104,6 +96,7 @@ export const volunteerWork: VolunteerWork[] = [
       { role: "Grade 11 Speaker, IB Student Night", period: "Oct 2025" },
       { role: "Guest Speaker, Parents Night at the MYP Personal Project exhibition", period: "Apr 2026" },
       { role: "Link Crew, Grade 9 orientation", period: "2026" },
+      { role: "Youth Advisory Committee Member, MDSC Elephant in the Room", period: "2026" },
     ],
   },
   {

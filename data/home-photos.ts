@@ -12,7 +12,7 @@ const eventPhotos: HomePhoto[] = [
   {
     src: "/pictures/adil-mukhi-ontario-medal-portrait.jpg",
     alt: "Adil Mukhi wearing the Ontario Medal for Young Volunteers in front of the Ontario and Canadian flags",
-    caption: "Ontario Medal for Young Volunteers, 2025",
+    caption: "Ontario Medal for Young Volunteers, 2026",
     focus: "50% 30%",
   },
   {

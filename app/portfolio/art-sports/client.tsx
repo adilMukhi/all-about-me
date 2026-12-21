@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useRef, useState } from "react"
+import { useState } from "react"
 import Header from "@/components/header"
 import PageLayout from "@/components/page-layout"
 import { Button } from "@/components/ui/button"
@@ -11,38 +11,8 @@ import Link from "next/link"
 import Image from "next/image"
 import { artProjects, sportsAchievements } from "@/data/portfolio-items"
 import { ArtModal } from "@/components/art-modal"
+import { SpokenWordSection } from "@/components/portfolio/spoken-word-section"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
-
-// Declare YouTube Player API type
-declare global {
-  interface Window {
-    YT: {
-      Player: new (
-        elementId: string,
-        options: {
-          videoId: string
-          playerVars?: {
-            autoplay?: 1 | 0
-            controls?: 1 | 0
-            loop?: 1 | 0
-            mute?: 1 | 0
-            modestbranding?: 1 | 0
-            playsinline?: 1 | 0
-            rel?: 1 | 0
-            showinfo?: 0
-            fs?: 0 | 1
-            iv_load_policy?: 3
-            playlist?: string
-          }
-          events?: {
-            onReady?: (event: any) => void
-          }
-        },
-      ) => void
-    }
-    onYouTubeIframeAPIReady: () => void
-  }
-}
 
 export default function ArtSportsPortfolioPageClient() {
   // Map icons to art projects
@@ -51,63 +21,11 @@ export default function ArtSportsPortfolioPageClient() {
     icon: project.title.includes("Photography") ? Camera : Palette,
   }))
 
-  const playerRefs = useRef<{ [key: string]: any }>({})
   const [selectedArtProject, setSelectedArtProject] = useState<{
     title: string
     images: string[]
   } | null>(null)
 
-  useEffect(() => {
-    // Load YouTube API
-    const tag = document.createElement("script")
-    tag.src = "https://www.youtube.com/iframe_api"
-    const firstScriptTag = document.getElementsByTagName("script")[0]
-    firstScriptTag.parentNode?.insertBefore(tag, firstScriptTag)
-
-    // Initialize players when API is ready
-    window.onYouTubeIframeAPIReady = () => {
-      sportsAchievements.forEach((achievement, index) => {
-        if (achievement.videoId) {
-          const playerId = `youtube-player-${index}`
-          playerRefs.current[playerId] = new window.YT.Player(playerId, {
-            videoId: achievement.videoId,
-            playerVars: {
-              autoplay: 1,
-              controls: 0,
-              loop: 1,
-              mute: 1,
-              modestbranding: 1,
-              playsinline: 1,
-              rel: 0,
-              showinfo: 0,
-              fs: 0,
-              iv_load_policy: 3,
-              playlist: achievement.videoId,
-            },
-            events: {
-              onReady: (event) => {
-                // Set playback rate to 25% when player is ready
-                event.target.setPlaybackRate(0.75)
-                event.target.playVideo()
-              },
-            },
-          })
-        }
-      })
-    }
-
-    // Cleanup
-    return () => {
-      // Clean up players
-      Object.values(playerRefs.current).forEach((player: any) => {
-        if (player && typeof player.destroy === "function") {
-          player.destroy()
-        }
-      })
-      // Remove the global callback
-      delete window.onYouTubeIframeAPIReady
-    }
-  }, [])
 
   const openArtModal = (title: string, images: string[]) => {
     setSelectedArtProject({ title, images })
@@ -126,7 +44,7 @@ export default function ArtSportsPortfolioPageClient() {
             <SEOBreadcrumbs
               items={[
                 { label: "Portfolio", href: "/portfolio" },
-                { label: "Art & Sports", href: "/portfolio/art-sports", active: true },
+                { label: "Creative & Sports", href: "/portfolio/art-sports", active: true },
               ]}
             />
             <div className="flex items-center gap-2 mb-8">
@@ -142,7 +60,7 @@ export default function ArtSportsPortfolioPageClient() {
               className="text-4xl font-bold tracking-tighter mb-8 sm:text-5xl"
               style={{ fontFamily: "'Sour Gummy', var(--font-fredoka), Fredoka, 'Trebuchet MS', system-ui, sans-serif" }}
             >
-              Art & Sports Portfolio
+              Creative & Sports Portfolio
             </h1>
             <p className="text-muted-foreground max-w-3xl mb-16">
               A showcase of my creative works and athletic achievements.
@@ -202,8 +120,17 @@ export default function ArtSportsPortfolioPageClient() {
                   <div className="flex flex-col md:flex-row">
                     <div className="md:w-1/2">
                       <div className="relative aspect-video w-full">
-                        {/* Replace iframe with div for YouTube API */}
-                        <div id={`youtube-player-${index}`} className="absolute inset-0 w-full h-full"></div>
+                        {achievement.videoId ? (
+                          <iframe
+                            className="absolute inset-0 h-full w-full"
+                            src={`https://www.youtube.com/embed/${achievement.videoId}?autoplay=1&mute=1&loop=1&playlist=${achievement.videoId}&playsinline=1&rel=0&modestbranding=1`}
+                            title={achievement.title}
+                            allow="autoplay; encrypted-media; picture-in-picture"
+                            allowFullScreen
+                          />
+                        ) : (
+                          <Image src={achievement.image} alt={achievement.title} fill className="object-cover" />
+                        )}
                       </div>
                     </div>
                     <div className="md:w-1/2">
@@ -225,6 +152,8 @@ export default function ArtSportsPortfolioPageClient() {
                 </Card>
               ))}
             </div>
+
+            <SpokenWordSection />
 
             {/* Art Projects Section */}
             <div>

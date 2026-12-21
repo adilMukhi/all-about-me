@@ -4,6 +4,7 @@ import { honorsAwards, type Award } from "@/data/honors-awards"
 import { mediaItems, type MediaItem } from "@/data/media-items"
 import { workExperiences, type WorkExperience } from "@/data/work-experience"
 import { volunteerWork, type VolunteerWork } from "@/data/volunteer-work"
+import { videos, type VideoItem } from "@/data/videos"
 
 import { slugify } from "@/lib/slugify"
 
@@ -56,12 +57,41 @@ export function getHonorBySlug(slug: string) {
   return honorsAwards.find((award) => slugify(`${award.title}-${award.issuer}`) === slug)
 }
 
-export function getMediaPath(item: MediaItem) {
-  return `/media/${slugify(`${item.title}-${item.publication}`)}`
+// A media item that is also a video has one page: its /watch page. Its old /media URL redirects there.
+const linkKey = (url: string) => {
+  try {
+    const u = new URL(url)
+    const v = u.searchParams.get("v")
+    if (v) return `yt:${v}`
+    if (u.hostname === "youtu.be") return `yt:${u.pathname.slice(1)}`
+    return `${u.hostname.replace(/^www\./, "")}${u.pathname}`.replace(/\/$/, "").toLowerCase()
+  } catch {
+    return url
+  }
 }
 
+export function getVideoForMedia(item: Pick<MediaItem, "link">): VideoItem | undefined {
+  return videos.find((video) => linkKey(video.watchUrl) === linkKey(item.link))
+}
+
+export function getMediaForVideo(video: Pick<VideoItem, "watchUrl">): MediaItem | undefined {
+  return mediaItems.find((item) => linkKey(item.link) === linkKey(video.watchUrl))
+}
+
+export function getMediaSlug(item: MediaItem) {
+  return slugify(`${item.title}-${item.publication}`)
+}
+
+export function getMediaPath(item: MediaItem) {
+  const video = getVideoForMedia(item)
+  return video ? `/watch/${video.slug}` : `/media/${getMediaSlug(item)}`
+}
+
+/** Media items that keep their own /media page (the rest live on /watch). */
+export const standaloneMediaItems = mediaItems.filter((item) => !getVideoForMedia(item))
+
 export function getMediaBySlug(slug: string) {
-  return mediaItems.find((item) => slugify(`${item.title}-${item.publication}`) === slug)
+  return standaloneMediaItems.find((item) => getMediaSlug(item) === slug)
 }
 // Search results show about 155 characters of a description, so longer text is cut at a word break
 export function metaDescription(text: string, max = 155) {
