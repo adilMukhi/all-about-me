@@ -84,7 +84,7 @@ export function BlogIndex({ posts, tags }: { posts: BlogCardPost[]; tags: string
           <Card key={post.slug} className="group h-full overflow-hidden bg-white transition-shadow hover:shadow-lg dark:bg-card">
             <div className="relative h-56 overflow-hidden">
               <Link href={`/blog/${encodeURIComponent(post.slug)}`} className="block h-full" aria-label={`Read ${post.title}`}>
-                <Image src={post.image || "/placeholder.svg"} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                <Image src={post.image || "/placeholder.svg"} alt={post.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
               </Link>
               {post.draft && (
                 <span className="absolute left-3 top-3 rounded bg-amber-500 px-2 py-0.5 text-xs font-semibold text-black">Draft (preview only)</span>

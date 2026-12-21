@@ -15,7 +15,7 @@ const LAST_UPDATED = "September 5, 2026"
 export const metadata: Metadata = {
   title: "Headshots & Images of Adil Mukhi",
   description:
-    "Downloadable headshots and photos of Adil Mukhi — formal portraits, TEDx and speaking images, and photos from his work — cleared for use in publications and online.",
+    "Download headshots and press photos of Adil Mukhi, including formal portraits and speaking images, cleared for use by event organizers and the media.",
   alternates: { canonical: `${siteUrl}/media-inquiries/headshots` },
   openGraph: {
     type: "website",

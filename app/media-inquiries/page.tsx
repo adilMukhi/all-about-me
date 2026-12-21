@@ -16,14 +16,14 @@ const LAST_UPDATED = "September 5, 2026"
 export const metadata: Metadata = {
   title: "Media Inquiries",
   description:
-    "Media kit for Adil Mukhi: biography, press photos, interview topics, and contact details for journalists and event organizers.",
+    "Media kit for Adil Mukhi, Mississauga youth speaker, spoken word poet and research advisor: bio, press photos, interview topics and how to reach him.",
   alternates: { canonical: `${siteUrl}/media-inquiries` },
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
     title: "Media Inquiries — Adil Mukhi",
     description:
-      "Contact details and press resources for interviews, commentary, and appearances with youth advocate and TEDx speaker Adil Mukhi.",
+      "Media kit for Adil Mukhi, Mississauga youth speaker, spoken word poet and research advisor: bio, press photos, interview topics and how to reach him.",
     url: `${siteUrl}/media-inquiries`,
     images: [{ url: `${siteUrl}/og-image.png`, width: 1200, height: 630, alt: "Media Inquiries — Adil Mukhi" }],
   },
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Media Inquiries — Adil Mukhi",
     description:
-      "Contact details and press resources for interviews, commentary, and appearances with Adil Mukhi.",
+      "Media kit for Adil Mukhi, Mississauga youth speaker, spoken word poet and research advisor: bio, press photos, interview topics and how to reach him.",
     creator: "@adilm_0",
     site: "@adilm_0",
     images: [`${siteUrl}/og-image.png`],

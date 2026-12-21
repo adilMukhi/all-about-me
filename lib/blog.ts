@@ -27,6 +27,26 @@ const wordCount = (html: string) =>
     .split(/\s+/)
     .filter(Boolean).length
 
+// Serve inline blog photos through the Next.js image optimizer (works on
+// Vercel and Netlify). The original file stays untouched as the src fallback;
+// browsers pick a right-sized AVIF or WebP copy from srcset and load it lazily.
+const INLINE_WIDTHS = [640, 828, 1200, 1920]
+function optimizeInlineImages(html: string): string {
+  return html.replace(/<img\s([^>]*?)src="([^"]+)"([^>]*)>/g, (tag, before: string, src: string, after: string) => {
+    if (!src.startsWith("/") || src.startsWith("//") || /\.(svg|gif)$/i.test(src) || /srcset=/.test(tag)) return tag
+    let plain = src
+    try {
+      plain = decodeURI(src)
+    } catch {}
+    const enc = encodeURIComponent(plain)
+    const srcset = INLINE_WIDTHS.map((w) => `/_next/image?url=${enc}&amp;w=${w}&amp;q=75 ${w}w`).join(", ")
+    let attrs = `${before}src="${src}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px"${after}`
+    if (!/loading=/.test(attrs)) attrs += ' loading="lazy"'
+    if (!/decoding=/.test(attrs)) attrs += ' decoding="async"'
+    return `<img ${attrs}>`
+  })
+}
+
 function readPost(file: string): BlogPost | null {
   const slug = file.replace(/\.mdx?$/, "")
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) return null
@@ -35,7 +55,7 @@ function readPost(file: string): BlogPost | null {
   const isoDate = toIso(data.date)
   if (!data.title || !isoDate) return null
 
-  const html = marked.parse(content, { async: false, gfm: true }) as string
+  const html = optimizeInlineImages(marked.parse(content, { async: false, gfm: true }) as string)
   return {
     title: String(data.title),
     subtitle: String(data.subtitle ?? ""),

@@ -299,7 +299,7 @@ export default function RootLayout({
                 license: `${siteUrl}/terms`,
                 acquireLicensePage: `${siteUrl}/media-inquiries`,
               })),
-              jobTitle: "Public Speaker, Consultant & Youth Advocate",
+              jobTitle: ["Public Speaker", "Spoken Word Poet", "Youth Research Advisor", "Youth Advocate"],
               email: "adilm@drinterested.org",
               telephone: "+1 289 796 2566",
               description:
@@ -318,7 +318,16 @@ export default function RootLayout({
                 },
               },
               hasOccupation: [
-                { "@type": "Occupation", name: "Public Speaker", occupationLocation: { "@type": "City", name: "Mississauga" } },
+                {
+                  "@type": "Occupation",
+                  name: "Public Speaker",
+                  occupationLocation: [
+                    { "@type": "City", name: "Mississauga" },
+                    { "@type": "AdministrativeArea", name: "Greater Toronto Area" },
+                  ],
+                },
+                { "@type": "Occupation", name: "Spoken Word Poet", occupationLocation: { "@type": "City", name: "Mississauga" } },
+                { "@type": "Occupation", name: "Youth Research Advisor" },
                 { "@type": "Occupation", name: "Youth Advocate" },
                 { "@type": "Occupation", name: "Consultant" },
               ],

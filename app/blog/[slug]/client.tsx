@@ -203,7 +203,7 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
                   {related.map((r) => (
                     <li key={r.slug} className="overflow-hidden rounded-lg border">
                       <Link href={`/blog/${r.slug}`} className="block">
-                        <div className="relative h-28"><Image src={r.image} alt="" fill sizes="33vw" className="object-cover" /></div>
+                        <div className="relative h-28"><Image src={r.image} alt={r.title} fill sizes="33vw" className="object-cover" /></div>
                         <div className="p-3">
                           <p className="text-sm font-semibold leading-snug">{r.title}</p>
                           <p className="mt-1 text-xs text-muted-foreground">{r.date}</p>

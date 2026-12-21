@@ -14,7 +14,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.ap
 export const metadata: Metadata = {
   title: "Watch & Listen — Interviews, Podcasts & TEDx Talks",
   description:
-    "Watch and listen to Adil Mukhi's TEDx talk, media interviews, and podcast appearances on youth advocacy, public speaking, mental health, healthcare, and social impact.",
+    "Watch Adil Mukhi's TEDx talk, OMNI and CBC interviews and podcast episodes on youth advocacy, public speaking, mental health and health careers.",
   keywords: [
     "Adil Mukhi TEDx",
     "Adil Mukhi interview",

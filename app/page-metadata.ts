@@ -17,7 +17,7 @@ const defaultTwitter = {
 export const homeMetadata: Metadata = {
   title: { absolute: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate" },
   description:
-    "Mississauga public speaker, spoken word poet and youth research advisor. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested.",
+    "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
   alternates: {
     canonical: `${siteUrl}/`,
   },
@@ -26,7 +26,7 @@ export const homeMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
     description:
-      "Adil Mukhi is a public speaker, consultant, and youth advocate. At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories that has impacted more than 389,000 young people.",
+      "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
     url: `${siteUrl}/`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi, public speaker, consultant and youth advocate" },
@@ -36,14 +36,14 @@ export const homeMetadata: Metadata = {
     ...defaultTwitter,
     title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
     description:
-      "Public speaker, consultant, and youth advocate. Founder of Dr. Interested, a youth-led global community that has impacted 389,000+ youth in 129 countries.",
+      "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
   },
 }
 
 export const backgroundMetadata: Metadata = {
   title: "Background",
   description:
-    "Adil Mukhi's work experience, volunteering, education, certificates, awards, and testimonials, from SickKids research to founding Dr. Interested.",
+    "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
   alternates: {
     canonical: `${siteUrl}/background`,
   },
@@ -52,7 +52,7 @@ export const backgroundMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Background",
     description:
-      "Youth advocate, public speaker, advisor, and consultant with extensive experience in research, advocacy, mentoring, and community service across the Greater Toronto Area and worldwide. Ontario Volunteer Service Award recipient and TEDx speaker.",
+      "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
     url: `${siteUrl}/background`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Background" },
@@ -62,14 +62,14 @@ export const backgroundMetadata: Metadata = {
     ...defaultTwitter,
     title: "Background | Adil Mukhi",
     description:
-      "Youth advocate, public speaker, advisor, and consultant with extensive experience in research, advocacy, and community service.",
+      "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
   },
 }
 
 export const portfolioMetadata: Metadata = {
   title: "Portfolio",
   description:
-    "Adil Mukhi's portfolios: published writing and op-eds, medical research, coding projects, and art and sports, all in one place.",
+    "Adil Mukhi's portfolio: published writing and op eds, health research with DOIs, coding projects, and Creative & Sports with spoken word, tennis and art.",
   alternates: {
     canonical: `${siteUrl}/portfolio`,
   },
@@ -78,7 +78,7 @@ export const portfolioMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Portfolio",
     description:
-      "Diverse portfolio of youth advocacy projects, research initiatives, published writings, and technology solutions making impact globally.",
+      "Adil Mukhi's portfolio: published writing and op eds, health research with DOIs, coding projects, and Creative & Sports with spoken word, tennis and art.",
     url: `${siteUrl}/portfolio`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Portfolio" },
@@ -88,14 +88,14 @@ export const portfolioMetadata: Metadata = {
     ...defaultTwitter,
     title: "Portfolio | Adil Mukhi",
     description:
-      "Diverse portfolio of youth advocacy projects, research initiatives, published writings, and technology solutions.",
+      "Adil Mukhi's portfolio: published writing and op eds, health research with DOIs, coding projects, and Creative & Sports with spoken word, tennis and art.",
   },
 }
 
 export const blogMetadata: Metadata = {
   title: "Blog: Student How-To Guides and Stories",
   description:
-    "Student guides from Adil Mukhi: start a passion project or nonprofit, find research in high school, join a youth council, and write spoken word.",
+    "Student guides and stories from Adil Mukhi: start a passion project or nonprofit, find research in high school, join a youth council and write spoken word.",
   keywords: [
     "Adil Mukhi news",
     "Adil Mukhi blog",
@@ -125,7 +125,7 @@ export const blogMetadata: Metadata = {
     type: "website",
     title: "Blog | Adil Mukhi",
     description:
-      "Stories and updates from youth advocacy, research, community leadership, and public speaking.",
+      "Student guides and stories from Adil Mukhi: start a passion project or nonprofit, find research in high school, join a youth council and write spoken word.",
     url: `${siteUrl}/blog`,
     siteName: "Adil Mukhi",
     images: [
@@ -141,14 +141,14 @@ export const blogMetadata: Metadata = {
     ...defaultTwitter,
     title: "Blog | Adil Mukhi",
     description:
-      "Stories and updates from youth advocacy, research, community leadership, and public speaking.",
+      "Student guides and stories from Adil Mukhi: start a passion project or nonprofit, find research in high school, join a youth council and write spoken word.",
   },
 }
 
 export const experienceIndexMetadata: Metadata = {
   title: "Experience Library",
   description:
-    "Adil Mukhi's leadership roles, research appointments, advisory work, and public impact projects, from Dr. Interested to SickKids.",
+    "Adil Mukhi's experience: founder of Dr. Interested, SickKids youth advisor, Results Canada lead and roles in youth advocacy, research and public speaking.",
   alternates: {
     canonical: `${siteUrl}/experience`,
   },
@@ -157,7 +157,7 @@ export const experienceIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Experience Library",
     description:
-      "Adil Mukhi's roles and leadership experience across youth advocacy, research, and public service.",
+      "Adil Mukhi's experience: founder of Dr. Interested, SickKids youth advisor, Results Canada lead and roles in youth advocacy, research and public speaking.",
     url: `${siteUrl}/experience`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Experience Library" }],
   },
@@ -165,14 +165,14 @@ export const experienceIndexMetadata: Metadata = {
     ...defaultTwitter,
     title: "Experience Library | Adil Mukhi",
     description:
-      "Adil Mukhi's leadership roles, public speaking, research, and youth advocacy work.",
+      "Adil Mukhi's experience: founder of Dr. Interested, SickKids youth advisor, Results Canada lead and roles in youth advocacy, research and public speaking.",
   },
 }
 
 export const certificateIndexMetadata: Metadata = {
   title: "Certificates & Credentials",
   description:
-    "Adil Mukhi's certificates and credentials in healthcare, research, first aid, leadership, and data, each with its own page.",
+    "Adil Mukhi's certificates in healthcare, research ethics, first aid, data analytics and leadership, each with the issuer, date and its own page.",
   alternates: {
     canonical: `${siteUrl}/certificates`,
   },
@@ -181,7 +181,7 @@ export const certificateIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Certificates & Credentials",
     description:
-      "Adil Mukhi's training, credentials, and continuing education.",
+      "Adil Mukhi's certificates in healthcare, research ethics, first aid, data analytics and leadership, each with the issuer, date and its own page.",
     url: `${siteUrl}/certificates`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Certificates and Credentials" }],
   },
@@ -189,14 +189,14 @@ export const certificateIndexMetadata: Metadata = {
     ...defaultTwitter,
     title: "Certificates & Credentials | Adil Mukhi",
     description:
-      "Adil Mukhi's healthcare, accessibility, and leadership credentials.",
+      "Adil Mukhi's certificates in healthcare, research ethics, first aid, data analytics and leadership, each with the issuer, date and its own page.",
   },
 }
 
 export const educationIndexMetadata: Metadata = {
   title: "Education & Training",
   description:
-    "Adil Mukhi's academic achievements, IB studies, and programs in medicine, research, and leadership at universities and hospitals.",
+    "Adil Mukhi's education: IB Diploma student at Glenforest Secondary in Mississauga, plus university and hospital programs in medicine, research and leadership.",
   alternates: {
     canonical: `${siteUrl}/education`,
   },
@@ -205,7 +205,7 @@ export const educationIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Education & Training",
     description:
-      "Adil Mukhi's academic background, training, and professional development.",
+      "Adil Mukhi's education: IB Diploma student at Glenforest Secondary in Mississauga, plus university and hospital programs in medicine, research and leadership.",
     url: `${siteUrl}/education`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Education and Training" }],
   },
@@ -213,14 +213,14 @@ export const educationIndexMetadata: Metadata = {
     ...defaultTwitter,
     title: "Education & Training | Adil Mukhi",
     description:
-      "Adil Mukhi's academic background, training, and professional development.",
+      "Adil Mukhi's education: IB Diploma student at Glenforest Secondary in Mississauga, plus university and hospital programs in medicine, research and leadership.",
   },
 }
 
 export const volunteerIndexMetadata: Metadata = {
   title: "Volunteer Work",
   description:
-    "Adil Mukhi's volunteer work, covering community service, youth leadership, research volunteering, and public engagement.",
+    "Adil Mukhi's volunteer work in Mississauga and beyond: community service, youth leadership, research volunteering and 3,000+ hours logged.",
   alternates: {
     canonical: `${siteUrl}/volunteer`,
   },
@@ -229,7 +229,7 @@ export const volunteerIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Volunteer Work",
     description:
-      "Adil Mukhi's community service, youth leadership, and research volunteering.",
+      "Adil Mukhi's volunteer work in Mississauga and beyond: community service, youth leadership, research volunteering and 3,000+ hours logged.",
     url: `${siteUrl}/volunteer`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Volunteer Work" }],
   },
@@ -237,14 +237,14 @@ export const volunteerIndexMetadata: Metadata = {
     ...defaultTwitter,
     title: "Volunteer Work | Adil Mukhi",
     description:
-      "Adil Mukhi's community service, youth leadership, and research volunteering.",
+      "Adil Mukhi's volunteer work in Mississauga and beyond: community service, youth leadership, research volunteering and 3,000+ hours logged.",
   },
 }
 
 export const honorsIndexMetadata: Metadata = {
   title: "Honors & Awards",
   description:
-    "Adil Mukhi's honours and awards, including the Ontario Medal for Young Volunteers, Rick Hansen Difference Maker, Canadian Biology Olympiad silver and Mississauga Civic Award.",
+    "Adil Mukhi's awards: Ontario Medal for Young Volunteers, Top 20 Under 18 in Canada, Rick Hansen Difference Maker, Biology Olympiad silver and Civic Awards.",
   keywords: [
     "Adil Mukhi awards",
     "Adil Mukhi Ontario Medal",
@@ -263,7 +263,7 @@ export const honorsIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Honors & Awards | Adil Mukhi, Ontario Medal for Young Volunteers",
     description:
-      "Adil Mukhi's honours, from the Ontario Medal for Young Volunteers to national science and community awards.",
+      "Adil Mukhi's awards: Ontario Medal for Young Volunteers, Top 20 Under 18 in Canada, Rick Hansen Difference Maker, Biology Olympiad silver and Civic Awards.",
     url: `${siteUrl}/honors`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Honors and Awards" }],
   },
@@ -271,7 +271,7 @@ export const honorsIndexMetadata: Metadata = {
     ...defaultTwitter,
     title: "Honors & Awards | Adil Mukhi",
     description:
-      "Adil Mukhi's academic distinctions, national awards, and community recognition.",
+      "Adil Mukhi's awards: Ontario Medal for Young Volunteers, Top 20 Under 18 in Canada, Rick Hansen Difference Maker, Biology Olympiad silver and Civic Awards.",
   },
 }
 
@@ -302,7 +302,7 @@ export const testimonialsIndexMetadata: Metadata = {
 export const mediaIndexMetadata: Metadata = {
   title: "Media Coverage",
   description:
-    "Adil Mukhi in the news: OMNI, CBC Radio, the United Nations Human Rights Office and youth podcasts on his advocacy, Dr. Interested and the Ontario Medal.",
+    "Adil Mukhi in the news: OMNI, CBC Radio, the UN Human Rights Office and youth podcasts on his advocacy, Dr. Interested and the Ontario Medal.",
   alternates: {
     canonical: `${siteUrl}/media`,
   },
@@ -311,21 +311,21 @@ export const mediaIndexMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Media Coverage",
     description:
-      "Interviews, articles, and public coverage of Adil Mukhi's work.",
+      "Adil Mukhi in the news: OMNI, CBC Radio, the UN Human Rights Office and youth podcasts on his advocacy, Dr. Interested and the Ontario Medal.",
     url: `${siteUrl}/media`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Media Coverage" }],
   },
   twitter: {
     ...defaultTwitter,
     title: "Media Coverage | Adil Mukhi",
-    description: "Interviews, articles, and public coverage of Adil Mukhi's work.",
+    description: "Adil Mukhi in the news: OMNI, CBC Radio, the UN Human Rights Office and youth podcasts on his advocacy, Dr. Interested and the Ontario Medal.",
   },
 }
 
 export const writingPortfolioMetadata: Metadata = {
   title: "Writing Portfolio",
   description:
-    "Adil Mukhi's writing: books, op-eds, letters to the editor, and blogs on youth health, education, and advocacy, published across Canada.",
+    "Adil Mukhi's writing: published stories and poems, op eds and letters to the editor on youth health, education and advocacy, published across Canada.",
   alternates: {
     canonical: `${siteUrl}/portfolio/writing`,
   },
@@ -334,7 +334,7 @@ export const writingPortfolioMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Writing Portfolio",
     description:
-      "Published articles, research papers, and advocacy writings on youth empowerment, mental health, and healthcare policy by youth advocate Adil Mukhi.",
+      "Adil Mukhi's writing: published stories and poems, op eds and letters to the editor on youth health, education and advocacy, published across Canada.",
     url: `${siteUrl}/portfolio/writing`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Writing Portfolio" },
@@ -344,14 +344,14 @@ export const writingPortfolioMetadata: Metadata = {
     ...defaultTwitter,
     title: "Writing Portfolio | Adil Mukhi",
     description:
-      "Published articles, research papers, and advocacy writings on youth empowerment, mental health, and healthcare policy.",
+      "Adil Mukhi's writing: published stories and poems, op eds and letters to the editor on youth health, education and advocacy, published across Canada.",
   },
 }
 
 export const codingPortfolioMetadata: Metadata = {
   title: "Coding Portfolio",
   description:
-    "Coding projects by Adil Mukhi, including the Dr. Interested website and tools that support youth education and healthcare outreach.",
+    "Coding projects by Adil Mukhi, including the Dr. Interested website, data tools and apps that support youth education and health outreach.",
   alternates: {
     canonical: `${siteUrl}/portfolio/coding`,
   },
@@ -360,7 +360,7 @@ export const codingPortfolioMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Coding Portfolio",
     description:
-      "Software development projects and technology solutions by youth advocate and developer Adil Mukhi, including platforms serving youth in 129 countries and territories.",
+      "Coding projects by Adil Mukhi, including the Dr. Interested website, data tools and apps that support youth education and health outreach.",
     url: `${siteUrl}/portfolio/coding`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Coding Portfolio" },
@@ -370,14 +370,14 @@ export const codingPortfolioMetadata: Metadata = {
     ...defaultTwitter,
     title: "Coding Portfolio | Adil Mukhi",
     description:
-      "Software development projects and technology solutions by youth advocate and developer Adil Mukhi.",
+      "Coding projects by Adil Mukhi, including the Dr. Interested website, data tools and apps that support youth education and health outreach.",
   },
 }
 
 export const researchPortfolioMetadata: Metadata = {
   title: "Research Portfolio",
   description:
-    "Adil Mukhi's research, from neuroscience and oncology reviews to a UN youth mental health report contribution, with DOIs and links.",
+    "Adil Mukhi's health research: neuroscience and oncology reviews, SickKids youth advisory work and a UN youth mental health contribution, with DOIs.",
   alternates: {
     canonical: `${siteUrl}/portfolio/research`,
   },
@@ -386,7 +386,7 @@ export const researchPortfolioMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Research Portfolio",
     description:
-      "Academic and scientific research projects by youth researcher Adil Mukhi, focusing on healthcare, neuroscience, and youth mental health initiatives.",
+      "Adil Mukhi's health research: neuroscience and oncology reviews, SickKids youth advisory work and a UN youth mental health contribution, with DOIs.",
     url: `${siteUrl}/portfolio/research`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Research Portfolio" },
@@ -396,14 +396,14 @@ export const researchPortfolioMetadata: Metadata = {
     ...defaultTwitter,
     title: "Research Portfolio | Adil Mukhi",
     description:
-      "Academic and scientific research projects focused on healthcare, neuroscience, and youth mental health.",
+      "Adil Mukhi's health research: neuroscience and oncology reviews, SickKids youth advisory work and a UN youth mental health contribution, with DOIs.",
   },
 }
 
 export const artSportsPortfolioMetadata: Metadata = {
   title: "Creative & Sports Portfolio",
   description:
-    "Adil Mukhi's art and sports: photography, design, tennis, and the Play-to-Heal movement linking sport and youth mental health.",
+    "Adil Mukhi's Creative & Sports portfolio: Story Slam winning spoken word poetry, a TEDx talk, environmental art, photography and competitive tennis.",
   alternates: {
     canonical: `${siteUrl}/portfolio/art-sports`,
   },
@@ -412,7 +412,7 @@ export const artSportsPortfolioMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Creative & Sports Portfolio",
     description:
-      "Creative works and athletic achievements by youth advocate Adil Mukhi, including published poetry and artistic projects.",
+      "Adil Mukhi's Creative & Sports portfolio: Story Slam winning spoken word poetry, a TEDx talk, environmental art, photography and competitive tennis.",
     url: `${siteUrl}/portfolio/art-sports`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Creative & Sports Portfolio" },
@@ -421,14 +421,14 @@ export const artSportsPortfolioMetadata: Metadata = {
   twitter: {
     ...defaultTwitter,
     title: "Creative & Sports Portfolio | Adil Mukhi",
-    description: "Creative works and athletic achievements by youth advocate Adil Mukhi.",
+    description: "Adil Mukhi's Creative & Sports portfolio: Story Slam winning spoken word poetry, a TEDx talk, environmental art, photography and competitive tennis.",
   },
 }
 
 export const servicesMetadata: Metadata = {
   title: "Services - Public Speaking, Spoken Word & Research Advising",
   description:
-    "Book TEDx speaker Adil Mukhi in Mississauga and the GTA: keynotes, workshops, spoken word openers, panels and youth research advising, in person or online.",
+    "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
   keywords: [
     "public speaker Mississauga",
     "youth speaker GTA",
@@ -457,7 +457,7 @@ export const servicesMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Services - Speaking & Consulting",
     description:
-      "Professional speaking, advising, and consulting services by youth advocate and TEDx speaker Adil Mukhi. Specializing in youth advocacy, mental health, public engagement, and policy consultation.",
+      "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
     url: `${siteUrl}/services`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Speaking & Consulting Services" },
@@ -467,14 +467,14 @@ export const servicesMetadata: Metadata = {
     ...defaultTwitter,
     title: "Mississauga Public Speaker Hire | Adil Mukhi",
     description:
-      "Professional speaking, advising, and consulting services by youth advocate and TEDx speaker Adil Mukhi.",
+      "Book Adil Mukhi, a Mississauga and GTA public speaker, for keynotes, workshops, panels, spoken word openers and youth research advising, in person or online.",
   },
 }
 
 export const mediaMetadata: Metadata = {
   title: "Media Coverage",
   description:
-    "News coverage, interviews, and features on Adil Mukhi, from CBC and the United Nations to inSauga and The Global Indian.",
+    "News coverage, interviews and features on Adil Mukhi, from CBC and the United Nations to OMNI, inSauga and The Global Indian.",
   alternates: {
     canonical: `${siteUrl}/media`,
   },
@@ -483,7 +483,7 @@ export const mediaMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Media Coverage",
     description:
-      "Press coverage and media features highlighting the advocacy work and achievements of youth leader Adil Mukhi.",
+      "News coverage, interviews and features on Adil Mukhi, from CBC and the United Nations to OMNI, inSauga and The Global Indian.",
     url: `${siteUrl}/media`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi Media Coverage" },
@@ -492,14 +492,14 @@ export const mediaMetadata: Metadata = {
   twitter: {
     ...defaultTwitter,
     title: "Media Coverage | Adil Mukhi",
-    description: "Press coverage and media features highlighting the advocacy work and achievements of Adil Mukhi.",
+    description: "News coverage, interviews and features on Adil Mukhi, from CBC and the United Nations to OMNI, inSauga and The Global Indian.",
   },
 }
 
 export const profilesMetadata: Metadata = {
   title: "Follow & Profiles",
   description:
-    "Find and follow Adil Mukhi on LinkedIn, Instagram, YouTube, and more, plus Dr. Interested's official profiles.",
+    "Find Adil Mukhi on LinkedIn, Instagram, YouTube, ORCID and Wikidata, plus the official Dr. Interested profiles, all in one verified list.",
   alternates: {
     canonical: `${siteUrl}/profiles`,
   },
@@ -508,13 +508,13 @@ export const profilesMetadata: Metadata = {
     siteName: "Adil Mukhi",
     title: "Follow & Profiles | Adil Mukhi",
     description:
-      "Official profile hub for Adil Mukhi across social media and web platforms.",
+      "Find Adil Mukhi on LinkedIn, Instagram, YouTube, ORCID and Wikidata, plus the official Dr. Interested profiles, all in one verified list.",
     url: `${siteUrl}/profiles`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Follow & Profiles" }],
   },
   twitter: {
     ...defaultTwitter,
     title: "Follow & Profiles | Adil Mukhi",
-    description: "Official profile hub for Adil Mukhi across social channels and websites.",
+    description: "Find Adil Mukhi on LinkedIn, Instagram, YouTube, ORCID and Wikidata, plus the official Dr. Interested profiles, all in one verified list.",
   },
 }
