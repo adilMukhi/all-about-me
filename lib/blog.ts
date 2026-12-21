@@ -96,8 +96,15 @@ export function getPublishedPosts(): BlogPost[] {
   return loadAll().filter((post) => !post.draft && post.isoDate <= today())
 }
 
-/** Drafts are visible on Vercel previews and local builds, never in production. */
-export const draftsVisible = () => process.env.VERCEL_ENV !== "production"
+/**
+ * Drafts and future-dated posts are visible only on local dev builds, Vercel
+ * previews and Netlify deploy previews, never on a production build on either host.
+ */
+export const draftsVisible = () =>
+  process.env.NODE_ENV === "development" ||
+  process.env.VERCEL_ENV === "preview" ||
+  process.env.CONTEXT === "deploy-preview" ||
+  process.env.CONTEXT === "branch-deploy"
 
 /** Posts shown on the blog pages: published ones, plus drafts when previewing. */
 export function getVisiblePosts(): BlogPost[] {
