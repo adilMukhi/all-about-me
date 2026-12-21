@@ -43,16 +43,16 @@ export function LatestBlogPost() {
               </p>
             </div>
             <p className="mb-6 line-clamp-2">
-              Honoured to be named one of the Top 50 youth in Canada at The Future Is Now Awards, an inspiring night celebrating youth leadership and national impact.
+              {latestPost.excerpt}
             </p>
             <div className="flex gap-4">
               <Button asChild>
-                <Link href={`/experiences/${latestPost.slug}`} aria-label={`Read the full story: ${latestPost.title}`}>
+                <Link href={`/blog/${latestPost.slug}`} aria-label={`Read the full story: ${latestPost.title}`}>
                   Read the full story
                 </Link>
               </Button>
               <Button variant="outline" asChild>
-                <Link href="/experiences" className="flex items-center">
+                <Link href="/blog" className="flex items-center">
                   View All Posts
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
