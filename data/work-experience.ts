@@ -44,6 +44,7 @@ export const workExperiences: WorkExperience[] = [
       "600 volunteers and 6,800 volunteer hours in 2026",
       "Worked with 4 MPs and 1 Senator to connect youth with elected officials and advance education advocacy",
       "45+ events",
+      "$60,000+ in combined revenue across 2025 and 2026",
       "15 Med Student Advisors",
       "Over 250 participants in our 2025 research competition",
     ],

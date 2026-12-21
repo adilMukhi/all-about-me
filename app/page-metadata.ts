@@ -15,9 +15,9 @@ const defaultTwitter = {
 }
 
 export const homeMetadata: Metadata = {
-  title: { absolute: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate" },
+  title: { absolute: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate" },
   description:
-    "Public speaker, consultant, and youth advocate. Founder of Dr. Interested, a youth-led global community that has impacted 389,000+ youth in 129 countries.",
+    "Mississauga public speaker, spoken word poet and youth research advisor. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested.",
   alternates: {
     canonical: `${siteUrl}/`,
   },
@@ -383,7 +383,7 @@ export const researchPortfolioMetadata: Metadata = {
 }
 
 export const artSportsPortfolioMetadata: Metadata = {
-  title: "Art & Sports Portfolio",
+  title: "Creative & Sports Portfolio",
   description:
     "Adil Mukhi's art and sports: photography, design, tennis, and the Play-to-Heal movement linking sport and youth mental health.",
   alternates: {
@@ -392,26 +392,34 @@ export const artSportsPortfolioMetadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
-    title: "Art & Sports Portfolio",
+    title: "Creative & Sports Portfolio",
     description:
       "Creative works and athletic achievements by youth advocate Adil Mukhi, including published poetry and artistic projects.",
     url: `${siteUrl}/portfolio/art-sports`,
     images: [
-      { ...defaultOgImage, alt: "Adil Mukhi's Art & Sports Portfolio" },
+      { ...defaultOgImage, alt: "Adil Mukhi's Creative & Sports Portfolio" },
     ],
   },
   twitter: {
     ...defaultTwitter,
-    title: "Art & Sports Portfolio | Adil Mukhi",
+    title: "Creative & Sports Portfolio | Adil Mukhi",
     description: "Creative works and athletic achievements by youth advocate Adil Mukhi.",
   },
 }
 
 export const servicesMetadata: Metadata = {
-  title: "Services - Speaking & Consulting",
+  title: "Services - Public Speaking, Spoken Word & Research Advising",
   description:
-    "Book TEDx speaker Adil Mukhi for keynotes, workshops, panels, MC work, and youth engagement consulting, in the GTA or online.",
+    "Book TEDx speaker Adil Mukhi in Mississauga and the GTA: keynotes, workshops, spoken word openers, panels and youth research advising, in person or online.",
   keywords: [
+    "public speaker Mississauga",
+    "youth speaker GTA",
+    "TEDx speaker Mississauga",
+    "spoken word poet Mississauga",
+    "spoken word performer Toronto",
+    "youth research advisor",
+    "youth engagement in health research",
+    "youth keynote speaker Ontario",
     "Mississauga public speaker hire",
     "Mississauga youth public speaker",
     "Greater Toronto Area speaker",

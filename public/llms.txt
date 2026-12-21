@@ -9,14 +9,23 @@ Canonical site: https://adilmukhi.vercel.app
 - Across 2025 and 2026: 389,000+ youth impacted, 45+ events, 414 unique executives, 1,500 volunteers.
 - Spoken word poet, TEDx speaker (TEDxMcFarren Boulevard Youth), keynote speaker and youth advisor to SickKids, Children First Canada and the 5Rights Youth Council.
 - Over 3,000 volunteer hours logged.
+- Awards: Ontario Medal for Young Volunteers (2026), Top 20 Under 18 in Canada (Children First Canada, 2026), Rick Hansen Foundation Difference Maker (2026), PDSB Award of Distinction (2026), City of Mississauga Civic Award, Ontario Volunteer Service Awards, Canadian Choice Award for Dr. Interested (2026), Canadian Biology Olympiad silver (2026).
+
+## Hire Adil (Mississauga, the GTA and online)
+- Public speaking: keynotes, workshops, panels and MC work for schools, nonprofits, health organizations and conferences.
+- Spoken word: original poems to open walks, galas and events (Story Slam first place, Mississauga Library; opener for Walk So Kids Can Talk).
+- Youth research advising: youth advisor and knowledge mobilization on SickKids studies and CIHR grants; grant and terms of reference review.
+- Book: https://adilmukhi.vercel.app/services
+
+## For students
+- Adil started Dr. Interested in Grade 9 with a handful of classmates; the site documents how a student passion project grew into a youth led global community, with roles, numbers and lessons along the way.
 - Contact: adilm@drinterested.org
 
 ## Main pages
 - [Home](https://adilmukhi.vercel.app/)
 - [Background](https://adilmukhi.vercel.app/background)
 - [Services: speaking and consulting](https://adilmukhi.vercel.app/services)
-- [Blog](https://adilmukhi.vercel.app/blog)
-- [Art, Sports, and Spoken Word](https://adilmukhi.vercel.app/portfolio/art-sports)
+- [Creative & Sports: sports, spoken word and art](https://adilmukhi.vercel.app/portfolio/art-sports)
 - [Portfolio](https://adilmukhi.vercel.app/portfolio)
 - [Honors and awards](https://adilmukhi.vercel.app/honors)
 - [Media coverage](https://adilmukhi.vercel.app/media)
@@ -25,8 +34,6 @@ Canonical site: https://adilmukhi.vercel.app
 - [Experience](https://adilmukhi.vercel.app/experience)
 
 ## Feeds
-- [Blog RSS](https://adilmukhi.vercel.app/blog/rss.xml)
-- [Blog JSON Feed](https://adilmukhi.vercel.app/blog/feed.json)
 - [Sitemap](https://adilmukhi.vercel.app/sitemap.xml)
 
 ## Identifiers

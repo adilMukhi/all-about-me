@@ -57,9 +57,9 @@ export const navConfig: NavConfig = {
           description: "Software development projects",
         },
         {
-          title: "Art & Sports",
+          title: "Creative & Sports",
           href: "/portfolio/art-sports",
-          description: "Creative works and athletic achievements",
+          description: "Sports, spoken word and artwork",
         },
         {
           title: "Research",
@@ -68,14 +68,19 @@ export const navConfig: NavConfig = {
         },
       ],
     },
-    {
-      title: "Blog",
-      href: "/blog",
-      items: blogPostItems.map((post) => ({
-        title: post.title,
-        href: `/blog/${post.slug}`,
-        description: "Personal story and reflection",
-      })),
-    },
+    // The Blog link shows only once at least one post is published
+    ...(blogPostItems.length > 0
+      ? [
+        {
+          title: "Blog",
+          href: "/blog",
+          items: blogPostItems.map((post) => ({
+            title: post.title,
+            href: `/blog/${post.slug}`,
+            description: "Personal story and reflection",
+          })),
+        }
+        ]
+      : []),
   ],
 }

@@ -54,7 +54,7 @@ const List = ({ items }: { items: string[] }) => (
   </ul>
 )
 
-/** Spoken word, stage and writing highlights, shown on the Art & Sports portfolio. The poem itself is shown only as the handwritten page. */
+/** Spoken word, stage and writing highlights, shown on the Creative & Sports portfolio. The poem itself is shown only as the handwritten page. */
 export function SpokenWordSection() {
   return (
     <section id="spoken-word" aria-labelledby="spoken-word-heading" className="mt-20 scroll-mt-24">

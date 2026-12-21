@@ -61,6 +61,15 @@ const personKeywords = [
   "education",
   "social impact",
   "service consulting",
+  "spoken word poetry",
+  "spoken word poet Mississauga",
+  "youth research advisor",
+  "youth engagement in health research",
+  "knowledge mobilization",
+  "patient and youth partnership in research",
+  "starting a youth nonprofit",
+  "passion projects for students",
+  "Ontario Medal for Young Volunteers",
 ]
 
 const getValidUrl = (url: string): URL => {
@@ -86,12 +95,18 @@ const fredoka = Fredoka({
 
 export const metadata: Metadata = {
   title: {
-    default: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
+    default: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
     template: "%s | Adil Mukhi",
   },
   description:
-    "Public speaker, consultant, and youth advocate. Founder of Dr. Interested, a youth-led global community that has impacted 389,000+ youth in 129 countries.",
+    "Mississauga public speaker, spoken word poet and youth research advisor. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested.",
   keywords: [
+    "public speaker Mississauga",
+    "spoken word poet Mississauga",
+    "youth research advisor",
+    "Ontario Medal for Young Volunteers",
+    "how to start a passion project",
+    "youth nonprofit founder Canada",
     "Adil Mukhi",
     "youth advocate",
     "public speaker",
@@ -320,7 +335,10 @@ export default function RootLayout({
                 },
               ],
               award: [
-                "Ontario Medal for Young Volunteers (Province of Ontario, 2025)",
+                "Ontario Medal for Young Volunteers (Province of Ontario, 2026)",
+                "Rick Hansen Foundation Difference Maker (2026)",
+                "Canadian Biology Olympiad, Silver (2026)",
+                "Story Slam, First Place (Mississauga Library)",
                 "Top 20 Under 18 in Canada (Children First Canada, 2026)",
                 "Canadian Choice Award, Non-Profit Organizations, Mississauga (Dr. Interested, 2026)",
                 "Ontario Volunteer Service Award (x3, Province of Ontario, 2025 and 2026)",

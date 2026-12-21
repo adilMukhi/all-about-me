@@ -12,7 +12,7 @@ tags:
   - health
   - training
 type: reflection
-draft: false
+draft: true
 images:
   - /blog/er-training (1).JPG
   - /blog/er-training (2).JPG

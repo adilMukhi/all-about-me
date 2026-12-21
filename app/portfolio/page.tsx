@@ -29,8 +29,8 @@ export default function PortfolioPage() {
       color: "from-purple-500 to-pink-500",
     },
     {
-      title: "Art & Sports",
-      description: "Creative works and athletic achievements",
+      title: "Creative & Sports",
+      description: "Sports, spoken word and artwork",
       icon: Palette,
       image: "/portfolio/art-sports.jpg",
       href: "/portfolio/art-sports",

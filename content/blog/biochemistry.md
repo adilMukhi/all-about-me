@@ -16,7 +16,7 @@ tags:
   - university
   - science
 type: reflection
-draft: false
+draft: true
 images:
   - /blog/biochem (3).JPG
   - /blog/biochem (2).JPG

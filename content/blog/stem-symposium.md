@@ -12,7 +12,7 @@ tags:
   - school
   - science
 type: reflection
-draft: false
+draft: true
 images:
   - /blog/stem-symposiumOne.jpg
   - /blog/stem-symposiumTwo.jpg

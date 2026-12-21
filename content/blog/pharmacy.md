@@ -17,7 +17,7 @@ tags:
   - university
   - health
 type: reflection
-draft: false
+draft: true
 images:
   - /blog/pharm (4).JPG
   - /blog/pharm (3).JPG

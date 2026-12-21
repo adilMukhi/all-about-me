@@ -30,6 +30,23 @@ const InstagramEmbedScript = () => {
   return null
 }
 
+const TikTokEmbedScript = () => {
+  useEffect(() => {
+    const script = document.createElement("script")
+    script.src = "https://www.tiktok.com/embed.js"
+    script.async = true
+    document.body.appendChild(script)
+
+    return () => {
+      if (document.body.contains(script)) {
+        document.body.removeChild(script)
+      }
+    }
+  }, [])
+
+  return null
+}
+
 const SpeakingEngagementsHero = () => (
   <section className="py-16 bg-gradient-to-b from-primary/10 to-background">
     <div className="container">
@@ -971,6 +988,34 @@ const ServicesStructuredData = () => {
       },
       {
         "@type": "Service",
+        "@id": `${siteUrl}/services#service-spoken-word`,
+        name: "Spoken Word Performance",
+        serviceType: ["Spoken Word Poet", "Spoken Word Performer", "Event Opener"],
+        provider: { "@id": `${siteUrl}/#person` },
+        areaServed: [
+          { "@type": "City", name: "Mississauga" },
+          { "@type": "City", name: "Toronto" },
+          { "@type": "AdministrativeArea", name: "Greater Toronto Area" },
+          { "@type": "Place", name: "Worldwide (Virtual)" },
+        ],
+        description:
+          "Original spoken word poems to open walks, galas, conferences and school events in Mississauga and the GTA, written around the event's cause. Story Slam first place at the Mississauga Library.",
+      },
+      {
+        "@type": "Service",
+        "@id": `${siteUrl}/services#service-research-advising`,
+        name: "Youth Research Advising",
+        serviceType: ["Youth Research Advisor", "Youth Engagement in Research", "Knowledge Mobilization"],
+        provider: { "@id": `${siteUrl}/#person` },
+        areaServed: [
+          { "@type": "Country", name: "Canada" },
+          { "@type": "Place", name: "Worldwide (Virtual)" },
+        ],
+        description:
+          "Youth advisor on health research: co-designing studies, reviewing grant applications and terms of reference, and knowledge mobilization, with experience on SickKids studies and CIHR grants.",
+      },
+      {
+        "@type": "Service",
         "@id": `${siteUrl}/services#service-consulting`,
         name: "Youth Advocacy & Consulting",
         serviceType: [
@@ -1377,14 +1422,29 @@ const WatchMeSpeak = () => (
         {/* TikTok */}
         <div className="flex flex-col items-center">
           <div className="w-full aspect-[9/16] max-w-[315px] overflow-hidden rounded-lg">
-            {/* TikTok's own player supports muted autoplay, which the blockquote embed does not */}
-            <iframe
-              className="w-full h-full rounded-lg"
-              src="https://www.tiktok.com/player/v1/7564888481281920263?autoplay=1&muted=1&loop=1&music_info=1&description=1&rel=0"
-              title="Adil Mukhi on TikTok"
-              allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-              allowFullScreen
-            ></iframe>
+            <blockquote
+              className="tiktok-embed"
+              cite="https://www.tiktok.com/@adilm.0/video/7564888481281920263"
+              data-video-id="7564888481281920263"
+              style={{
+                maxWidth: "315px",
+                minWidth: "315px",
+                margin: "0 auto",
+                height: "100%",
+                overflow: "hidden",
+              }}
+            >
+              <section>
+                <a
+                  target="_blank"
+                  title="@adilm.0"
+                  href="https://www.tiktok.com/@adilm.0?refer=embed"
+                  rel="noopener noreferrer"
+                >
+                  @adilm.0
+                </a>
+              </section>
+            </blockquote>
           </div>
         </div>
       </div>
@@ -1396,6 +1456,7 @@ export default function ClientServicesPage() {
   return (
     <main className="min-h-screen bg-background page-transition">
       <InstagramEmbedScript />
+      <TikTokEmbedScript />
       <Header />
       <ServicesStructuredData />
       <AnimatedSection>

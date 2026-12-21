@@ -7,16 +7,9 @@ import { getPublishedPosts } from "@/lib/blog"
 
 export function LatestBlogPost() {
   const blogPosts = getPublishedPosts()
-  const latestPost =
-    blogPosts.length > 0
-      ? blogPosts[0]
-      : {
-          title: "My Journey in Medical Research",
-          subtitle: "Exploring the intersection of technology and healthcare",
-          date: "March 8, 2025",
-          image: "/blog/medical-research.jpg",
-          slug: "journey-in-medical-research",
-        }
+  // Nothing to show until a post is published
+  if (blogPosts.length === 0) return null
+  const latestPost = blogPosts[0]
 
   return (
     <section className="container py-8">

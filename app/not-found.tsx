@@ -33,9 +33,9 @@ export default function NotFound() {
           </Button>
 
           <Button asChild variant="outline" size="lg" className="flex items-center gap-2">
-            <Link href="/blog">
+            <Link href="/portfolio">
               <ArrowLeft className="h-4 w-4" />
-              Read the Blog
+              See my portfolio
             </Link>
           </Button>
         </div>

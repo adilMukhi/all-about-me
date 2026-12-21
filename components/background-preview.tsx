@@ -113,7 +113,7 @@ export default function BackgroundPreview() {
           </Button>
 
           <Button variant="secondary" asChild className="button-hover-effect relative overflow-hidden group">
-            <Link href="/portfolio/art-sports">👥 Art & Sports Portfolio</Link>
+            <Link href="/portfolio/art-sports">👥 Creative & Sports Portfolio</Link>
           </Button>
 
           <Button variant="secondary" asChild className="button-hover-effect relative overflow-hidden group">

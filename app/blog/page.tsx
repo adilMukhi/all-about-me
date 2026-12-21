@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
 import { blogMetadata } from "../page-metadata"
 import Header from "@/components/header"
 import PageLayout from "@/components/page-layout"
@@ -10,6 +11,8 @@ export const metadata: Metadata = blogMetadata
 
 export default function BlogPage() {
   const posts = getVisiblePosts()
+  // The blog stays hidden on the live site until a post is published
+  if (posts.length === 0) notFound()
   const published = posts.filter((p) => !p.draft)
 
   const structuredData = {
