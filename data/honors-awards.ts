@@ -175,7 +175,7 @@ export const honorsAwards: Award[] = [
     issuer: "Canadian Biology Olympiad Committee",
     year: "2026",
     description:
-      "Awarded the Silver Medal in the 2026 Canadian Biology Olympiad (CBO). Improved on last year's Bronze result; coached/mentored by Ms. Virdi.",
+      "Awarded the Silver Medal in the 2026 Canadian Biology Olympiad (CBO). Improved on last year's Bronze result.",
     image: "/certificates/cbo-silver.png",
     skills: ["Biology", "Competition Excellence", "Analytical Reasoning", "Experimental Design"],
     link: "https://www.canadianbiologyolympiad.ca/CBO2026_Results-levels.pdf",
