@@ -318,7 +318,16 @@ export default function RootLayout({
                 },
               },
               hasOccupation: [
-                { "@type": "Occupation", name: "Public Speaker", occupationLocation: { "@type": "City", name: "Mississauga" } },
+                {
+                  "@type": "Occupation",
+                  name: "Public Speaker",
+                  occupationLocation: [
+                    { "@type": "City", name: "Mississauga" },
+                    { "@type": "AdministrativeArea", name: "Greater Toronto Area" },
+                  ],
+                },
+                { "@type": "Occupation", name: "Spoken Word Poet", occupationLocation: { "@type": "City", name: "Mississauga" } },
+                { "@type": "Occupation", name: "Youth Research Advisor" },
                 { "@type": "Occupation", name: "Youth Advocate" },
                 { "@type": "Occupation", name: "Consultant" },
               ],
