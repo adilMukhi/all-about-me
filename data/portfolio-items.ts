@@ -870,7 +870,7 @@ export const codingProjects: CodingProject[] = [
   {
     title: "Dr. Interested Website",
     description:
-      "A website for the Dr. Interested club, featuring webinar schedules, research proposal competitions, and resources for aspiring medical professionals.",
+      "The website for Dr. Interested, featuring webinar schedules, research proposal competitions, and resources for aspiring medical professionals. Over 1,000,000 views across its sites in 2026 (1,066,000 per the 2026 Annual Impact Report).",
     image: "/portfolio/coding/drinterested-2026.png",
     tags: ["Next.js", "React", "Tailwind CSS"],
     demoLink: "https://www.drinterested.org/",

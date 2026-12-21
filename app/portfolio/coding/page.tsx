@@ -45,6 +45,18 @@ export default function CodingPortfolioPage() {
               A showcase of my software development projects, web applications, and coding experiments.
             </p>
 
+            <div className="mb-8 inline-flex flex-col rounded-lg border border-primary/20 bg-white/60 px-5 py-4 dark:bg-card">
+              <span
+                className="text-3xl font-bold text-primary"
+                style={{ fontFamily: "'Sour Gummy', var(--font-fredoka), Fredoka, 'Trebuchet MS', system-ui, sans-serif" }}
+              >
+                1,066,000
+              </span>
+              <span className="text-sm text-muted-foreground">
+                views across the Dr. Interested websites in 2026, source: Dr. Interested 2026 Annual Impact Report
+              </span>
+            </div>
+
             <div className="flex flex-wrap gap-4 mb-16">
               <Button asChild variant="outline" size="lg">
                 <a href="https://github.com/adilMukhi" target="_blank" rel="noopener noreferrer">
