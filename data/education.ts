@@ -46,9 +46,9 @@ export const educationData: Education[] = [
       "Distinctions (highest grade in my cohort) in 8 of 16 Grade 9 and 10 courses",
       "99% in 3U Biology and 4U Chemistry",
       "Grade 11 distinctions in IB HL Biology, IB SL Chemistry and IB HL Psychology",
-      "Languages: English, Gujarati, and French at the IB level (IB French SL)",
+      "Languages: English and French at the IB level (IB French SL)",
       "Over 3,000 volunteer hours logged (3,046 as of September 2026)",
-      "ACT 33 in one sitting: Math 34, Science 36, English 30, Reading 35, Writing 8",
+      "ACT 33 in one sitting: Math 34, Science 36, English 30, Reading 35",
     ],
   },
   {
