@@ -186,6 +186,20 @@
   font-weight: 700;
 }
 
+/* Links inside blog posts, so cross links to other posts read as links */
+.prose a {
+  color: hsl(var(--primary));
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+  transition: opacity 0.15s ease;
+}
+
+.prose a:hover {
+  opacity: 0.75;
+}
+
 .prose h3 {
   font-family: var(--font-fredoka), "Fredoka", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
   font-style: normal;
