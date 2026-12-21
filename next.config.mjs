@@ -31,6 +31,7 @@ const nextConfig = {
     webpackBuildWorker: true,
     parallelServerBuildTraces: true,
     parallelServerCompiles: true,
+    agentUpgrade: "security",
   },
   reactStrictMode: true,
   poweredByHeader: false,

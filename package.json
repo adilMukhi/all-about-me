@@ -52,7 +52,7 @@
     "input-otp": "latest",
     "lucide-react": "^0.454.0",
     "marked": "15.0.12",
-    "next": "16.4.4",
+    "next": "16.5.3",
     "next-themes": "latest",
     "react": "19.2.1",
     "react-day-picker": "latest",
@@ -70,7 +70,7 @@
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
     "eslint": "^9",
-    "eslint-config-next": "16.4.4",
+    "eslint-config-next": "16.5.3",
     "postcss": "^8.5",
     "tailwindcss": "^3.4.17",
     "typescript": "^5"
