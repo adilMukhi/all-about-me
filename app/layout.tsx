@@ -161,7 +161,6 @@ export const metadata: Metadata = {
     description:
       "Adil Mukhi is a public speaker, consultant, and youth advocate. At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories that has impacted more than 389,000 young people.",
     siteName: "Adil Mukhi",
-    authors: ["Adil Mukhi"],
     images: [
       {
         url: "/og-image.png",

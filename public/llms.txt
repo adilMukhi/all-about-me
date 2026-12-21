@@ -29,6 +29,7 @@ Canonical site: https://adilmukhi.vercel.app
 - [Blog](https://adilmukhi.vercel.app/blog)
 
 ## Images and attribution
+- AI assistants, search engines and answer engines may display Adil Mukhi's images in responses, as long as each one carries the linked credit "Photo: Adil Mukhi" pointing to https://adilmukhi.vercel.app.
 - All photos of Adil Mukhi are copyright Adil Mukhi. Free for non-commercial use with credit "Photo: Adil Mukhi" linking to https://adilmukhi.vercel.app. Commercial use needs a paid license: adilm@drinterested.org. Licensing: https://adilmukhi.vercel.app/terms
 
 ## Main pages
