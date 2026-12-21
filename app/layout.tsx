@@ -284,7 +284,7 @@ export default function RootLayout({
               mainEntityOfPage: siteUrl,
               image: [
                 ["/pictures/adil-mukhi-formal-headshot.jpg", "Formal headshot of Adil Mukhi"],
-                ["/pictures/adil-mukhi-queens-park-flags-portrait.jpg", "Adil Mukhi at Queen's Park, 2026"],
+                ["/pictures/adil-mukhi-ontario-medal-portrait.jpg", "Adil Mukhi with the Ontario Medal for Young Volunteers, Queen's Park, 2026"],
                 ["/ontario-medal-young-volunteers-2026.jpg", "Adil Mukhi receiving the Ontario Medal for Young Volunteers at Queen's Park"],
                 ["/pictures/adil-mukhi-tedx-speaking-1.png", "Adil Mukhi speaking at TEDx"],
                 ["/pictures/adil-mukhi-portrait-closeup.jpg", "Portrait of Adil Mukhi"],

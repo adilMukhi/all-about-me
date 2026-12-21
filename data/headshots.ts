@@ -14,12 +14,6 @@ export const headshots: Shot[] = [
     orientation: "portrait",
   },
   {
-    src: "/pictures/adil-mukhi-queens-park-flags-portrait.jpg",
-    alt: "Adil Mukhi in a suit in front of the Canadian and Ontario flags",
-    caption: "Formal portrait at Queen's Park (2026)",
-    orientation: "portrait",
-  },
-  {
     src: "/pictures/adil-mukhi-formal-headshot.jpg",
     alt: "Formal headshot of Adil Mukhi",
     caption: "Formal headshot — preferred for bylines and author photos",
