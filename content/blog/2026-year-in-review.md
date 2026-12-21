@@ -5,7 +5,7 @@ date: '2026-12-20'
 updated: '2026-12-20'
 eventDate: '2026-12-20'
 image: "/pictures/MedExplore (2).JPG"
-excerpt: "Named Top 20 Under 18 in Canada, the Ontario Medal for Young Volunteers, and goodie bags at 2 AM. My 2026 month by month, and a thank you."
+excerpt: "Top 20 Under 18 in Canada, the Ontario Medal for Young Volunteers and goodie bags at 2 AM: my 2026 month by month, and a thank you."
 tags: ["dr-interested", "advocacy"]
 type: reflection
 draft: false
