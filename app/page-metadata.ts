@@ -15,18 +15,18 @@ const defaultTwitter = {
 }
 
 export const homeMetadata: Metadata = {
-  title: { absolute: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate" },
+  title: { absolute: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate" },
   description:
-    "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
+    "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested. Book a free 15 minute call.",
   alternates: {
     canonical: `${siteUrl}/`,
   },
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
-    title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
+    title: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
     description:
-      "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
+      "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested. Book a free 15 minute call.",
     url: `${siteUrl}/`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi, public speaker, consultant and youth advocate" },
@@ -34,9 +34,9 @@ export const homeMetadata: Metadata = {
   },
   twitter: {
     ...defaultTwitter,
-    title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
+    title: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
     description:
-      "Adil Mukhi: Mississauga public speaker, spoken word poet and youth research advisor, Ontario Medal for Young Volunteers recipient and Dr. Interested founder.",
+      "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested. Book a free 15 minute call.",
   },
 }
 

@@ -95,11 +95,11 @@ const fredoka = Fredoka({
 
 export const metadata: Metadata = {
   title: {
-    default: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
+    default: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
     template: "%s | Adil Mukhi",
   },
   description:
-    "Mississauga public speaker, spoken word poet and youth research advisor. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested.",
+    "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. Ontario Medal for Young Volunteers recipient and founder of Dr. Interested.",
   keywords: [
     "public speaker Mississauga",
     "spoken word poet Mississauga",
@@ -145,6 +145,7 @@ export const metadata: Metadata = {
   creator: "Adil Mukhi",
   publisher: "Adil Mukhi",
   applicationName: "Adil Mukhi",
+  appleWebApp: { title: "Adil Mukhi" },
   metadataBase: getValidUrl(siteUrl),
   alternates: {
     // No site-wide canonical: every page sets its own absolute canonical so it
@@ -218,7 +219,7 @@ export default function RootLayout({
               "@id": `${siteUrl}/#website`,
               url: siteUrl,
               name: "Adil Mukhi",
-              alternateName: ["Adil Mukhi Personal Website", ...siteAliases],
+              alternateName: ["Adil Mukhi Personal Website", "Adil Mukhi Public Speaker, Consultant and Youth Advocate"],
               inLanguage: "en-CA",
               publisher: {
                 "@id": `${siteUrl}/#person`,
