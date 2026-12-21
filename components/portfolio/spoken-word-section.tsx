@@ -21,7 +21,6 @@ const stage = [
 const writing = [
   "Published poet in the Polar Expressions youth anthologies",
   "1st place, Global Youth Scholars essay",
-  "1st place, Branch Remembrance Day essay literary contest (November 2025)",
   "3rd place, Biopage Storytelling",
   "3rd place, Dites-le en vid\u00E9o (Canadian Parents for French)",
   "Honourable mention, Righting History Literary Contest",

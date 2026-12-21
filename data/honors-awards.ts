@@ -343,14 +343,4 @@ export const honorsAwards: Award[] = [
     link: "",
     group: "nomination",
   },
-  {
-    title: "International Children's Peace Prize, Top 30 nominee",
-    issuer: "KidsRights",
-    year: "2025",
-    description: "Named a Top 30 nominee for the 2025 International Children's Peace Prize.",
-    image: "",
-    skills: ["Child Advocacy", "Youth Leadership"],
-    link: "",
-    group: "nomination",
-  },
 ]
