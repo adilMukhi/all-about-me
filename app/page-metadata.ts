@@ -24,7 +24,7 @@ export const homeMetadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
-    title: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
+    title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
     description:
       "Adil Mukhi is a public speaker, consultant, and youth advocate. At 13 he started Dr. Interested, a youth-led global community of 2,200 members across 129 countries and territories that has impacted more than 389,000 young people.",
     url: `${siteUrl}/`,
@@ -34,7 +34,7 @@ export const homeMetadata: Metadata = {
   },
   twitter: {
     ...defaultTwitter,
-    title: "Adil Mukhi | Public Speaker, Consultant & Youth Advocate",
+    title: "Adil Mukhi | Mississauga Public Speaker, Spoken Word Poet & Youth Advocate",
     description:
       "Public speaker, consultant, and youth advocate. Founder of Dr. Interested, a youth-led global community that has impacted 389,000+ youth in 129 countries.",
   },
@@ -93,12 +93,20 @@ export const portfolioMetadata: Metadata = {
 }
 
 export const blogMetadata: Metadata = {
-  title: "Blog",
+  title: "Blog: Student How-To Guides and Stories",
   description:
-    "Read stories and updates from Adil Mukhi across youth advocacy, healthcare research, community leadership, and public speaking.",
+    "Student guides from Adil Mukhi: start a passion project or nonprofit, find research in high school, join a youth council, and write spoken word.",
   keywords: [
     "Adil Mukhi news",
     "Adil Mukhi blog",
+    "how to start a passion project in high school",
+    "how to start a nonprofit as a teen in Canada",
+    "research experience in high school",
+    "40 volunteer hours Ontario",
+    "youth advisory council Canada",
+    "how to write spoken word poetry",
+    "how to start a school club",
+    "Ontario Medal for Young Volunteers",
     "news updates",
     "youth advocacy",
     "research experience",
@@ -236,16 +244,26 @@ export const volunteerIndexMetadata: Metadata = {
 export const honorsIndexMetadata: Metadata = {
   title: "Honors & Awards",
   description:
-    "Adil Mukhi's honors and awards, including national recognition, academic distinctions, and community awards.",
+    "Adil Mukhi's honours and awards, including the Ontario Medal for Young Volunteers, Rick Hansen Difference Maker, Canadian Biology Olympiad silver and Mississauga Civic Award.",
+  keywords: [
+    "Adil Mukhi awards",
+    "Adil Mukhi Ontario Medal",
+    "Ontario Medal for Young Volunteers",
+    "Rick Hansen Difference Maker",
+    "Future is NOW Top 20 Under 18",
+    "Ontario Volunteer Service Award",
+    "City of Mississauga Civic Award",
+    "Canadian Biology Olympiad",
+  ],
   alternates: {
     canonical: `${siteUrl}/honors`,
   },
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
-    title: "Honors & Awards",
+    title: "Honors & Awards | Adil Mukhi, Ontario Medal for Young Volunteers",
     description:
-      "Adil Mukhi's academic distinctions, national awards, and community recognition.",
+      "Adil Mukhi's honours, from the Ontario Medal for Young Volunteers to national science and community awards.",
     url: `${siteUrl}/honors`,
     images: [{ ...defaultOgImage, alt: "Adil Mukhi Honors and Awards" }],
   },
@@ -284,7 +302,7 @@ export const testimonialsIndexMetadata: Metadata = {
 export const mediaIndexMetadata: Metadata = {
   title: "Media Coverage",
   description:
-    "Media coverage featuring interviews, articles, and spotlights on Adil Mukhi's work.",
+    "Adil Mukhi in the news: OMNI, CBC Radio, the United Nations Human Rights Office and youth podcasts on his advocacy, Dr. Interested and the Ontario Medal.",
   alternates: {
     canonical: `${siteUrl}/media`,
   },
