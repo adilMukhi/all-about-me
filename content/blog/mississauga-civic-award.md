@@ -33,7 +33,7 @@ Those numbers are real, and I am proud of them. But they all trace back to a few
 
 On July 7, 2026, the City of Mississauga presented Civic Awards for youth community and civic engagement. I received one, alongside six other Dr. Interested members.
 
-It was my second Civic Award. The first, in June 2025, was a Civic Award of Recognition for Youth Community and Civic Engagement. This one was different, and the difference is the whole point of this post.
+It was my second Civic Award. The first, in November 2025, was a Civic Award of Recognition for Youth Community and Civic Engagement. This one was different, and the difference is the whole point of this post.
 
 Receiving an award alone is lovely. Receiving one with your team is something else. I knew what each person beside me had done to earn it: the events they ran, the late messages they answered, the hours nobody saw. Standing in that room with them made the distance we have travelled feel real.
 

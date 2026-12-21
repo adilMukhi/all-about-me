@@ -56,7 +56,7 @@ export const workExperiences: WorkExperience[] = [
       {
         role: "Explore3 Program Club Lead",
         period: "2025–Present",
-        description: "Co-leading with HIEH, YLA, and LibSci to make a Case Competition at TMU's Ted Rogers School of Management.",
+        description: "Co-leading with HIEH, YLA, and LibSci on the Explore3 Case Competition, first held at the University of Toronto Mississauga in November 2025.",
       },
     ],
   },
@@ -65,10 +65,9 @@ export const workExperiences: WorkExperience[] = [
     company: "Results Canada",
     period: "Sep 2023 to Present",
     description: "Led campaigns to raise awareness on global poverty and youth engagement. Received the Outstanding Youth Award.",
-    longDescription: "Led a group of 49 members nationwide, raising awareness on global poverty and youth engagement. Served as a Panel Speaker for the Results Action Kickoff in May 2025 and delivered a November 2025 Action Kickoff talk on how to publish LTEs. Awarded the Outstanding Youth Award (one of two nationally). Featured in World Youth Skills Day in both 2024 and 2025, with 12+ LTEs published and 200+ hours of advocacy contributed.",
+    longDescription: "Led a group of 49 members nationwide, raising awareness on global poverty and youth engagement. Served as a Panel Speaker for the Results Action Kickoff in May 2025 and delivered a November 2025 Action Kickoff talk on how to publish LTEs. Awarded the Outstanding Youth Award (one of two nationally). Featured in World Youth Skills Day in both 2024 and 2025, with 11 letters to the editor and 2 op eds published and 200+ hours of advocacy contributed.",
     stats: [
       "Led a group of 49 members nationwide",
-      "12+ LTEs published",
       "Contributed 200+ hours",
       "Panel Speaker – Results Action Kickoff May 2025",
       "Speaker – November 2025 Action Kickoff (How to Publish LTEs)",
@@ -220,7 +219,7 @@ export const workExperiences: WorkExperience[] = [
   {
     title: "Youth Council Member",
     company: "Eco Brothers Youth Council",
-    period: "2024 to Present",
+    period: "2025 to Present",
     description: "Contributed to local environmental advocacy and youth initiatives, including a 20 hour review of the sustainability children's book Building a Better Future: Luna's Journey Through Sustainability (Aug 2025).",
     image: "/ecobrothers.png",
     skills: ["Environmental Advocacy", "Leadership", "Event Planning"],
@@ -345,12 +344,12 @@ export const workExperiences: WorkExperience[] = [
   {
     title: "Chair, Dress Loud Day 2026 Committee",
     company: "VOICE for Deaf and Hard of Hearing Children",
-    period: "Dec 2025–Present",
+    period: "Nov 2025–Present",
     description: "Working with VOICE to support Deaf and hard of hearing children through advocacy and youth-focused initiatives.",
-    longDescription: "Since December 2025, I have supported VOICE for Deaf and Hard of Hearing Children through community initiatives and youth engagement. In February 2026, I took on a leadership role as Chair of the Dress Loud Day 2026 committee, leading 35 volunteers and outreach to the TCDSB and HDSB ahead of the May 13 event, helping coordinate planning, collaboration, and outreach.",
+    longDescription: "Since November 2025, I have supported VOICE for Deaf and Hard of Hearing Children through community initiatives and youth engagement. In March 2026, I took on a leadership role as Chair of the Dress Loud Day 2026 committee, leading 35 volunteers and outreach to the TCDSB and HDSB ahead of the May 13 event, helping coordinate planning, collaboration, and outreach.",
     stats: [
-      "Started with VOICE in Dec 2025",
-      "Named Committee Chair in Feb 2026",
+      "Started with VOICE in Nov 2025",
+      "Named Committee Chair in Mar 2026",
       "Chaired Dress Loud Day 2026: 35 volunteers, outreach to TCDSB and HDSB, event on May 13"
     ],
     image: "/voice-logo-2023-large.png",
@@ -360,7 +359,7 @@ export const workExperiences: WorkExperience[] = [
     progression: [
       {
         role: "Volunteer",
-        period: "Dec 2025–Jan 2026",
+        period: "Nov 2025–Feb 2026",
         description: "Supported VOICE initiatives and youth-centered community engagement activities."
       }
     ]
@@ -383,7 +382,7 @@ export const workExperiences: WorkExperience[] = [
         description: "Led 40 campers and 5 staff, overseeing program delivery, safety, and engagement across 8 weeks of camp.",
       },
       {
-        role: "Summer Camp Counselor",
+        role: "Camp Leader",
         period: "Summer 2024",
         description: "Assisted with daily activities, supporting engagement and learning for 40 campers.",
       },

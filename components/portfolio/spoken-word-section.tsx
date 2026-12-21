@@ -19,19 +19,19 @@ const stage = [
 ]
 
 const writing = [
-  "Published poet in the Polar Expressions Youth Poetry Anthologies",
+  "Published poet in the Polar Expressions youth anthologies",
   "1st place, Global Youth Scholars essay",
   "1st place, Branch Remembrance Day essay literary contest (November 2025)",
   "3rd place, Biopage Storytelling",
   "3rd place, Dites-le en vid\u00E9o (Canadian Parents for French)",
-  "Honourable mention, GLOCAL Civic Essay Contest",
   "Honourable mention, Righting History Literary Contest",
   "Honourable mention, Journalism Olympiad",
 ]
 
 const art = [
   "Human Nature Projects, \u201CThrough the Eyes of the Earth\u201D art competition",
-  "Toronto Climate Week newsletter, \u201CFeeling Creative?\u201D feature",
+  "Toronto Climate Week newsletter feature (February 2026)",
+  "Feeling Creative feature on my environmental art (February 2026)",
   "See Different belonging sticker contest, honourable mention",
 ]
 

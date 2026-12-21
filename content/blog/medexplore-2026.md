@@ -23,7 +23,7 @@ If you have ever organized anything, you know this moment. The speakers are conf
 
 ## What MedExplore is, and why we built it
 
-MedExplore, short for MedExplore, is a health careers conference run by [Dr. Interested](/blog/why-i-started-dr-interested), the youth led organization I founded to help students explore careers in healthcare and meet the people who shape their communities. On August 16, 2026, we brought it to the University of Toronto Mississauga.
+MedExplore is a health careers conference run by [Dr. Interested](/blog/why-i-started-dr-interested), the youth led organization I founded to help students explore careers in healthcare and meet the people who shape their communities. On August 16, 2026, we brought it to the University of Toronto Mississauga.
 
 The idea is simple. Many students want to work in health, but very few get to talk with someone actually doing it, or with the elected officials who make decisions about health and education. MedExplore puts all of them in one room for a day.
 

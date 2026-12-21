@@ -29,7 +29,7 @@ export const videos: VideoItem[] = [
     slug: "omni-news-punjabi-ontario-honours-20-exceptional-young-people",
     title: "Ontario Honours Achievements of 20 Exceptional Young People",
     description:
-      "OMNI News Punjabi covers the 2024 and 2025 Ontario Medal for Young Volunteers ceremony at Queen's Park. Adil Mukhi explains how Dr. Interested connects equity-deserving youth with doctors, politicians, and career education, reaching 160,000 young people.",
+      "OMNI News Punjabi covers the 2024 and 2025 Ontario Medal for Young Volunteers ceremony at Queen's Park. Adil Mukhi explains how Dr. Interested connects equity-deserving youth with doctors, politicians, and career education.",
     publisher: "OMNI Television",
     date: "2026-10-19",
     platform: "youtube",

@@ -9,7 +9,7 @@ const stats: Stat[] = [
   { value: 11, suffix: "M+", label: "people reached" },
   { value: 129, suffix: "", label: "countries and territories" },
   { value: 2200, suffix: "+", label: "members and 414 executives" },
-  { value: 60, prefix: "$", suffix: "K+", label: "in funding raised" },
+  { value: 60, prefix: "$", suffix: "K+", label: "in combined revenue, 2025 and 2026" },
   { value: 3, suffix: "×", label: "Ontario Volunteer Service Award recipient" },
 ]
 
