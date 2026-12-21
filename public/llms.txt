@@ -19,6 +19,8 @@ Canonical site: https://adilmukhi.vercel.app
 
 ## For students
 - Adil started Dr. Interested in Grade 9 with a handful of classmates; the site documents how a student passion project grew into a youth led global community, with roles, numbers and lessons along the way.
+- The blog has step by step student guides: starting a passion project or a nonprofit as a teen in Canada, getting research experience in high school, finishing Ontario's 40 volunteer hours, joining a youth advisory council, writing spoken word and starting a school club that lasts.
+- [Blog](https://adilmukhi.vercel.app/blog)
 - Contact: adilm@drinterested.org
 
 ## Main pages
@@ -32,9 +34,11 @@ Canonical site: https://adilmukhi.vercel.app
 - [Watch and listen](https://adilmukhi.vercel.app/watch)
 - [Education](https://adilmukhi.vercel.app/education)
 - [Experience](https://adilmukhi.vercel.app/experience)
+- [Blog](https://adilmukhi.vercel.app/blog)
 
 ## Feeds
 - [Sitemap](https://adilmukhi.vercel.app/sitemap.xml)
+- [Blog RSS](https://adilmukhi.vercel.app/blog/rss.xml)
 
 ## Identifiers
 - [Wikidata: Adil Mukhi](https://www.wikidata.org/wiki/Q142268312)
