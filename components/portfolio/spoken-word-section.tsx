@@ -35,13 +35,6 @@ const art = [
   "See Different belonging sticker contest, honourable mention",
 ]
 
-const music = [
-  "Royal Conservatory of Music piano, level 8 repertoire",
-  "Royal Conservatory of Music piano, level 5",
-  "Royal Conservatory of Music theory, level 8",
-  "Royal Conservatory of Music violin, level 2",
-]
-
 const List = ({ items }: { items: string[] }) => (
   <ul className="list-disc space-y-2 pl-5">
     {items.map((i) => (
@@ -110,7 +103,7 @@ export function SpokenWordSection() {
         ))}
       </div>
 
-      <div className="grid gap-10 md:grid-cols-3">
+      <div className="grid gap-10 md:grid-cols-2">
         <Reveal>
           <h3 className="mb-4 text-2xl font-bold">Writing</h3>
           <List items={writing} />
@@ -119,10 +112,6 @@ export function SpokenWordSection() {
           <h3 className="mb-4 text-2xl font-bold">Environmental art</h3>
           <List items={art} />
           <Image src="/SeeDifferentHonorableMention.png" alt="See Different belonging sticker contest honourable mention" width={320} height={320} className="mt-4 rounded-lg" />
-        </Reveal>
-        <Reveal delay={0.2}>
-          <h3 className="mb-4 text-2xl font-bold">Music</h3>
-          <List items={music} />
         </Reveal>
       </div>
     </section>

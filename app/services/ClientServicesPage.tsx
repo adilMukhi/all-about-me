@@ -1303,7 +1303,7 @@ const zeyQuote = {
 // Speaking and consulting engagements. The first cards show up front, the rest sit behind "See all".
 const speakingEngagements: Engagement[] = [
   { title: "TEDx Speaker: Stress, Memory, and Why You Can\u2019t Find Your Keys", detail: "June 2025 \u00b7 TEDxMcFarren Boulevard Youth (audience of about 800)", image: "/pictures/adil-mukhi-tedx-speaking-2.jpeg", imageAlt: "Adil Mukhi speaking on the TEDx stage" },
-  { title: "Keynote Speaker, MockTank and Cyber Valkyries Cybersecurity Summit", detail: "September 7, 2025", quote: zeyQuote },
+  { title: "Keynote Speaker, MockTank and Cyber Valkyries Cybersecurity Summit", detail: "September 7, 2025", quote: zeyQuote, image: "/pictures/adil-mukhi-formal-headshot.jpg", imageAlt: "Adil Mukhi speaking at a podium" },
   { title: "Youth Speaker by video, AI for Good Summit, Geneva", detail: "2026 \u00b7 5Rights Foundation Youth Council (delivered by video)", image: "/5rights-youth-council-2026.png", imageAlt: "5Rights Youth Council" },
   { title: "Student Panelist, AI Panel for Ontario\u2019s Public Education Leaders (PCODE)", detail: "October 30, 2026 \u00b7 Peel District School Board (about 250 board leaders in the room)", image: "/pcode-ai-panel-adil-speaking.png", imageAlt: "Adil Mukhi speaking on the PCODE AI panel" },
   { title: "Workshop Facilitator, Partners In Health Canada student chapters", detail: "July 27, 2026 \u00b7 Online \u00b7 Paid engagement", image: "/spihc-toronto-logo.png", imageAlt: "Partners In Health Canada Toronto chapter logo" },

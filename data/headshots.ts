@@ -77,12 +77,6 @@ export const inAction: Shot[] = [
     orientation: "landscape",
   },
   {
-    src: "/pictures/adil-mukhi-queens-park-piano.jpg",
-    alt: "Adil Mukhi playing piano at Queen's Park",
-    caption: "At the piano, Queen's Park (2026)",
-    orientation: "landscape",
-  },
-  {
     src: "/pictures/adil-mukhi-portrait-closeup.jpg",
     alt: "Close up portrait of Adil Mukhi",
     caption: "Close up portrait",
