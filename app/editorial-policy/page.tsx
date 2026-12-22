@@ -35,14 +35,14 @@ export default function EditorialPolicyPage() {
       lastUpdated={LAST_UPDATED}
       intro={
         <p>
-          This page explains who writes the posts and pages on this site, how facts are checked, and how mistakes are
-          corrected.
+          This page explains who writes the posts and pages on this site, how facts are checked, and how corrections
+          are handled.
         </p>
       }
     >
       <h2>1. Who writes and publishes this site</h2>
       <p>
-        Adil Mukhi writes and publishes everything on this site and is responsible for it. He is also the subject of
+        Adil Mukhi writes and publishes the posts and pages on this site. He is also the subject of
         many posts and the founder of Dr. Interested, so posts about his own work are first person accounts and are
         written that way. They are not independent reporting.
       </p>
@@ -78,20 +78,18 @@ export default function EditorialPolicyPage() {
       <h2 id="corrections">5. Corrections</h2>
       <p>
         If you find an error, email <a href="mailto:adilm@drinterested.org">adilm@drinterested.org</a> with the page
-        address and what is wrong. Confirmed errors are fixed, and the updated date on the page changes. A significant
-        correction is noted on the page itself.
+        address and what is wrong. Reports are reviewed, and where an error is confirmed the page is corrected and its updated date
+        changes.
       </p>
 
       <h2>6. Use of AI</h2>
       <p>
-        AI tools help with drafting and editing, and a human reviews everything before it is published. The details are
-        in the <a href="/ai-policy">AI &amp; Automated Access Policy</a>.
+        AI tools help with drafting and editing. The details are in the <a href="/ai-policy">AI &amp; Automated Access Policy</a>.
       </p>
 
-      <h2>7. Paid work and independence</h2>
+      <h2>7. Paid work</h2>
       <p>
-        Adil Mukhi offers paid speaking and consulting, described on the <a href="/services">Services page</a>. Posts
-        are not sponsored content. When a post covers an organization he works with, the post says so.
+        Adil Mukhi offers paid speaking and consulting, described on the <a href="/services">Services page</a>.
       </p>
 
       <h2>8. Contact</h2>
