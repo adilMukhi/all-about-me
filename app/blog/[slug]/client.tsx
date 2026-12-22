@@ -167,6 +167,13 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
               )}
             </div>
 
+            {post.type === "how-to" && (
+              <p className="mb-8 rounded-lg border-l-4 border-primary bg-primary/5 px-4 py-3 text-base text-muted-foreground">
+                A guide from someone who did it: written by Adil Mukhi, a youth advocate with over 3,000 volunteer hours and
+                the founder of Dr. Interested.
+              </p>
+            )}
+
             <div
               className="prose prose-lg max-w-none mx-auto text-lg leading-relaxed"
               dangerouslySetInnerHTML={{ __html: post.content }}
@@ -194,7 +201,7 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
             )}
 
             <ShareBlock url={url} title={post.title} />
-            <AuthorBox />
+            <AuthorBox howTo={post.type === "how-to"} />
 
             {related.length > 0 && (
               <section aria-labelledby="related-heading" className="mt-12">

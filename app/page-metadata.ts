@@ -41,18 +41,18 @@ export const homeMetadata: Metadata = {
 }
 
 export const backgroundMetadata: Metadata = {
-  title: "Background",
+  title: "Who Is Adil Mukhi? Background and Awards",
   description:
-    "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
+    "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario: Ontario Medal for Young Volunteers (2026), TEDx speaker, founder of Dr. Interested and SickKids youth advisor.",
   alternates: {
     canonical: `${siteUrl}/background`,
   },
   openGraph: {
     type: "website",
     siteName: "Adil Mukhi",
-    title: "Background",
+    title: "Who Is Adil Mukhi? Background and Awards",
     description:
-      "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
+      "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario: Ontario Medal for Young Volunteers (2026), TEDx speaker, founder of Dr. Interested and SickKids youth advisor.",
     url: `${siteUrl}/background`,
     images: [
       { ...defaultOgImage, alt: "Adil Mukhi's Background" },
@@ -60,9 +60,9 @@ export const backgroundMetadata: Metadata = {
   },
   twitter: {
     ...defaultTwitter,
-    title: "Background | Adil Mukhi",
+    title: "Who Is Adil Mukhi? Background and Awards | Adil Mukhi",
     description:
-      "Adil Mukhi's background: SickKids youth advisor, Dr. Interested founder, Results Canada lead, IB student in Mississauga, with roles, awards and volunteering.",
+      "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario: Ontario Medal for Young Volunteers (2026), TEDx speaker, founder of Dr. Interested and SickKids youth advisor.",
   },
 }
 
