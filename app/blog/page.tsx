@@ -6,6 +6,8 @@ import PageLayout from "@/components/page-layout"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { BlogIndex } from "@/components/blog/blog-index"
 import { BLOG_SITE_URL as siteUrl, getAllTags, getVisiblePosts, draftsVisible, postImages } from "@/lib/blog"
+import { FaqSection } from "@/components/faq-section"
+import { howToQuestions } from "@/lib/faqs"
 
 export const metadata: Metadata = blogMetadata
 
@@ -14,6 +16,10 @@ export default function BlogPage() {
   // The blog stays hidden on the live site until a post is published
   if (posts.length === 0) notFound()
   const published = posts.filter((p) => !p.draft)
+  const howToFaqs = Object.entries(howToQuestions).flatMap(([slug, q]) => {
+    const post = published.find((p) => p.slug === slug)
+    return post ? [{ q, a: post.excerpt, href: `/blog/${slug}`, linkLabel: "Read the full guide" }] : []
+  })
 
   const structuredData = {
     "@context": "https://schema.org",
@@ -24,6 +30,7 @@ export default function BlogPage() {
     inLanguage: "en-CA",
     author: { "@id": `${siteUrl}/#person` },
     publisher: { "@id": `${siteUrl}/#organization` },
+    publishingPrinciples: `${siteUrl}/editorial-policy`,
     blogPost: published.map((post) => ({
       "@type": "BlogPosting",
       "@id": `${siteUrl}/blog/${post.slug}#article`,
@@ -79,6 +86,7 @@ export default function BlogPage() {
             />
           </div>
         </section>
+        <FaqSection id="how-to-faq" heading="Student questions, answered from experience" path="/blog" items={howToFaqs} />
       </main>
       <PageLayout />
     </>

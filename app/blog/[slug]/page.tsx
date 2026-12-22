@@ -119,6 +119,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     articleSection: post.tags[0] ?? "Blog",
     inLanguage: "en-CA",
     isAccessibleForFree: true,
+    publishingPrinciples: `${siteUrl}/editorial-policy`,
+    correctionsPolicy: `${siteUrl}/editorial-policy#corrections`,
+    ethicsPolicy: `${siteUrl}/editorial-policy`,
     keywords: [post.title, post.subtitle, "Adil Mukhi", ...post.tags].filter(Boolean),
     author: {
       "@type": "Person",
