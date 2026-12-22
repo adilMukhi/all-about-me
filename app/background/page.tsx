@@ -19,6 +19,9 @@ const profilePageJsonLd = {
     "@id": `${siteUrl}/#person`,
     name: "Adil Mukhi",
     url: siteUrl,
+    jobTitle: "Public Speaker, Consultant & Youth Advocate",
+    description:
+      "Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario, a 2026 recipient of the Ontario Medal for Young Volunteers and the founder of Dr. Interested.",
     sameAs: [WIKIDATA_ADIL_MUKHI, `https://orcid.org/${ORCID_ID}`],
   },
 }

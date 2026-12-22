@@ -4,6 +4,7 @@ import BlogPostClient from "./client"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import { metaDescription, seoTitle } from "@/lib/seo-paths"
 import { notFound } from "next/navigation"
+import Script from "next/script"
 import { WIKIDATA_ADIL_MUKHI, ORCID_ID } from "@/lib/site"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
@@ -153,12 +154,34 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     },
   }
 
+  const audienceFields = post.type === "how-to" ? { audience: { "@type": "EducationalAudience", educationalRole: "student" } } : {}
+
   return (
     <>
+      {!post.draft && (
+        <>
+          <Script
+            id="swg-basic-library"
+            src="https://news.google.com/swg/js/v1/swg-basic.js"
+            strategy="afterInteractive"
+            async
+          />
+          <Script id="swg-basic-init" strategy="afterInteractive">
+            {`(self.SWG_BASIC = self.SWG_BASIC || []).push( basicSubscriptions => {
+  basicSubscriptions.init({
+    type: "NewsArticle",
+    isPartOfType: ["Product"],
+    isPartOfProductId: "CAowpfTiCw:openaccess",
+    clientOptions: { theme: "light", lang: "en" },
+  });
+});`}
+          </Script>
+        </>
+      )}
       <script
           id="article-structured-data"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: (JSON.stringify(articleStructuredData)).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{ __html: (JSON.stringify({ ...articleStructuredData, ...audienceFields })).replace(/</g, "\\u003c") }}
         />
 
       <SEOBreadcrumbs

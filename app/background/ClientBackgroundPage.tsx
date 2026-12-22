@@ -14,6 +14,7 @@ import { Briefcase, GraduationCap, MessageSquare, BadgeCheck, Heart, Trophy } fr
 import { cn } from "@/lib/utils"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
+import Link from "next/link"
 
 type Section = {
   id: string
@@ -103,10 +104,21 @@ export default function ClientBackgroundPage() {
               className="text-4xl font-bold tracking-tighter text-center mb-8 sm:text-5xl md:text-6xl"
               style={{ fontFamily: "'Sour Gummy', var(--font-fredoka), Fredoka, 'Trebuchet MS', system-ui, sans-serif" }}
             >
-              Background
+              Background: Who Is Adil Mukhi?
             </h1>
+            <p className="text-center text-muted-foreground max-w-3xl mx-auto mb-4">
+              Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. He is a 2026
+              recipient of the Ontario Medal for Young Volunteers, a Top 20 Under 18 in Canada (Children First Canada,
+              2026), a TEDx speaker and the founder of Dr. Interested, a youth led organization with 2,200 members across
+              129 countries and territories in 2026. He is also a youth advisor to SickKids, Children First Canada and the
+              5Rights Youth Council.
+            </p>
             <p className="text-center text-muted-foreground max-w-3xl mx-auto mb-16">
-              Explore my professional journey, skills, education, and achievements that have shaped my career path.
+              Explore the roles, education, awards and volunteering below. Looking to hire him?{" "}
+              <Link href="/services#rates" className="font-semibold text-primary underline underline-offset-2">
+                See services and rates
+              </Link>
+              .
             </p>
 
             <div className="xl:hidden mb-8">
