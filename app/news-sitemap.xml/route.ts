@@ -5,8 +5,12 @@ const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 /** Google News sitemap: only posts from the last two days. Sign-up in Publisher Center is separate. */
 export function GET() {
   const cutoff = Date.now() - 2 * 24 * 60 * 60 * 1000
-  const recent = getPublishedPosts().filter((p) => new Date(`${p.isoDate}T12:00:00Z`).getTime() >= cutoff)
-  const entries = recent
+  const published = getPublishedPosts()
+  const recent = published.filter((p) => new Date(`${p.isoDate}T12:00:00Z`).getTime() >= cutoff)
+  // An empty urlset is reported by Search Console as a missing <url> tag, so fall back to the newest post.
+  // Google News only uses entries from the last two days, so an older entry is harmless.
+  const items = recent.length > 0 ? recent : [...published].sort((x, y) => y.isoDate.localeCompare(x.isoDate)).slice(0, 1)
+  const entries = items
     .map(
       (p) => `
   <url>
