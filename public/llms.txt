@@ -3,6 +3,8 @@
 > Adil Mukhi is a public speaker, consultant and youth advocate from Mississauga, Ontario. He is the Executive Director and Founder of Dr. Interested and the Managing Director and Founder of Future Interested. He is a 2026 recipient of the Ontario Medal for Young Volunteers.
 
 Canonical site: https://adilmukhi.vercel.app
+Full text version for AI assistants: https://adilmukhi.vercel.app/llms-full.txt
+Editorial policy: https://adilmukhi.vercel.app/editorial-policy
 
 ## Key facts
 - Founded Dr. Interested at 13. In 2026 it had 2,200 members across 129 countries and territories, 328 executives in 16 countries, 600 volunteers and 6,800 volunteer hours, and reached 229,000+ youth.

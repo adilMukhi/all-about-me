@@ -65,6 +65,9 @@ export default function Footer() {
             <a href="/ai-policy" className="underline underline-offset-4 hover:text-primary transition-colors">
               AI &amp; Automated Access
             </a>
+            <a href="/editorial-policy" className="underline underline-offset-4 hover:text-primary transition-colors">
+              Editorial Policy
+            </a>
           </div>
           <p className="text-xs text-muted-foreground">
             &copy; {new Date().getFullYear()} Adil Mukhi. All rights reserved.

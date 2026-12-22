@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import { backgroundMetadata } from "@/app/page-metadata"
 import ClientBackgroundPage from "./ClientBackgroundPage"
 import { WIKIDATA_ADIL_MUKHI, ORCID_ID } from "@/lib/site"
+import { FaqSection } from "@/components/faq-section"
+import { aboutFaqs } from "@/lib/faqs"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://adilmukhi.vercel.app"
 
@@ -28,6 +30,7 @@ export default function BackgroundPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profilePageJsonLd).replace(/</g, "\\u003c") }} />
       <ClientBackgroundPage />
+      <FaqSection id="about-faq" heading="Who is Adil Mukhi? Quick answers" path="/background" items={aboutFaqs} />
     </>
   )
 }

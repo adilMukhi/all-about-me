@@ -43,7 +43,7 @@ export default function AiPolicyPage() {
       <h2>1. How AI is used on this site</h2>
       <p>
         AI tools assist with drafting copy, writing and reviewing code, generating structured data, and checking
-        accessibility and performance. A human (Adil Mukhi) reviews and is responsible for what is published. Facts,
+        accessibility and performance. A human (Adil Mukhi) reviews what is published. Facts,
         figures, dates, and quotations are checked against source material, but if you spot an error, please report it to{" "}
         <a href="mailto:adilm@drinterested.org">adilm@drinterested.org</a>.
       </p>
