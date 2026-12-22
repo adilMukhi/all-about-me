@@ -5,20 +5,27 @@ import { aboutFaqs, howToQuestions } from "@/lib/faqs"
 
 export const dynamic = "force-static"
 
-const htmlToText = (html: string) =>
-  html
-    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, "")
-    .replace(/<\/(p|h[1-6]|li|blockquote|div)>/gi, "\n")
-    .replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<[^>]+>/g, "")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'")
-    .replace(/&nbsp;/g, " ")
+const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", apos: "'", nbsp: " " }
+
+const stripTags = (input: string) => {
+  // Repeat until stable so nested or split tags cannot survive a single pass.
+  let previous: string
+  let output = input
+  do {
+    previous = output
+    output = output.replace(/<[^>]*>/g, "")
+  } while (output !== previous)
+  return output
+}
+
+const htmlToText = (html: string) => {
+  const withBreaks = html.replace(/<\/(p|h[1-6]|li|blockquote|div)>/gi, "\n").replace(/<br\s*\/?>/gi, "\n")
+  // Decode entities in a single pass, after the tags are gone, so nothing is unescaped twice.
+  return stripTags(withBreaks)
+    .replace(/&(amp|lt|gt|quot|#39|apos|nbsp);/g, (_match, name: string) => ENTITIES[name])
     .replace(/\n{3,}/g, "\n\n")
     .trim()
+}
 
 /** Longer companion to /llms.txt: the same facts plus the full text of every published blog post. */
 export function GET() {
