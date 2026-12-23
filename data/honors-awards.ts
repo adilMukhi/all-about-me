@@ -54,8 +54,8 @@ export const honorsAwards: Award[] = [
     year: "2026",
     description: "Silver in 2026, after a Bronze in 2025. Also tied 5th nationally and placed in the top 0.4% at the 2026 National Biology Competition.",
     image: "/certificates/cbo-silver.png",
-    skills: ["Biology", "Exam Excellence"],
-    link: "",
+    skills: ["Biology", "Exam Excellence", "Analytical Reasoning"],
+    link: "https://www.canadianbiologyolympiad.ca/CBO2026_Results-levels.pdf",
   },
   {
     title: "Rick Hansen Difference Maker",
@@ -225,16 +225,6 @@ export const honorsAwards: Award[] = [
     image: "/polar_expressions.png",
     skills: ["Creative Writing", "Poetry", "Literary Expression", "Youth Advocacy", "Publication"],
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7326016820383993856/",
-  },
-  {
-    title: "Silver Medal – Canadian Biology Olympiad",
-    issuer: "Canadian Biology Olympiad Committee",
-    year: "2026",
-    description:
-      "Awarded the Silver Medal in the 2026 Canadian Biology Olympiad (CBO). Improved on last year's Bronze result.",
-    image: "/certificates/cbo-silver.png",
-    skills: ["Biology", "Competition Excellence", "Analytical Reasoning", "Experimental Design"],
-    link: "https://www.canadianbiologyolympiad.ca/CBO2026_Results-levels.pdf",
   },
   {
     title: "Semifinalist – High School Health Research Challenge",
