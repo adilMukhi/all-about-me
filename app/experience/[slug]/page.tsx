@@ -173,6 +173,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
                   src={experience.image || "/placeholder.svg"}
                   alt={`${experience.title} at ${experience.company}`}
                   fill
+                  sizes="(max-width: 1024px) 100vw, (max-width: 1400px) 60vw, 800px"
                   className="object-cover"
                   wrapperClassName="relative aspect-[4/3] overflow-hidden rounded-2xl border bg-card shadow-lg"
                 />
@@ -185,6 +186,7 @@ export default async function ExperienceDetailPage({ params }: { params: Promise
                         src={image}
                         alt={`${experience.company} image ${index + 1}`}
                         fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                         className="object-cover"
                         wrapperClassName="relative aspect-video overflow-hidden rounded-xl border"
                       />

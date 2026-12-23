@@ -140,6 +140,7 @@ export default async function HonorDetailPage({ params }: { params: Promise<{ sl
                   src={image}
                   alt={award.title}
                   fill
+                  sizes="(max-width: 1024px) 100vw, (max-width: 1400px) 60vw, 800px"
                   className="object-cover"
                   wrapperClassName="relative aspect-[4/3] overflow-hidden rounded-2xl border bg-card shadow-lg"
                 />

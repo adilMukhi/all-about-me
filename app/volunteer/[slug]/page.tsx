@@ -182,6 +182,7 @@ export default async function VolunteerDetailPage({ params }: { params: Promise<
                       src={volunteer.image || "/placeholder.svg"}
                       alt={`${volunteer.role} at ${volunteer.organization}`}
                       fill
+                      sizes="(max-width: 1024px) 100vw, (max-width: 1400px) 60vw, 800px"
                       className="object-cover"
                     />
                   </div>

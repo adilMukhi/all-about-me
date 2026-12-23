@@ -116,6 +116,7 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
                           src={image || "/placeholder.svg"}
                           alt={`${post.title} - Image ${index + 1}`}
                           fill
+                          sizes="(max-width: 896px) 100vw, 896px"
                           className="object-contain"
                         />
                       </div>

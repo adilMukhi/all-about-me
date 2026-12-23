@@ -962,7 +962,7 @@ export const artProjects: ArtProject[] = [
     title: "Hello It's Me",
     description:
       "Gif design - A dynamic and expressive GIF design that visually represents self-reflection and identity.",
-    image: "/portfolio/art/gifdesign.gif",
+    image: "/portfolio/art/gifdesign.webp",
     tags: ["GIF", "Digital Art", "Identity"],
     type: "art",
   },

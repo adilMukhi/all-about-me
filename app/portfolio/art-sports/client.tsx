@@ -129,7 +129,7 @@ export default function ArtSportsPortfolioPageClient() {
                             allowFullScreen
                           />
                         ) : (
-                          <Image src={achievement.image} alt={achievement.title} fill className="object-cover" />
+                          <Image src={achievement.image} alt={achievement.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
                         )}
                       </div>
                     </div>
@@ -182,6 +182,9 @@ export default function ArtSportsPortfolioPageClient() {
                         src={project.image || "/placeholder.svg"}
                         alt={project.title}
                         fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1400px) 50vw, 700px"
+                        // Animated WebP files are served as they are, so skip the image optimizer for them.
+                        unoptimized={project.image?.endsWith(".webp")}
                         className="object-cover"
                       />
                     </div>

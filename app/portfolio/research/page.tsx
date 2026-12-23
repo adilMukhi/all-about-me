@@ -174,6 +174,7 @@ export default function ResearchPortfolioPage() {
                         src={project.image}
                         alt={project.title}
                         fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1400px) 50vw, 700px"
                         className="object-cover"
                       />
                     </div>

@@ -162,6 +162,7 @@ export default async function CertificateDetailPage({ params }: { params: Promis
                     src={img}
                     alt={index === 0 ? certificate.name : `${certificate.name} - Image ${index + 1}`}
                     fill
+                    sizes="(max-width: 1024px) 100vw, (max-width: 1400px) 60vw, 800px"
                     className="object-cover"
                     wrapperClassName="relative aspect-[4/3] overflow-hidden rounded-2xl border bg-card shadow-lg"
                   />

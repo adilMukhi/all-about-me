@@ -153,6 +153,7 @@ const SpeakingEngagementsHero = () => (
                 alt="Adil Mukhi speaking about AI"
                 width={400}
                 height={500}
+                sizes="(max-width: 384px) 100vw, 384px"
                 className="w-full h-auto object-cover"
               />
               <p className="text-xs text-muted-foreground text-center mt-2 italic">Speaking on AI topics</p>
@@ -163,6 +164,7 @@ const SpeakingEngagementsHero = () => (
                 alt="Adil Mukhi at Kids Help Phone Walk"
                 width={400}
                 height={300}
+                sizes="(max-width: 384px) 100vw, 384px"
                 className="w-full h-auto object-cover"
               />
               <p className="text-xs text-muted-foreground text-center mt-2 italic">Leading Kids Help Phone Walk</p>
