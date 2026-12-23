@@ -21,7 +21,7 @@ export const educationData: Education[] = [
     description:
       "Real-world experience in healthcare through hands-on activities, mentorship, and academic workshops. I took the U of T course Introduction to the Role of the Human Development Index and Social Determinants of Health on the Global Burden of Disease - Taught by Dr. Andrea K. Boggild, BSc, MSc, MD",
     link: "https://www.linkedin.com/in/adil-mukhi",
-    image: "/uoft-logo.jpg",
+    image: "/certificates/medlinx-co-curricular-transcript.png",
     slug: "medlinx-program",
     longDescription:
       "Comprehensive healthcare program providing real-world experience through hands-on activities, mentorship, and academic workshops. Gained exposure to medical research, patient care, and healthcare systems.",
