@@ -41,7 +41,9 @@ function optimizeInlineImages(html: string): string {
     } catch {}
     const enc = encodeURIComponent(plain)
     const srcset = INLINE_WIDTHS.map((w) => `/_next/image?url=${enc}&amp;w=${w}&amp;q=75 ${w}w`).join(", ")
-    let attrs = `${before}src="${src}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px"${after}`
+    // If the optimizer refuses (quota exhausted returns 402, or any error), fall back to the original file.
+    const fallback = "this.onerror=null;this.removeAttribute('srcset');this.removeAttribute('sizes');this.src=this.getAttribute('src')"
+    let attrs = `${before}src="${src}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px" onerror="${fallback}"${after}`
     if (!/loading=/.test(attrs)) attrs += ' loading="lazy"'
     if (!/decoding=/.test(attrs)) attrs += ' decoding="async"'
     return `<img ${attrs}>`

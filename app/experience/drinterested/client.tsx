@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import AnimatedSection from "@/components/animated-section"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { Counter } from "@/components/motion/counter"
 import { ChevronLeft, Globe, Users, Trophy, Zap } from "lucide-react"
 

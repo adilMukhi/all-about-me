@@ -4,7 +4,7 @@ import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { useRouter, usePathname } from "next/navigation"
 import { Menu, X, Globe } from "lucide-react"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { useLanguage } from "@/contexts/LanguageContext"
 
 interface NavItem {

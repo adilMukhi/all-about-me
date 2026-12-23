@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react"
 
 import Header from "@/components/header"

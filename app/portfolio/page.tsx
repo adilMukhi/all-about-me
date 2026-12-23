@@ -5,7 +5,7 @@ import PageLayout from "@/components/page-layout"
 import { Card } from "@/components/ui/card"
 import { FileText, Code, Palette, Microscope } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 
 export const metadata: Metadata = portfolioMetadata

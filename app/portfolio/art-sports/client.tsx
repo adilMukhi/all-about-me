@@ -8,7 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Camera, Palette, Eye, ExternalLink } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { artProjects, sportsAchievements } from "@/data/portfolio-items"
 import { ArtModal } from "@/components/art-modal"
 import { SpokenWordSection } from "@/components/portfolio/spoken-word-section"

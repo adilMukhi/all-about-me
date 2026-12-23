@@ -7,7 +7,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Github, ExternalLink } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { codingProjects } from "@/data/portfolio-items"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 
