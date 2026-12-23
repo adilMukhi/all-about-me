@@ -1,7 +1,7 @@
 "use client"
 
 import { useCallback, useEffect, useRef, useState } from "react"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import Link from "next/link"
 import { ArrowUpRight, X } from "lucide-react"
 import { chatQuestions, type ChatLink, type ChatQuestion } from "@/data/chat-questions"

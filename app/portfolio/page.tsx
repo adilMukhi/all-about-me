@@ -5,7 +5,7 @@ import PageLayout from "@/components/page-layout"
 import { Card } from "@/components/ui/card"
 import { FileText, Code, Palette, Microscope } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 
 export const metadata: Metadata = portfolioMetadata
@@ -72,6 +72,7 @@ export default function PortfolioPage() {
                         src={category.image || "/placeholder.svg"}
                         alt={category.title}
                         fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1400px) 50vw, 700px"
                         className="object-cover"
                       />
                       <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-80`}></div>

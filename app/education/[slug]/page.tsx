@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { ArrowLeft, ExternalLink, Sparkles } from "lucide-react"
 
 import Header from "@/components/header"
@@ -160,6 +160,7 @@ export default async function EducationDetailPage({ params }: { params: Promise<
                       src={education.image || "/placeholder.svg"}
                       alt={education.degree}
                       fill
+                      sizes="(max-width: 1024px) 100vw, (max-width: 1400px) 60vw, 800px"
                       className="object-cover"
                     />
                   </div>
@@ -169,7 +170,7 @@ export default async function EducationDetailPage({ params }: { params: Promise<
                   <div className="grid gap-3 sm:grid-cols-2">
                     {education.images.map((img, index) => (
                       <div key={img} className="relative aspect-[4/3] overflow-hidden rounded-xl border">
-                        <Image src={img} alt={`${education.degree} - Image ${index + 1}`} fill className="object-contain bg-white" />
+                        <Image src={img} alt={`${education.degree} - Image ${index + 1}`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px" className="object-contain bg-white" />
                       </div>
                     ))}
                   </div>

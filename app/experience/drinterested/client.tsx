@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button"
 import AnimatedSection from "@/components/animated-section"
 import { SEOBreadcrumbs } from "@/components/seo-breadcrumbs"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { Counter } from "@/components/motion/counter"
 import { ChevronLeft, Globe, Users, Trophy, Zap } from "lucide-react"
 
@@ -218,6 +218,7 @@ export default function DrInterestedClient() {
                   src="https://i.imgur.com/ym74D8N.png"
                   alt="Dr. Interested Community Event - Culture and Psychology Conference"
                   fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover hover:scale-105 transition-transform duration-500"
                 />
               </div>
@@ -379,6 +380,7 @@ export default function DrInterestedClient() {
                     src={image.src}
                     alt={image.alt}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-4">

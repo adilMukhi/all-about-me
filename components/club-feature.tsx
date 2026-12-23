@@ -1,4 +1,4 @@
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Building, Users, BookOpen, Globe, Quote } from "lucide-react"

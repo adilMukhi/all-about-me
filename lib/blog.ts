@@ -29,8 +29,9 @@ const wordCount = (html: string) =>
 
 // Serve inline blog photos through the Next.js image optimizer (works on
 // Vercel and Netlify). The original file stays untouched as the src fallback;
-// browsers pick a right-sized AVIF or WebP copy from srcset and load it lazily.
-const INLINE_WIDTHS = [640, 828, 1200, 1920]
+// browsers pick a right-sized WebP copy from srcset and load it lazily.
+// Every width here must also be listed in images.deviceSizes in next.config.mjs, or the optimizer answers HTTP 400.
+const INLINE_WIDTHS = [640, 828, 1280, 1920]
 function optimizeInlineImages(html: string): string {
   return html.replace(/<img\s([^>]*?)src="([^"]+)"([^>]*)>/g, (tag, before: string, src: string, after: string) => {
     if (!src.startsWith("/") || src.startsWith("//") || /\.(svg|gif)$/i.test(src) || /srcset=/.test(tag)) return tag
@@ -40,7 +41,9 @@ function optimizeInlineImages(html: string): string {
     } catch {}
     const enc = encodeURIComponent(plain)
     const srcset = INLINE_WIDTHS.map((w) => `/_next/image?url=${enc}&amp;w=${w}&amp;q=75 ${w}w`).join(", ")
-    let attrs = `${before}src="${src}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px"${after}`
+    // If the optimizer refuses (quota exhausted returns 402, or any error), fall back to the original file.
+    const fallback = "this.onerror=null;this.removeAttribute('srcset');this.removeAttribute('sizes');this.src=this.getAttribute('src')"
+    let attrs = `${before}src="${src}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px" onerror="${fallback}"${after}`
     if (!/loading=/.test(attrs)) attrs += ' loading="lazy"'
     if (!/decoding=/.test(attrs)) attrs += ' decoding="async"'
     return `<img ${attrs}>`

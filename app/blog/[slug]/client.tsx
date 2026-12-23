@@ -6,7 +6,7 @@ import PageLayout from "@/components/page-layout"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, ChevronLeft, ChevronRight, Calendar, Clock, ExternalLink } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import type { BlogPost } from "@/data/blog-posts"
 import { AuthorBox } from "@/components/blog/author-box"
 import { ShareBlock } from "@/components/blog/share-block"
@@ -116,6 +116,7 @@ export default function BlogPostClient({ post, slug, url, related, showDraftBann
                           src={image || "/placeholder.svg"}
                           alt={`${post.title} - Image ${index + 1}`}
                           fill
+                          sizes="(max-width: 896px) 100vw, 896px"
                           className="object-contain"
                         />
                       </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { ArrowLeft, ExternalLink, Play, Sparkles } from "lucide-react"
 
 import Header from "@/components/header"
@@ -131,7 +131,7 @@ export default async function MediaDetailPage({ params }: { params: Promise<{ sl
               <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
                 <div className="overflow-hidden rounded-2xl border bg-card shadow-lg">
                   <div className="relative aspect-[4/5]">
-                    <Image src="/og-image.png" alt={item.title} fill className="object-cover" />
+                    <Image src="/og-image.png" alt={item.title} fill sizes="(max-width: 1024px) 100vw, 640px" className="object-cover" />
                   </div>
                 </div>
                 <div>

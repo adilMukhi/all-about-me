@@ -11,7 +11,11 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // WebP only: serving AVIF as well doubles the cached variants (and Vercel image usage) for a small byte saving.
+    formats: ["image/webp"],
+    // Five widths that match the site's layout breakpoints, instead of the sixteen defaults (which include 2048 and 3840).
+    deviceSizes: [640, 828, 1080, 1280, 1920],
+    imageSizes: [64, 128, 256, 384],
     minimumCacheTTL: 2678400,
     dangerouslyAllowSVG: true,
     contentDispositionType: "inline",

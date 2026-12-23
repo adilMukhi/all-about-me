@@ -8,7 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Camera, Palette, Eye, ExternalLink } from "lucide-react"
 import Link from "next/link"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { artProjects, sportsAchievements } from "@/data/portfolio-items"
 import { ArtModal } from "@/components/art-modal"
 import { SpokenWordSection } from "@/components/portfolio/spoken-word-section"
@@ -129,7 +129,7 @@ export default function ArtSportsPortfolioPageClient() {
                             allowFullScreen
                           />
                         ) : (
-                          <Image src={achievement.image} alt={achievement.title} fill className="object-cover" />
+                          <Image src={achievement.image} alt={achievement.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
                         )}
                       </div>
                     </div>
@@ -182,6 +182,9 @@ export default function ArtSportsPortfolioPageClient() {
                         src={project.image || "/placeholder.svg"}
                         alt={project.title}
                         fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1400px) 50vw, 700px"
+                        // Animated WebP files are served as they are, so skip the image optimizer for them.
+                        unoptimized={project.image?.endsWith(".webp")}
                         className="object-cover"
                       />
                     </div>

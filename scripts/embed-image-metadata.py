@@ -2,8 +2,8 @@
 """Embed creator, copyright, credit and usage terms into Adil Mukhi's own photos.
 
 Covers public/pictures/** and every src listed in data/headshots.ts.
-Writes EXIF (JPEG), XMP (JPEG and PNG) and PNG text chunks. Safe to re-run.
-Usage: python3 scripts/embed-image-metadata.py
+Writes EXIF (JPEG), XMP (JPEG and PNG) and PNG text chunks. Safe to re-run: files that already carry the metadata are skipped (use --force to rewrite them).
+Usage: python3 scripts/embed-image-metadata.py [--force]
 """
 import re, sys
 from pathlib import Path
@@ -49,8 +49,15 @@ def xmp(desc, title):
 <plus:Licensor><rdf:Seq><rdf:li rdf:parseType="Resource"><plus:LicensorURL>{SITE}/media-inquiries</plus:LicensorURL><plus:LicensorEmail>{CONTACT}</plus:LicensorEmail></rdf:li></rdf:Seq></plus:Licensor>
 </rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>""".encode("utf-8")
 
+# Skip files that already carry the credit metadata (re-saving a JPEG loses quality and undoes scripts/optimize-images.py).
+# Pass --force to rewrite every file, for example after changing the copyright wording above.
+force = "--force" in sys.argv
+
 done = 0
 for p in sorted(files):
+    raw = p.read_bytes()
+    if not force and TERMS.encode() in raw and OWNER.encode() in raw:
+        continue
     rel = "/" + str(p.relative_to(PUB))
     desc = alts.get(rel) or f"Photo of {ABOUT}"
     title = f"{OWNER} | {desc}"[:120]
@@ -59,7 +66,7 @@ for p in sorted(files):
     if fmt == "JPEG":
         exif = im.getexif()
         exif[315] = OWNER; exif[33432] = COPY.replace("©", "(c)"); exif[270] = desc
-        im.save(p, "JPEG", quality=92, optimize=True, exif=exif.tobytes(), xmp=xmp(desc, title),
+        im.save(p, "JPEG", quality=82, optimize=True, progressive=True, exif=exif.tobytes(), xmp=xmp(desc, title),
                 icc_profile=im.info.get("icc_profile"))
     elif fmt == "PNG":
         info = PngImagePlugin.PngInfo()

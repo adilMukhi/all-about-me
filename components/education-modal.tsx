@@ -4,7 +4,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { Badge } from "@/components/ui/badge"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import type { Education } from "@/data/education"
 
 interface EducationModalProps {

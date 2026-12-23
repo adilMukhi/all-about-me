@@ -3,7 +3,7 @@ import {
   BadgeCheck, BarChart3, Building2, CalendarCheck, Cloud, Code2, Database, Facebook, FlaskConical, Github, Globe,
   GraduationCap, Instagram, Link2, Linkedin, Mail, Music2, Twitter, Youtube, type LucideIcon,
 } from "lucide-react"
-import Image from "next/image"
+import Image from "@/components/safe-image"
 import { CAL_BOOKING_URL, CONTACT_EMAIL, ORCID_ID, WIKIDATA_ADIL_MUKHI, WIKIDATA_DR_INTERESTED } from "@/lib/site"
 import Header from "@/components/header"
 import Footer from "@/components/footer"
