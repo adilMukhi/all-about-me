@@ -43,7 +43,7 @@ export const honorsAwards: Award[] = [
     year: "2026",
     description:
       "Earned the 2026 merit badge from Results Canada, alongside the 2025 Leadership Excellence Merit Badge and the 2025 Outstanding Youth Award. National High School Group Co-Lead with Results Canada since September 2023, with 11 letters to the editor and 2 op eds published.",
-    image: "/results.jpg",
+    image: "/certificates/results-merit-badge-2026.png",
     skills: ["Advocacy", "Writing", "Leadership"],
     link: "",
   },
@@ -94,6 +94,84 @@ export const honorsAwards: Award[] = [
     link: "",
   },
   {
+    title: "The Dream Team Award, Ink for Impact Challenge",
+    issuer: "Results Canada",
+    year: "2026",
+    description:
+      "Certificate of Achievement presented to the High School Advocacy Group for being the group with the most letters to the editor submissions in the Ink for Impact Challenge with Results Canada. Dated September 3, 2026.",
+    image: "/certificates/results-dream-team-award-2026.png",
+    skills: ["Advocacy", "Writing", "Teamwork"],
+    link: "",
+  },
+  {
+    title: "Lights, Camera, Careers, Second Place",
+    issuer: "Dixie Bloor Neighbourhood Centre and CareerCrate",
+    year: "2026",
+    description:
+      "Second place Certificate of Achievement for the outstanding career video in the DBNC and CareerCrate Career Video Course, chosen from all the student films for its storytelling, camera work and editing, and for sharing a career with real insight and heart. Presented at the Film Showcase on December 15, 2026, along with the course Certificate of Completion and a City of Mississauga Ward 3 Certificate of Recognition for success in the Lights, Camera, Career Showcase.",
+    image: [
+      "/certificates/lights-camera-careers-second-place.jpg",
+      "/certificates/career-video-course-completion.jpg",
+      "/certificates/mississauga-lights-camera-career-recognition.jpg",
+    ],
+    skills: ["Video Production", "Storytelling", "Career Exploration"],
+    link: "",
+  },
+  {
+    title: "Exemplary Contribution to Athletics Award",
+    issuer: "Glenforest Secondary School",
+    year: "2024 to 2025",
+    description:
+      "Received the Exemplary Contribution to Athletics Award medal from Glenforest Secondary School for the 2024 to 2025 school year.",
+    image: [
+      "/certificates/athletics-medal-back.jpg",
+      "/certificates/athletics-medal-front.jpg",
+    ],
+    skills: ["Athletics", "School Involvement"],
+    link: "",
+  },
+  {
+    title: "Certificate of Academic Excellence, Grade 9",
+    issuer: "Glenforest Secondary School, Peel District School Board",
+    year: "2023 to 2024",
+    description:
+      "Awarded the Certificate of Academic Excellence for achieving an overall average of 80% or better in the 2023 to 2024 school year.",
+    image: "/certificates/academic-excellence-grade-9.jpg",
+    skills: ["Academic Excellence"],
+    link: "",
+  },
+  {
+    title: "Certificates of Achievement, Grade 10",
+    issuer: "Glenforest Secondary School",
+    year: "2024 to 2025",
+    description:
+      "Awarded Certificates of Achievement for academic performance in IB Functions, Grade 10 MYP Leadership and Peer Support, Grade 10 MYP Mathematics, Grade 10 MYP Canadian History and Grade 10 MYP Science for the 2024 to 2025 school year. Dated June 26, 2025.",
+    image: [
+      "/certificates/grade-10-ib-functions.jpg",
+      "/certificates/grade-10-leadership-peer-support.jpg",
+      "/certificates/grade-10-myp-mathematics.jpg",
+      "/certificates/grade-10-myp-canadian-history.jpg",
+      "/certificates/grade-10-myp-science.jpg",
+    ],
+    skills: ["Academic Excellence", "Mathematics", "Science", "Leadership"],
+    link: "",
+  },
+  {
+    title: "Academic Excellence and Subject Certificates, Grade 11",
+    issuer: "Glenforest Secondary School, Peel District School Board",
+    year: "2025 to 2026",
+    description:
+      "Awarded the Certificate of Academic Excellence for achieving an overall average of 80% or better in the 2025 to 2026 school year, along with Certificates of Achievement for academic performance in IB HL Biology, IB SL Chemistry and IB HL Psychology. Dated June 26, 2026.",
+    image: [
+      "/certificates/academic-excellence-grade-11.jpg",
+      "/certificates/grade-11-ib-hl-biology.jpg",
+      "/certificates/grade-11-ib-sl-chemistry.jpg",
+      "/certificates/grade-11-ib-hl-psychology.jpg",
+    ],
+    skills: ["Academic Excellence", "Biology", "Chemistry", "Psychology"],
+    link: "",
+  },
+  {
     title: "National Biology Scholar with Distinction",
     issuer: "University of Toronto — National Biology Competition",
     year: "2026",
@@ -134,7 +212,7 @@ export const honorsAwards: Award[] = [
     description:
       "Two-time recipient of a City of Mississauga Civic Award. In November 2025, received the Civic Award of Recognition for Youth Community and Civic Engagement. On July 7, 2026, received a second Civic Award alongside six other Dr. Interested members, recognizing youth community and civic engagement.",
     image: [
-      "/Mississauga.jpg",
+      "/certificates/mississauga-civic-award-2025.jpg",
       "/mississauga-civic-award-2026.jpg",
     ],
     skills: ["Civic Leadership", "Community Engagement"],
