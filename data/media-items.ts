@@ -54,6 +54,15 @@ export const mediaItems: MediaItem[] = [
     type: "feature",
   },
   {
+    title: "Ministrations of a Boy Wonder",
+    publication: "Desi News",
+    date: "January 2027",
+    link: "https://www.e-desinews.com/january-2027/desi-changemaker-ministrations-of-a-boy-wonder",
+    quote:
+      "Seventeen-year-old Adil Mukhi is the Founder and Executive Director of Dr Interested, a global youth health network he started at 13. It has reached 389,000 youth across 129 countries including Canada, US, India, Pakistan, Sri Lanka, China and France, helping them explore healthcare careers, from medicine and research to public health, law and policy, get a voice in the rooms where health decisions are made, and find a community that feels like theirs. ... \"Kids my age missed career education. Even those who received some, it wasn't nearly enough, they weren't exposed to every career. And yet, students across the world are expected to decide their prerequisites before they start university.\"",
+    type: "feature",
+  },
+  {
     title: "Adil Mukhi: An Indo-Canadian teen championing youth health education",
     publication: "The Global Indian",
     date: "August 14, 2025",
